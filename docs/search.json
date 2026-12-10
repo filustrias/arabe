@@ -1034,7 +1034,7 @@
     "href": "Numbers_Plurals_and_the_Calendar.html",
     "title": "Numbers, Plurals and the Calendar",
     "section": "",
-    "text": "Numbers\nA grammar-plus-vocabulary chapter: how Egyptian counts, how nouns go plural, and the everyday calendar words — parts of the day, days of the week, the time adverbs, and the months. Tap any example to reveal its franco and English.\nThe base numbers (you also met these telling the time in the Daily Routine chapter):\nThe tens are عشرين (3eshrin) 20, تلاتين (talatin) 30, أربعين (arbe3in) 40, خمسين (5amsin) 50. Compounds run units + و + tens: wa7ed w 3eshrin (21), setta w 3eshrin (26), tes3a w arbe3in (49).",
+    "text": "Numbers from 0 to 1000\nA grammar-plus-vocabulary chapter: how Egyptian counts, how nouns go plural, and the everyday calendar words — parts of the day, days of the week, the time adverbs, and the months. Tap any example to reveal its franco and English.\nYou also met the first numbers telling the time in the Daily Routine chapter. Egyptian numbers are built from four blocks: the units (0–10), the teens (11–19), the tens (20–90) and the hundreds (100–900).",
     "crumbs": [
       "Resumos de estudos meus",
       "Numbers, Plurals and the Calendar"
@@ -1056,7 +1056,7 @@
     "href": "Numbers_Plurals_and_the_Calendar.html#counting-things",
     "title": "Numbers, Plurals and the Calendar",
     "section": "Counting things",
-    "text": "Counting things\nEgyptian changes the noun depending on how many there are. Four cases:\n\n\n\n\n\n\n\n\nNumber\nNoun form\nExample\n\n\n\n\n1\nsingular\nيوم - yom (a/one day)\n\n\n2\ndual, add ‑ein\nيومين - yomein (two days)\n\n\n3–10\ncounting form + plural\nتلات أيام - talat ayyam (three days)\n\n\n11+\nnumber + singular\nعشرين يوم - 3eshrin yom (twenty days)\n\n\n\nSo the plural noun only appears with 3 to 10. With two, you don’t even say “two” — the ‑ein dual ending carries it: yom → yomein, sana → sanatein, kitab → kitabein.",
+    "text": "Counting things\nEgyptian changes the noun depending on how many there are. Four cases:\n\n\n\n\n\n\n\n\n\n\nNumber\nNoun form\nArabic\nFranco\nEnglish\n\n\n\n\n1\nsingular\nيوم\nyom\na / one day\n\n\n2\ndual, add ‑ein\nيومين\nyomein\ntwo days\n\n\n3–10\ncounting form + plural\nتلات أيام\ntalat ayyam\nthree days\n\n\n11+\nnumber + singular\nعشرين يوم\n3eshrin yom\ntwenty days\n\n\n\nSo the plural noun only appears with 3 to 10. With two, you don’t even say “two” — the ‑ein dual ending carries it: yom → yomein, sana → sanatein, kitab → kitabein.\nThe “counting form” for 3–10 is the number without its final ‑a:\n\n\n\nNumber\nArabic\nFranco\nEnglish\n\n\n\n\n3\nتلات ساعات\ntalat sa3at\nthree hours\n\n\n4\nأربع سنين\narba3 senin\nfour years\n\n\n5\nخمس كتب\n5amas kotob\nfive books\n\n\n10\nعشر سنين\n3ashar senin\nten years",
     "crumbs": [
       "Resumos de estudos meus",
       "Numbers, Plurals and the Calendar"
@@ -1067,7 +1067,7 @@
     "href": "Numbers_Plurals_and_the_Calendar.html#plurals-are-their-own-words",
     "title": "Numbers, Plurals and the Calendar",
     "section": "Plurals are their own words",
-    "text": "Plurals are their own words\nBeyond the dual, Egyptian plurals are mostly irregular (“broken”) — you learn each one with its singular, the way you’d learn a new word:\n\n\n\nSingular\nPlural\nEnglish\n\n\n\n\nكتاب - kitab\nكتب - kotob\nbook / books\n\n\nيوم - yom\nأيام - ayyam\nday / days\n\n\nسنة - sana\nسنين - seneen\nyear / years\n\n\nساعة - sa3a\nساعات - sa3at\nhour / hours\n\n\nولد - walad\nأولاد - awlad\nboy / boys\n\n\nبنت - bint\nبنات - banat\ngirl / girls\n\n\nبيت - bet\nبيوت - boyot\nhouse / houses",
+    "text": "Plurals are their own words\nBeyond the dual, Egyptian plurals are mostly irregular (“broken”) — you learn each one with its singular, the way you’d learn a new word:\n\n\n\n\n\n\n\n\n\n\nSingular\nFranco\nPlural\nFranco\nEnglish\n\n\n\n\nكتاب\nkitab\nكتب\nkotob\nbook / books\n\n\nيوم\nyom\nأيام\nayyam\nday / days\n\n\nسنة\nsana\nسنين\nsenin\nyear / years\n\n\nساعة\nsa3a\nساعات\nsa3at\nhour / hours\n\n\nولد\nwalad\nأولاد\nawlad\nboy / boys\n\n\nبنت\nbint\nبنات\nbanat\ngirl / girls\n\n\nبيت\nbet\nبيوت\nboyot\nhouse / houses",
     "crumbs": [
       "Resumos de estudos meus",
       "Numbers, Plurals and the Calendar"
@@ -1078,7 +1078,7 @@
     "href": "Numbers_Plurals_and_the_Calendar.html#parts-of-the-day",
     "title": "Numbers, Plurals and the Calendar",
     "section": "Parts of the day",
-    "text": "Parts of the day\n\n\n\nArabic - franco\nEnglish\n\n\n\n\nالصبح - el-sob7\nthe morning\n\n\nالضهر - el-dohr\nnoon / midday\n\n\nبعد الضهر - ba3d el-dohr\nthe afternoon\n\n\nالعصر - el-3asr\nlate afternoon\n\n\nالمغرب - el-ma8reb\nsunset\n\n\nالمسا - el-masa\nthe evening\n\n\nالليل - el-leil\nthe night\n\n\nالفجر - el-fagr\ndawn / the small hours\n\n\nالنهار - el-nahar\nthe daytime",
+    "text": "Parts of the day\n\n\n\nArabic\nFranco\nEnglish\n\n\n\n\nالصبح\nel-sob7\nthe morning\n\n\nالضهر\nel-dohr\nnoon / midday\n\n\nبعد الضهر\nba3d el-dohr\nthe afternoon\n\n\nالعصر\nel-3asr\nlate afternoon\n\n\nالمغرب\nel-ma8reb\nsunset\n\n\nالمسا\nel-masa\nthe evening\n\n\nالليل\nel-leil\nthe night\n\n\nالفجر\nel-fagr\ndawn / the small hours\n\n\nالنهار\nel-nahar\nthe daytime",
     "crumbs": [
       "Resumos de estudos meus",
       "Numbers, Plurals and the Calendar"
@@ -1089,7 +1089,7 @@
     "href": "Numbers_Plurals_and_the_Calendar.html#days-of-the-week",
     "title": "Numbers, Plurals and the Calendar",
     "section": "Days of the week",
-    "text": "Days of the week\nThe week starts on Sunday, and the first four days are literally built on the numbers one to four.\n\n\n\nArabic - franco\nEnglish\n\n\n\n\nيوم الحد - yom el-7add\nSunday\n\n\nيوم الاتنين - yom el-etnein\nMonday\n\n\nيوم التلات - yom el-talat\nTuesday\n\n\nيوم الأربع - yom el-arba3\nWednesday\n\n\nيوم الخميس - yom el-5amis\nThursday\n\n\nيوم الجمعة - yom el-gom3a\nFriday\n\n\nيوم السبت - yom el-sabt\nSaturday\n\n\n\n(يوم الجمعة, el-gom3a, “the gathering”, is the Friday prayer day and the heart of the weekend.)",
+    "text": "Days of the week\nThe week starts on Sunday, and the first four days are literally built on the numbers one to four.\n\n\n\nArabic\nFranco\nEnglish\n\n\n\n\nيوم الحد\nyom el-7add\nSunday\n\n\nيوم الاتنين\nyom el-etnein\nMonday\n\n\nيوم التلات\nyom el-talat\nTuesday\n\n\nيوم الأربع\nyom el-arba3\nWednesday\n\n\nيوم الخميس\nyom el-5amis\nThursday\n\n\nيوم الجمعة\nyom el-gom3a\nFriday\n\n\nيوم السبت\nyom el-sabt\nSaturday\n\n\n\n(يوم الجمعة, el-gom3a, “the gathering”, is the Friday prayer day and the heart of the weekend.)",
     "crumbs": [
       "Resumos de estudos meus",
       "Numbers, Plurals and the Calendar"
@@ -1100,7 +1100,7 @@
     "href": "Numbers_Plurals_and_the_Calendar.html#today-yesterday-tomorrow-and-weeks",
     "title": "Numbers, Plurals and the Calendar",
     "section": "Today, yesterday, tomorrow — and weeks",
-    "text": "Today, yesterday, tomorrow — and weeks\n\n\n\nArabic - franco\nEnglish\n\n\n\n\nالنهاردة - el-naharda\ntoday\n\n\nامبارح - imbare7\nyesterday\n\n\nبكرة - bokra\ntomorrow\n\n\nبعد بكرة - ba3d bokra\nthe day after tomorrow\n\n\nأول امبارح - awwel imbare7\nthe day before yesterday\n\n\nدلوقتي - delwa2ti\nnow\n\n\nالأسبوع - el-osbo3\nthe week\n\n\nالأسبوع ده - el-osbo3 da\nthis week\n\n\nالأسبوع الجاي - el-osbo3 el-gay\nnext week\n\n\nالأسبوع اللي فات - el-osbo3 elli faat\nlast week\n\n\n\nThe same الجاي / اللي فات (“the coming / the one that passed”) work for months and years: el-shahr el-gay (next month), el-sana elli faatet (last year).",
+    "text": "Today, yesterday, tomorrow — and weeks\n\n\n\n\n\n\n\n\nArabic\nFranco\nEnglish\n\n\n\n\nالنهاردة\nel-naharda\ntoday\n\n\nامبارح\nimbare7\nyesterday\n\n\nبكرة\nbokra\ntomorrow\n\n\nبعد بكرة\nba3d bokra\nthe day after tomorrow\n\n\nأول امبارح\nawwel imbare7\nthe day before yesterday\n\n\nدلوقتي\ndelwa2ti\nnow\n\n\nالأسبوع\nel-osbo3\nthe week\n\n\nالأسبوع ده\nel-osbo3 da\nthis week\n\n\nالأسبوع الجاي\nel-osbo3 el-gay\nnext week\n\n\nالأسبوع اللي فات\nel-osbo3 elli faat\nlast week\n\n\n\nThe same الجاي / اللي فات (“the coming / the one that passed”) work for months and years: el-shahr el-gay (next month), el-sana elli faatet (last year).",
     "crumbs": [
       "Resumos de estudos meus",
       "Numbers, Plurals and the Calendar"
@@ -1111,7 +1111,7 @@
     "href": "Numbers_Plurals_and_the_Calendar.html#months",
     "title": "Numbers, Plurals and the Calendar",
     "section": "Months",
-    "text": "Months\nEgyptian uses the European month names:\n\n\n\nArabic - franco\nMonth\nArabic - franco\nMonth\n\n\n\n\nيناير - yanayer\nJanuary\nيوليو - yolyo\nJuly\n\n\nفبراير - febrayer\nFebruary\nأغسطس - a8ostos\nAugust\n\n\nمارس - mars\nMarch\nسبتمبر - sebtamber\nSeptember\n\n\nأبريل - abril\nApril\nأكتوبر - oktober\nOctober\n\n\nمايو - mayo\nMay\nنوفمبر - novamber\nNovember\n\n\nيونيو - yonyo\nJune\nديسمبر - desamber\nDecember\n\n\n\nIn practice people very often just use the month number: شهر واحد (shahr wa7ed, “month one”) = January, شهر اتناشر (shahr etnashar) = December.",
+    "text": "Months\nEgyptian uses the European month names:\n\n\n\n\n\n\n\n\n\n\n\nArabic\nFranco\nMonth\nArabic\nFranco\nMonth\n\n\n\n\nيناير\nyanayer\nJanuary\nيوليو\nyolyo\nJuly\n\n\nفبراير\nfebrayer\nFebruary\nأغسطس\na8ostos\nAugust\n\n\nمارس\nmars\nMarch\nسبتمبر\nsebtamber\nSeptember\n\n\nأبريل\nabril\nApril\nأكتوبر\noktober\nOctober\n\n\nمايو\nmayo\nMay\nنوفمبر\nnovamber\nNovember\n\n\nيونيو\nyonyo\nJune\nديسمبر\ndesamber\nDecember\n\n\n\nIn practice people very often just use the month number: شهر واحد (shahr wa7ed, “month one”) = January, شهر اتناشر (shahr etnashar) = December.",
     "crumbs": [
       "Resumos de estudos meus",
       "Numbers, Plurals and the Calendar"
@@ -1122,7 +1122,7 @@
     "href": "Numbers_Plurals_and_the_Calendar.html#examples",
     "title": "Numbers, Plurals and the Calendar",
     "section": "Examples",
-    "text": "Examples\n\n\nالنهاردة الخميس\n\nel-naharda el-5amis today is Thursday\n\n\n\nبكرة الجمعة\n\nbokra el-gom3a tomorrow is Friday\n\n\n\nعندي تلات أيام أجازة\n\n3andi talat ayyam agaza I have three days off (3–10 → plural)\n\n\n\nالأسبوع اللي فات رحت مصر\n\nel-osbo3 elli faat ro7t masr last week I went to Egypt\n\n\n\nبصحى بدري الصبح\n\nbas7a badri el-sob7 I wake up early in the morning",
+    "text": "Examples\n\n\nالنهاردة الخميس\n\nel-naharda el-5amis today is Thursday\n\n\n\nبكرة الجمعة\n\nbokra el-gom3a tomorrow is Friday\n\n\n\nعندي تلات أيام أجازة\n\n3andi talat ayyam agaza I have three days off (3–10 → plural)\n\n\n\nالأسبوع اللي فات رحت مصر\n\nel-osbo3 elli faat ro7t masr last week I went to Egypt\n\n\n\nبصحى بدري الصبح\n\nbas7a badri el-sob7 I wake up early in the morning\n\n\n\nالكتاب ده بميتين وخمسين جنيه\n\nel-kitab da be-miteen w 5amsin geneih this book costs two hundred and fifty pounds",
     "crumbs": [
       "Resumos de estudos meus",
       "Numbers, Plurals and the Calendar"
@@ -1133,7 +1133,7 @@
     "href": "Numbers_Plurals_and_the_Calendar.html#exercises",
     "title": "Numbers, Plurals and the Calendar",
     "section": "Exercises",
-    "text": "Exercises\nTry each one out loud first, then tap Show answer.\n\nExercise 1 — Count it\nApply the number rule.\n1. two days\n\n\nShow answer\n\nيومين yomein (dual ‑ein)\n\n2. three days\n\n\nShow answer\n\nتلات أيام talat ayyam (3–10 → plural)\n\n3. twenty years\n\n\nShow answer\n\nعشرين سنة 3eshrin sana (11+ → singular)\n\n\n\nExercise 2 — Give the plural\n1. كتاب (book)\n\n\nShow answer\n\nكتب kotob\n\n2. سنة (year)\n\n\nShow answer\n\nسنين seneen\n\n3. يوم (day)\n\n\nShow answer\n\nأيام ayyam\n\n\n\nExercise 3 — Translate into Arabic\n1. today is Friday\n\n\nShow answer\n\nالنهاردة الجمعة el-naharda el-gom3a\n\n2. next week\n\n\nShow answer\n\nالأسبوع الجاي el-osbo3 el-gay\n\n3. I wake up at dawn\n\n\nShow answer\n\nبصحى الفجر bas7a el-fagr",
+    "text": "Exercises\nTry each one out loud first, then tap Show answer.\n\nExercise 1 — Count it\nApply the number rule.\n1. two days\n\n\nShow answer\n\nيومين yomein (dual ‑ein)\n\n2. three days\n\n\nShow answer\n\nتلات أيام talat ayyam (3–10 → plural)\n\n3. twenty years\n\n\nShow answer\n\nعشرين سنة 3eshrin sana (11+ → singular)\n\n\n\nExercise 2 — Say the number\n1. 47\n\n\nShow answer\n\nسبعة وأربعين sab3a w arbe3in (units first)\n\n2. 315\n\n\nShow answer\n\nتلتمية وخمستاشر toltomeyya w 5amastashar\n\n3. 680\n\n\nShow answer\n\nستمية وتمانين settomeyya w tamanin\n\n4. 1000\n\n\nShow answer\n\nألف alf\n\n\n\nExercise 3 — Give the plural\n1. كتاب (book)\n\n\nShow answer\n\nكتب kotob\n\n2. سنة (year)\n\n\nShow answer\n\nسنين senin\n\n3. يوم (day)\n\n\nShow answer\n\nأيام ayyam\n\n\n\nExercise 4 — Translate into Arabic\n1. today is Friday\n\n\nShow answer\n\nالنهاردة الجمعة el-naharda el-gom3a\n\n2. next week\n\n\nShow answer\n\nالأسبوع الجاي el-osbo3 el-gay\n\n3. I wake up at dawn\n\n\nShow answer\n\nبصحى الفجر bas7a el-fagr",
     "crumbs": [
       "Resumos de estudos meus",
       "Numbers, Plurals and the Calendar"
@@ -4745,6 +4745,17 @@
     "crumbs": [
       "Aulas do 3mmar",
       "18 de novembro de 2026"
+    ]
+  },
+  {
+    "objectID": "Numbers_Plurals_and_the_Calendar.html#numbers-from-0-to-1000",
+    "href": "Numbers_Plurals_and_the_Calendar.html#numbers-from-0-to-1000",
+    "title": "Numbers, Plurals and the Calendar",
+    "section": "",
+    "text": "Units: 0 to 10\n\n\n\nNumber\nArabic\nFranco\n\n\n\n\n0\nصفر\nsefr\n\n\n1\nواحد\nwa7ed\n\n\n2\nاتنين\netnein\n\n\n3\nتلاتة\ntalata\n\n\n4\nأربعة\narba3a\n\n\n5\nخمسة\n5amsa\n\n\n6\nستة\nsetta\n\n\n7\nسبعة\nsab3a\n\n\n8\nتمانية\ntamanya\n\n\n9\nتسعة\ntes3a\n\n\n10\nعشرة\n3ashara\n\n\n\n\n\nTeens: 11 to 19\nThe teens end in ‑tashar (from 3ashar, ten), and the unit in front is shortened.\n\n\n\nNumber\nArabic\nFranco\n\n\n\n\n11\nحداشر\n7edashar\n\n\n12\nاتناشر\netnashar\n\n\n13\nتلتاشر\ntalattashar\n\n\n14\nأربعتاشر\narba3tashar\n\n\n15\nخمستاشر\n5amastashar\n\n\n16\nستاشر\nsettashar\n\n\n17\nسبعتاشر\nsaba3tashar\n\n\n18\nتمنتاشر\ntamantashar\n\n\n19\nتسعتاشر\ntesa3tashar\n\n\n\n\n\nTens: 20 to 90\nThe tens end in ‑in. Only 20 is irregular: it comes from 3ashara, not from etnein.\n\n\n\nNumber\nArabic\nFranco\n\n\n\n\n20\nعشرين\n3eshrin\n\n\n30\nتلاتين\ntalatin\n\n\n40\nأربعين\narbe3in\n\n\n50\nخمسين\n5amsin\n\n\n60\nستين\nsettin\n\n\n70\nسبعين\nsab3in\n\n\n80\nتمانين\ntamanin\n\n\n90\nتسعين\ntes3in\n\n\n\n\n\n21 to 99: units first\nBetween the tens, Egyptian says the unit first, then و (w, “and”), then the ten — like the old English “five-and-twenty”.\n\n\n\n\n\n\n\n\n\nNumber\nArabic\nFranco\nLiterally\n\n\n\n\n21\nواحد وعشرين\nwa7ed w 3eshrin\none and twenty\n\n\n26\nستة وعشرين\nsetta w 3eshrin\nsix and twenty\n\n\n35\nخمسة وتلاتين\n5amsa w talatin\nfive and thirty\n\n\n49\nتسعة وأربعين\ntes3a w arbe3in\nnine and forty\n\n\n53\nتلاتة وخمسين\ntalata w 5amsin\nthree and fifty\n\n\n67\nسبعة وستين\nsab3a w settin\nseven and sixty\n\n\n72\nاتنين وسبعين\netnein w sab3in\ntwo and seventy\n\n\n88\nتمانية وتمانين\ntamanya w tamanin\neight and eighty\n\n\n99\nتسعة وتسعين\ntes3a w tes3in\nnine and ninety\n\n\n\n\n\nHundreds: 100 to 900\nMeyya (100) has its own dual, miteen (200). From 300 to 900 the unit is shortened and fused with meyya into one word.\n\n\n\nNumber\nArabic\nFranco\n\n\n\n\n100\nمية\nmeyya\n\n\n200\nميتين\nmiteen\n\n\n300\nتلتمية\ntoltomeyya\n\n\n400\nربعمية\nrob3omeyya\n\n\n500\nخمسمية\n5omsomeyya\n\n\n600\nستمية\nsettomeyya\n\n\n700\nسبعمية\nsob3omeyya\n\n\n800\nتمنمية\ntomnomeyya\n\n\n900\nتسعمية\ntos3omeyya\n\n\n1000\nألف\nalf\n\n\n\n\n\nPutting a big number together\nThe order is hundreds → units → tens, joined by w. The hundreds come first; then the 1–99 part follows the “units first” rule.\n\n\n\n\n\n\n\n\nNumber\nArabic\nFranco\n\n\n\n\n105\nمية وخمسة\nmeyya w 5amsa\n\n\n115\nمية وخمستاشر\nmeyya w 5amastashar\n\n\n125\nمية وخمسة وعشرين\nmeyya w 5amsa w 3eshrin\n\n\n250\nميتين وخمسين\nmiteen w 5amsin\n\n\n347\nتلتمية وسبعة وأربعين\ntoltomeyya w sab3a w arbe3in\n\n\n512\nخمسمية واتناشر\n5omsomeyya w etnashar\n\n\n999\nتسعمية وتسعة وتسعين\ntos3omeyya w tes3a w tes3in\n\n\n\nBefore a noun, meyya becomes meet: ميت جنيه (meet geneih, a hundred pounds). Two thousand is the dual ألفين (alfein).",
+    "crumbs": [
+      "Resumos de estudos meus",
+      "Numbers, Plurals and the Calendar"
     ]
   }
 ]

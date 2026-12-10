@@ -24,139 +24,240 @@ details.ans[open] > summary::after { content: " ▴"; }
 
 A grammar-plus-vocabulary chapter: how Egyptian counts, how nouns go plural, and the everyday calendar words — parts of the day, days of the week, the time adverbs, and the months. Tap any example to reveal its franco and English.
 
-## Numbers
+## Numbers from 0 to 1000
 
-The base numbers (you also met these telling the time in the *Daily Routine* chapter):
+You also met the first numbers telling the time in the *Daily Routine* chapter. Egyptian numbers are built from four blocks: the units (0–10), the teens (11–19), the tens (20–90) and the hundreds (100–900).
 
-| 1–5 | franco | 6–10 | franco |
-|---|---|---|---|
-| واحد - wa7ed | 1 | ستة - setta | 6 |
-| اتنين - etnein | 2 | سبعة - sab3a | 7 |
-| تلاتة - talata | 3 | تمانية - tamanya | 8 |
-| أربعة - arba3a | 4 | تسعة - tes3a | 9 |
-| خمسة - 5amsa | 5 | عشرة - 3ashara | 10 |
+### Units: 0 to 10
 
-The tens are عشرين (3eshrin) 20, تلاتين (talatin) 30, أربعين (arbe3in) 40, خمسين (5amsin) 50. Compounds run **units + و + tens**: *wa7ed w 3eshrin* (21), *setta w 3eshrin* (26), *tes3a w arbe3in* (49).
+| Number | Arabic | Franco |
+|--:|--:|:--|
+| 0 | <span dir="rtl">صفر</span> | sefr |
+| 1 | <span dir="rtl">واحد</span> | wa7ed |
+| 2 | <span dir="rtl">اتنين</span> | etnein |
+| 3 | <span dir="rtl">تلاتة</span> | talata |
+| 4 | <span dir="rtl">أربعة</span> | arba3a |
+| 5 | <span dir="rtl">خمسة</span> | 5amsa |
+| 6 | <span dir="rtl">ستة</span> | setta |
+| 7 | <span dir="rtl">سبعة</span> | sab3a |
+| 8 | <span dir="rtl">تمانية</span> | tamanya |
+| 9 | <span dir="rtl">تسعة</span> | tes3a |
+| 10 | <span dir="rtl">عشرة</span> | 3ashara |
+
+### Teens: 11 to 19
+
+The teens end in **‑tashar** (from *3ashar*, ten), and the unit in front is shortened.
+
+| Number | Arabic | Franco |
+|--:|--:|:--|
+| 11 | <span dir="rtl">حداشر</span> | 7edashar |
+| 12 | <span dir="rtl">اتناشر</span> | etnashar |
+| 13 | <span dir="rtl">تلتاشر</span> | talattashar |
+| 14 | <span dir="rtl">أربعتاشر</span> | arba3tashar |
+| 15 | <span dir="rtl">خمستاشر</span> | 5amastashar |
+| 16 | <span dir="rtl">ستاشر</span> | settashar |
+| 17 | <span dir="rtl">سبعتاشر</span> | saba3tashar |
+| 18 | <span dir="rtl">تمنتاشر</span> | tamantashar |
+| 19 | <span dir="rtl">تسعتاشر</span> | tesa3tashar |
+
+### Tens: 20 to 90
+
+The tens end in **‑in**. Only 20 is irregular: it comes from *3ashara*, not from *etnein*.
+
+| Number | Arabic | Franco |
+|--:|--:|:--|
+| 20 | <span dir="rtl">عشرين</span> | 3eshrin |
+| 30 | <span dir="rtl">تلاتين</span> | talatin |
+| 40 | <span dir="rtl">أربعين</span> | arbe3in |
+| 50 | <span dir="rtl">خمسين</span> | 5amsin |
+| 60 | <span dir="rtl">ستين</span> | settin |
+| 70 | <span dir="rtl">سبعين</span> | sab3in |
+| 80 | <span dir="rtl">تمانين</span> | tamanin |
+| 90 | <span dir="rtl">تسعين</span> | tes3in |
+
+### 21 to 99: units first
+
+Between the tens, Egyptian says the **unit first**, then <span dir="rtl">و</span> (*w*, "and"), then the ten — like the old English "five-and-twenty".
+
+| Number | Arabic | Franco | Literally |
+|--:|--:|:--|:--|
+| 21 | <span dir="rtl">واحد وعشرين</span> | wa7ed w 3eshrin | one and twenty |
+| 26 | <span dir="rtl">ستة وعشرين</span> | setta w 3eshrin | six and twenty |
+| 35 | <span dir="rtl">خمسة وتلاتين</span> | 5amsa w talatin | five and thirty |
+| 49 | <span dir="rtl">تسعة وأربعين</span> | tes3a w arbe3in | nine and forty |
+| 53 | <span dir="rtl">تلاتة وخمسين</span> | talata w 5amsin | three and fifty |
+| 67 | <span dir="rtl">سبعة وستين</span> | sab3a w settin | seven and sixty |
+| 72 | <span dir="rtl">اتنين وسبعين</span> | etnein w sab3in | two and seventy |
+| 88 | <span dir="rtl">تمانية وتمانين</span> | tamanya w tamanin | eight and eighty |
+| 99 | <span dir="rtl">تسعة وتسعين</span> | tes3a w tes3in | nine and ninety |
+
+### Hundreds: 100 to 900
+
+*Meyya* (100) has its own dual, *miteen* (200). From 300 to 900 the unit is shortened and fused with *meyya* into one word.
+
+| Number | Arabic | Franco |
+|--:|--:|:--|
+| 100 | <span dir="rtl">مية</span> | meyya |
+| 200 | <span dir="rtl">ميتين</span> | miteen |
+| 300 | <span dir="rtl">تلتمية</span> | toltomeyya |
+| 400 | <span dir="rtl">ربعمية</span> | rob3omeyya |
+| 500 | <span dir="rtl">خمسمية</span> | 5omsomeyya |
+| 600 | <span dir="rtl">ستمية</span> | settomeyya |
+| 700 | <span dir="rtl">سبعمية</span> | sob3omeyya |
+| 800 | <span dir="rtl">تمنمية</span> | tomnomeyya |
+| 900 | <span dir="rtl">تسعمية</span> | tos3omeyya |
+| 1000 | <span dir="rtl">ألف</span> | alf |
+
+### Putting a big number together
+
+The order is **hundreds → units → tens**, joined by *w*. The hundreds come first; then the 1–99 part follows the "units first" rule.
+
+| Number | Arabic | Franco |
+|--:|--:|:--|
+| 105 | <span dir="rtl">مية وخمسة</span> | meyya w 5amsa |
+| 115 | <span dir="rtl">مية وخمستاشر</span> | meyya w 5amastashar |
+| 125 | <span dir="rtl">مية وخمسة وعشرين</span> | meyya w 5amsa w 3eshrin |
+| 250 | <span dir="rtl">ميتين وخمسين</span> | miteen w 5amsin |
+| 347 | <span dir="rtl">تلتمية وسبعة وأربعين</span> | toltomeyya w sab3a w arbe3in |
+| 512 | <span dir="rtl">خمسمية واتناشر</span> | 5omsomeyya w etnashar |
+| 999 | <span dir="rtl">تسعمية وتسعة وتسعين</span> | tos3omeyya w tes3a w tes3in |
+
+Before a noun, *meyya* becomes **meet**: <span dir="rtl">ميت جنيه</span> (*meet geneih*, a hundred pounds). Two thousand is the dual <span dir="rtl">ألفين</span> (*alfein*).
 
 ## Counting things
 
 Egyptian changes the noun depending on how many there are. Four cases:
 
-| Number | Noun form | Example |
-|---|---|---|
-| **1** | singular | يوم - yom (a/one day) |
-| **2** | dual, add **‑ein** | يومين - yomein (two days) |
-| **3–10** | counting form + **plural** | تلات أيام - talat ayyam (three days) |
-| **11+** | number + **singular** | عشرين يوم - 3eshrin yom (twenty days) |
+| Number | Noun form | Arabic | Franco | English |
+|--:|:--|--:|:--|:--|
+| **1** | singular | <span dir="rtl">يوم</span> | yom | a / one day |
+| **2** | dual, add **‑ein** | <span dir="rtl">يومين</span> | yomein | two days |
+| **3–10** | counting form + **plural** | <span dir="rtl">تلات أيام</span> | talat ayyam | three days |
+| **11+** | number + **singular** | <span dir="rtl">عشرين يوم</span> | 3eshrin yom | twenty days |
 
 So the plural noun only appears with **3 to 10**. With two, you don't even say "two" — the **‑ein** dual ending carries it: *yom* → *yomein*, *sana* → *sanatein*, *kitab* → *kitabein*.
+
+The "counting form" for 3–10 is the number without its final *‑a*:
+
+| Number | Arabic | Franco | English |
+|--:|--:|:--|:--|
+| 3 | <span dir="rtl">تلات ساعات</span> | talat sa3at | three hours |
+| 4 | <span dir="rtl">أربع سنين</span> | arba3 senin | four years |
+| 5 | <span dir="rtl">خمس كتب</span> | 5amas kotob | five books |
+| 10 | <span dir="rtl">عشر سنين</span> | 3ashar senin | ten years |
 
 ## Plurals are their own words
 
 Beyond the dual, Egyptian plurals are mostly **irregular** ("broken") — you learn each one with its singular, the way you'd learn a new word:
 
-| Singular | Plural | English |
-|---|---|---|
-| كتاب - kitab | كتب - kotob | book / books |
-| يوم - yom | أيام - ayyam | day / days |
-| سنة - sana | سنين - seneen | year / years |
-| ساعة - sa3a | ساعات - sa3at | hour / hours |
-| ولد - walad | أولاد - awlad | boy / boys |
-| بنت - bint | بنات - banat | girl / girls |
-| بيت - bet | بيوت - boyot | house / houses |
+| Singular | Franco | Plural | Franco | English |
+|--:|:--|--:|:--|:--|
+| <span dir="rtl">كتاب</span> | kitab | <span dir="rtl">كتب</span> | kotob | book / books |
+| <span dir="rtl">يوم</span> | yom | <span dir="rtl">أيام</span> | ayyam | day / days |
+| <span dir="rtl">سنة</span> | sana | <span dir="rtl">سنين</span> | senin | year / years |
+| <span dir="rtl">ساعة</span> | sa3a | <span dir="rtl">ساعات</span> | sa3at | hour / hours |
+| <span dir="rtl">ولد</span> | walad | <span dir="rtl">أولاد</span> | awlad | boy / boys |
+| <span dir="rtl">بنت</span> | bint | <span dir="rtl">بنات</span> | banat | girl / girls |
+| <span dir="rtl">بيت</span> | bet | <span dir="rtl">بيوت</span> | boyot | house / houses |
 
 ## Parts of the day
 
-| Arabic - franco | English |
-|---|---|
-| الصبح - el-sob7 | the morning |
-| الضهر - el-dohr | noon / midday |
-| بعد الضهر - ba3d el-dohr | the afternoon |
-| العصر - el-3asr | late afternoon |
-| المغرب - el-ma8reb | sunset |
-| المسا - el-masa | the evening |
-| الليل - el-leil | the night |
-| الفجر - el-fagr | dawn / the small hours |
-| النهار - el-nahar | the daytime |
+| Arabic | Franco | English |
+|--:|:--|:--|
+| <span dir="rtl">الصبح</span> | el-sob7 | the morning |
+| <span dir="rtl">الضهر</span> | el-dohr | noon / midday |
+| <span dir="rtl">بعد الضهر</span> | ba3d el-dohr | the afternoon |
+| <span dir="rtl">العصر</span> | el-3asr | late afternoon |
+| <span dir="rtl">المغرب</span> | el-ma8reb | sunset |
+| <span dir="rtl">المسا</span> | el-masa | the evening |
+| <span dir="rtl">الليل</span> | el-leil | the night |
+| <span dir="rtl">الفجر</span> | el-fagr | dawn / the small hours |
+| <span dir="rtl">النهار</span> | el-nahar | the daytime |
 
 ## Days of the week
 
 The week starts on Sunday, and the first four days are literally built on the numbers one to four.
 
-| Arabic - franco | English |
-|---|---|
-| يوم الحد - yom el-7add | Sunday |
-| يوم الاتنين - yom el-etnein | Monday |
-| يوم التلات - yom el-talat | Tuesday |
-| يوم الأربع - yom el-arba3 | Wednesday |
-| يوم الخميس - yom el-5amis | Thursday |
-| يوم الجمعة - yom el-gom3a | Friday |
-| يوم السبت - yom el-sabt | Saturday |
+| Arabic | Franco | English |
+|--:|:--|:--|
+| <span dir="rtl">يوم الحد</span> | yom el-7add | Sunday |
+| <span dir="rtl">يوم الاتنين</span> | yom el-etnein | Monday |
+| <span dir="rtl">يوم التلات</span> | yom el-talat | Tuesday |
+| <span dir="rtl">يوم الأربع</span> | yom el-arba3 | Wednesday |
+| <span dir="rtl">يوم الخميس</span> | yom el-5amis | Thursday |
+| <span dir="rtl">يوم الجمعة</span> | yom el-gom3a | Friday |
+| <span dir="rtl">يوم السبت</span> | yom el-sabt | Saturday |
 
-(يوم الجمعة, *el-gom3a*, "the gathering", is the Friday prayer day and the heart of the weekend.)
+(<span dir="rtl">يوم الجمعة</span>, *el-gom3a*, "the gathering", is the Friday prayer day and the heart of the weekend.)
 
 ## Today, yesterday, tomorrow — and weeks
 
-| Arabic - franco | English |
-|---|---|
-| النهاردة - el-naharda | today |
-| امبارح - imbare7 | yesterday |
-| بكرة - bokra | tomorrow |
-| بعد بكرة - ba3d bokra | the day after tomorrow |
-| أول امبارح - awwel imbare7 | the day before yesterday |
-| دلوقتي - delwa2ti | now |
-| الأسبوع - el-osbo3 | the week |
-| الأسبوع ده - el-osbo3 da | this week |
-| الأسبوع الجاي - el-osbo3 el-gay | next week |
-| الأسبوع اللي فات - el-osbo3 elli faat | last week |
+| Arabic | Franco | English |
+|--:|:--|:--|
+| <span dir="rtl">النهاردة</span> | el-naharda | today |
+| <span dir="rtl">امبارح</span> | imbare7 | yesterday |
+| <span dir="rtl">بكرة</span> | bokra | tomorrow |
+| <span dir="rtl">بعد بكرة</span> | ba3d bokra | the day after tomorrow |
+| <span dir="rtl">أول امبارح</span> | awwel imbare7 | the day before yesterday |
+| <span dir="rtl">دلوقتي</span> | delwa2ti | now |
+| <span dir="rtl">الأسبوع</span> | el-osbo3 | the week |
+| <span dir="rtl">الأسبوع ده</span> | el-osbo3 da | this week |
+| <span dir="rtl">الأسبوع الجاي</span> | el-osbo3 el-gay | next week |
+| <span dir="rtl">الأسبوع اللي فات</span> | el-osbo3 elli faat | last week |
 
-The same الجاي / اللي فات ("the coming / the one that passed") work for months and years: *el-shahr el-gay* (next month), *el-sana elli faatet* (last year).
+The same <span dir="rtl">الجاي</span> / <span dir="rtl">اللي فات</span> ("the coming / the one that passed") work for months and years: *el-shahr el-gay* (next month), *el-sana elli faatet* (last year).
 
 ## Months
 
 Egyptian uses the European month names:
 
-| Arabic - franco | Month | Arabic - franco | Month |
-|---|---|---|---|
-| يناير - yanayer | January | يوليو - yolyo | July |
-| فبراير - febrayer | February | أغسطس - a8ostos | August |
-| مارس - mars | March | سبتمبر - sebtamber | September |
-| أبريل - abril | April | أكتوبر - oktober | October |
-| مايو - mayo | May | نوفمبر - novamber | November |
-| يونيو - yonyo | June | ديسمبر - desamber | December |
+| Arabic | Franco | Month | Arabic | Franco | Month |
+|--:|:--|:--|--:|:--|:--|
+| <span dir="rtl">يناير</span> | yanayer | January | <span dir="rtl">يوليو</span> | yolyo | July |
+| <span dir="rtl">فبراير</span> | febrayer | February | <span dir="rtl">أغسطس</span> | a8ostos | August |
+| <span dir="rtl">مارس</span> | mars | March | <span dir="rtl">سبتمبر</span> | sebtamber | September |
+| <span dir="rtl">أبريل</span> | abril | April | <span dir="rtl">أكتوبر</span> | oktober | October |
+| <span dir="rtl">مايو</span> | mayo | May | <span dir="rtl">نوفمبر</span> | novamber | November |
+| <span dir="rtl">يونيو</span> | yonyo | June | <span dir="rtl">ديسمبر</span> | desamber | December |
 
-In practice people very often just use the **month number**: شهر واحد (*shahr wa7ed*, "month one") = January, شهر اتناشر (*shahr etnashar*) = December.
+In practice people very often just use the **month number**: <span dir="rtl">شهر واحد</span> (*shahr wa7ed*, "month one") = January, <span dir="rtl">شهر اتناشر</span> (*shahr etnashar*) = December.
 
 ## Examples
 
 <details class="frase">
-<summary>النهاردة الخميس</summary>
+<summary><span dir="rtl">النهاردة الخميس</span></summary>
 <span class="fr">el-naharda el-5amis</span>
 <span class="en">today is Thursday</span>
 </details>
 
 <details class="frase">
-<summary>بكرة الجمعة</summary>
+<summary><span dir="rtl">بكرة الجمعة</span></summary>
 <span class="fr">bokra el-gom3a</span>
 <span class="en">tomorrow is Friday</span>
 </details>
 
 <details class="frase">
-<summary>عندي تلات أيام أجازة</summary>
+<summary><span dir="rtl">عندي تلات أيام أجازة</span></summary>
 <span class="fr">3andi talat ayyam agaza</span>
 <span class="en">I have three days off (3–10 → plural)</span>
 </details>
 
 <details class="frase">
-<summary>الأسبوع اللي فات رحت مصر</summary>
+<summary><span dir="rtl">الأسبوع اللي فات رحت مصر</span></summary>
 <span class="fr">el-osbo3 elli faat ro7t masr</span>
 <span class="en">last week I went to Egypt</span>
 </details>
 
 <details class="frase">
-<summary>بصحى بدري الصبح</summary>
+<summary><span dir="rtl">بصحى بدري الصبح</span></summary>
 <span class="fr">bas7a badri el-sob7</span>
 <span class="en">I wake up early in the morning</span>
+</details>
+
+<details class="frase">
+<summary><span dir="rtl">الكتاب ده بميتين وخمسين جنيه</span></summary>
+<span class="fr">el-kitab da be-miteen w 5amsin geneih</span>
+<span class="en">this book costs two hundred and fifty pounds</span>
 </details>
 
 ## Exercises
@@ -171,7 +272,7 @@ Apply the number rule.
 
 <details class="ans">
 <summary>Show answer</summary>
-<span class="ar">يومين</span>
+<span class="ar" dir="rtl">يومين</span>
 <span class="fr">yomein (dual ‑ein)</span>
 </details>
 
@@ -179,7 +280,7 @@ Apply the number rule.
 
 <details class="ans">
 <summary>Show answer</summary>
-<span class="ar">تلات أيام</span>
+<span class="ar" dir="rtl">تلات أيام</span>
 <span class="fr">talat ayyam (3–10 → plural)</span>
 </details>
 
@@ -187,43 +288,77 @@ Apply the number rule.
 
 <details class="ans">
 <summary>Show answer</summary>
-<span class="ar">عشرين سنة</span>
+<span class="ar" dir="rtl">عشرين سنة</span>
 <span class="fr">3eshrin sana (11+ → singular)</span>
 </details>
 
-### Exercise 2 — Give the plural
+### Exercise 2 — Say the number
 
-**1.** كتاب *(book)*
+**1.** 47
 
 <details class="ans">
 <summary>Show answer</summary>
-<span class="ar">كتب</span>
+<span class="ar" dir="rtl">سبعة وأربعين</span>
+<span class="fr">sab3a w arbe3in (units first)</span>
+</details>
+
+**2.** 315
+
+<details class="ans">
+<summary>Show answer</summary>
+<span class="ar" dir="rtl">تلتمية وخمستاشر</span>
+<span class="fr">toltomeyya w 5amastashar</span>
+</details>
+
+**3.** 680
+
+<details class="ans">
+<summary>Show answer</summary>
+<span class="ar" dir="rtl">ستمية وتمانين</span>
+<span class="fr">settomeyya w tamanin</span>
+</details>
+
+**4.** 1000
+
+<details class="ans">
+<summary>Show answer</summary>
+<span class="ar" dir="rtl">ألف</span>
+<span class="fr">alf</span>
+</details>
+
+### Exercise 3 — Give the plural
+
+**1.** <span dir="rtl">كتاب</span> *(book)*
+
+<details class="ans">
+<summary>Show answer</summary>
+<span class="ar" dir="rtl">كتب</span>
 <span class="fr">kotob</span>
 </details>
 
-**2.** سنة *(year)*
+**2.** <span dir="rtl">سنة</span> *(year)*
 
 <details class="ans">
 <summary>Show answer</summary>
-<span class="ar">سنين</span>
-<span class="fr">seneen</span>
+<span class="ar" dir="rtl">سنين</span>
+<span class="fr">senin</span>
 </details>
 
-**3.** يوم *(day)*
+**3.** <span dir="rtl">يوم</span> *(day)*
 
 <details class="ans">
 <summary>Show answer</summary>
-<span class="ar">أيام</span>
+<span class="ar" dir="rtl">أيام</span>
 <span class="fr">ayyam</span>
 </details>
 
-### Exercise 3 — Translate into Arabic
+### Exercise 4 — Translate into Arabic
 
 **1.** today is Friday
 
 <details class="ans">
 <summary>Show answer</summary>
-<span class="ar">النهاردة الجمعة</span>
+<span class="ar" dir="rtl">النهاردة الجمعة</span>
 <span class="fr">el-naharda el-gom3a</span>
 </details>
 
@@ -231,7 +366,7 @@ Apply the number rule.
 
 <details class="ans">
 <summary>Show answer</summary>
-<span class="ar">الأسبوع الجاي</span>
+<span class="ar" dir="rtl">الأسبوع الجاي</span>
 <span class="fr">el-osbo3 el-gay</span>
 </details>
 
@@ -239,6 +374,6 @@ Apply the number rule.
 
 <details class="ans">
 <summary>Show answer</summary>
-<span class="ar">بصحى الفجر</span>
+<span class="ar" dir="rtl">بصحى الفجر</span>
 <span class="fr">bas7a el-fagr</span>
 </details>
