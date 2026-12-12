@@ -58,7 +58,7 @@ Egyptian verbs fall into a few families by the shape of their root. The prefixes
 |---------------|---------------|---------------|---------------|---------------|
 | Regular (solid root) | فهم - fehem (understand) | بفهم - bafham | بيفهم - biyifham | Speaking & Understanding |
 | Regular (solid root) | كتب - katab (write) | بكتب - baktib | بيكتب - biyiktib | Everyday Verbs |
-| Hollow (weak middle) | راح - raa7 (go) | بروح - baroo7 | بيروح - biyroo7 | Verbs of Movement |
+| Hollow (weak middle) | راح - raa7 (go) | بروح - baroo7 | بيروح - biyroo7 | [Ir, vir e voltar](Verbs_of_Movement_1.qmd) |
 | Hollow (weak middle) | نام - naam (sleep) | بنام - banam | بينام - biynam | Daily Routine |
 | Final-weak | صحى - se7i (wake up) | بصحى - bas7a | بيصحى - biys7a | Daily Routine |
 | Doubled | حب - 7abb (love) | بحب - ba7ebb | بيحب - biy7ebb | Liking, Wanting, Disliking |

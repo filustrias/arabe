@@ -23,6 +23,15 @@ A família (*el3eila*), quem é de quem, e frases com **ter**, **morar** e **tra
 | filhos | <span dir="rtl">أولاد</span> | awlad | <span dir="rtl">أولادي</span> | awladi |
 | família | <span dir="rtl">عيلة</span> | 3eila | <span dir="rtl">عيلتي</span> | 3elti |
 
+**Amigos e vizinhos**
+
+| Português | Árabe | Franco | meu / minha | Franco |
+|:--|--:|:--|--:|:--|
+| amigos | <span dir="rtl">أصحاب</span> | as7ab | <span dir="rtl">أصحابي</span> | as7abi |
+| vizinhos | <span dir="rtl">جيران</span> | giran | <span dir="rtl">جيراني</span> | girani |
+| colega (m) | <span dir="rtl">زميل</span> | zemil | <span dir="rtl">زميلي</span> | zemili |
+| colega (f) | <span dir="rtl">زميلة</span> | zemila | <span dir="rtl">زميلتي</span> | zemilti |
+
 ## De quem? E quem tem?
 
 As mesmas terminações servem para dizer **de quem é** (*ebn-*, filho) e **quem tem** (*3and-*, ter).
@@ -70,6 +79,31 @@ Primeiro a pessoa, depois *3and-* com a terminação dela: «minha esposa, ela t
 
 - **Cor e tamanho** vêm depois do objeto e concordam com ele: *bet kebir* (m), *3arabeyya zar2a* (f). Plural de coisas pede o adjetivo no feminino: *2omsan beda*, *kotob gedida*.
 - **Número:** dois = final *-ein* (*2alamein*); de 3 a 10, objeto no plural (*talat 2omsan*); de 11 em diante, no singular (*3eshrin 2alam*).
+
+## Não ter — ma3andish
+
+O mesmo *3and-*, com *ma* na frente e *-sh* no fim.
+
+| Pessoa | … não tem | Franco |
+|:--|--:|:--|
+| eu | <span dir="rtl">ما عنديش</span> | ma3andish |
+| você (m) | <span dir="rtl">ما عندكش</span> | ma3andaksh |
+| você (f) | <span dir="rtl">ما عندكيش</span> | ma3andekish |
+| ele | <span dir="rtl">ما عندوش</span> | ma3andush |
+| ela | <span dir="rtl">ما عندهاش</span> | ma3andahash |
+| nós | <span dir="rtl">ما عندناش</span> | ma3andenash |
+| vocês | <span dir="rtl">ما عندكوش</span> | ma3andokosh |
+| eles | <span dir="rtl">ما عندهمش</span> | ma3andohomsh |
+
+| Português | Árabe | Franco |
+|:--|--:|:--|
+| Ela tem amigos? | <span dir="rtl">هي عندها أصحاب؟</span> | heyya 3andaha as7ab? |
+| Sim, tem muitos amigos na sala de aula. | <span dir="rtl">أيوه، عندها أصحاب كتير في الفصل.</span> | aywa, 3andaha as7ab ketir fel fasl. |
+| Ela não tem relógio, tem celular. | <span dir="rtl">ما عندهاش ساعة، عندها موبايل.</span> | ma3andahash sa3a, 3andaha mobayl. |
+| Você tem câmera? (a um homem) | <span dir="rtl">عندك كاميرا؟</span> | 3andak kamera? |
+| Não, mas tenho um computador. | <span dir="rtl">لأ، بس عندي كمبيوتر.</span> | la2, bas 3andi kombyuter. |
+| Ele não tem tempo. | <span dir="rtl">ما عندوش وقت.</span> | ma3andush wa2t. |
+| Não temos as chaves. | <span dir="rtl">ما عندناش المفاتيح.</span> | ma3andenash elmafati7. |
 
 ## Morar — saken
 

@@ -56,6 +56,11 @@ A mesma pergunta serve para «a que horas?» e «que horas são?».
 | de manhã | <span dir="rtl">الصبح</span> | essob7 |
 | ao meio-dia / à tarde | <span dir="rtl">الضهر / بعد الضهر</span> | eddohr / ba3d eddohr |
 | à noite | <span dir="rtl">بالليل</span> | belleil |
+| daqui a pouco | <span dir="rtl">بعد شوية</span> | ba3d shwayya |
+| há pouco | <span dir="rtl">من شوية</span> | men shwayya |
+| depois de amanhã | <span dir="rtl">بعد بكرة</span> | ba3d bokra |
+| anteontem | <span dir="rtl">أول امبارح</span> | awwel embare7 |
+| há muito tempo | <span dir="rtl">من زمان</span> | men zaman |
 
 *Ba3d* vem antes de uma palavra (*ba3d essa3a sab3a*); *ba3dein* fica sozinho (*hakol ba3dein*).
 
@@ -74,6 +79,19 @@ A mesma pergunta serve para «a que horas?» e «que horas são?».
 | o ano passado | <span dir="rtl">السنة اللي فاتت</span> | essana elli fatet |
 | Vou viajar na próxima semana. | <span dir="rtl">هسافر الأسبوع الجاي.</span> | hasafer elosbo3 elgay. |
 | Eu o vi na semana passada. | <span dir="rtl">شفته الأسبوع اللي فات.</span> | shofto elosbo3 elli fat. |
+
+## Com que frequência?
+
+| Português | Árabe | Franco |
+|:--|--:|:--|
+| sempre | <span dir="rtl">دايماً</span> | dayman |
+| todo dia | <span dir="rtl">كل يوم</span> | kol yom |
+| muitas vezes | <span dir="rtl">كتير</span> | ketir |
+| às vezes | <span dir="rtl">ساعات</span> | sa3at |
+| raramente | <span dir="rtl">نادراً</span> | nadran |
+| nunca (com o verbo na negativa) | <span dir="rtl">أبداً</span> | abadan |
+| Acordo sempre cedo. | <span dir="rtl">دايماً بصحى بدري.</span> | dayman bas7a badri. |
+| Nunca bebo café à noite. | <span dir="rtl">ما بشربش قهوة بالليل أبداً.</span> | ma bashrabsh 2ahwa belleil abadan. |
 
 ## Como foi a tua semana?
 

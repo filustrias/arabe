@@ -3,6 +3,7 @@ project:
   output-dir: docs
   resources:
     - Colors_and_Sizes.html
+    - Prepositions_and_Place_Words.html
 book:
   title: ""
   author: ""
@@ -18,12 +19,12 @@ book:
         - This_and_That.qmd
         - The_Present_Tense.qmd
         - The_Past_Tense.qmd
+        - O_Futuro.qmd
         - Negation.qmd
         - Family.qmd
         - Introductions.qmd
         - Comparatives.qmd
         - Numbers_Plurals_and_the_Calendar.qmd
-        - Prepositions_and_Place_Words.qmd
         - Pronouns_and_the_Nominal_Sentence.qmd
         - Saying_Telling_and_Hearing.qmd
         - Speaking_and_Understanding.qmd
@@ -37,9 +38,6 @@ book:
         - Work.qmd
         - Daily_Routine.qmd
         - Everyday_Verbs.qmd
-        - samar_futuro.qmd
-        - samar_futuro_improved.qmd
-        - samar_3and_possession.qmd
         - horas_e_tempo.qmd
     - part: "Pimsleur"
       chapters:
