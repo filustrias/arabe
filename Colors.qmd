@@ -88,19 +88,19 @@ O artigo *el-* decide. Se o nome tem *el-* e a cor também, é «o vestido verme
 | Português | Árabe | Franco |
 |:--|--:|:--|
 | Que cor é esta? | <span dir="rtl">ده لون إيه؟</span> | da lon eih? |
-| Que cor você quer? (a uma mulher) | <span dir="rtl">عايزة لون إيه؟</span> | 3ayza lon eih? |
-| De que cor é o seu carro? (a um homem) | <span dir="rtl">لون عربيتك إيه؟</span> | lon 3arabeyyetak eih? |
+| Que cor tu queres? (a uma mulher) | <span dir="rtl">عايزة لون إيه؟</span> | 3ayza lon eih? |
+| De que cor é o teu carro? (a um homem) | <span dir="rtl">لون عربيتك إيه؟</span> | lon 3arabeyyetak eih? |
 | Tem deste em preto? | <span dir="rtl">فيه منه إسود؟</span> | fih menno eswed? |
 | Tem um tamanho maior? | <span dir="rtl">فيه مقاس أكبر؟</span> | fih ma2as akbar? |
 | Esta calça está apertada. | <span dir="rtl">البنطلون ده ضيق.</span> | elbantalon da dayya2. |
 | Esta blusa está larga. | <span dir="rtl">البلوزة دي واسعة.</span> | elbluza di was3a. |
 | A camisa azul é mais bonita. | <span dir="rtl">القميص الأزرق أحلى.</span> | el2amis elazra2 a7la. |
 
-Para preços e «vou levar este», veja [Isto e aquilo](This_and_That.qmd). Para «maior» e «mais bonito», veja [Comparar e medir](Comparatives.qmd).
+Para preços e «vou levar este», vê [Isto e aquilo](This_and_That.qmd). Para «maior» e «mais bonito», vê [Comparar e medir](Comparatives.qmd).
 
 ## Pratique
 
-Diga em árabe antes de abrir as respostas.
+Diz em árabe antes de abrir as respostas.
 
 1. o carro vermelho
 2. O carro é vermelho.

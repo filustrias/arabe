@@ -17,8 +17,8 @@ Três verbos para o que em português é quase sempre «estudar». No franco: *3
 | Pessoa | Curso | Franco | Aprender | Franco | Revisar | Franco |
 |:--|--:|:--|--:|:--|--:|:--|
 | eu | <span dir="rtl">بدرس</span> | badres | <span dir="rtl">بتعلم</span> | bat3allem | <span dir="rtl">بذاكر</span> | bazaker |
-| você (m) | <span dir="rtl">بتدرس</span> | betedres | <span dir="rtl">بتتعلم</span> | betet3allem | <span dir="rtl">بتذاكر</span> | betzaker |
-| você (f) | <span dir="rtl">بتدرسي</span> | betedresi | <span dir="rtl">بتتعلمي</span> | betet3allemi | <span dir="rtl">بتذاكري</span> | betzakri |
+| tu (m) | <span dir="rtl">بتدرس</span> | betedres | <span dir="rtl">بتتعلم</span> | betet3allem | <span dir="rtl">بتذاكر</span> | betzaker |
+| tu (f) | <span dir="rtl">بتدرسي</span> | betedresi | <span dir="rtl">بتتعلمي</span> | betet3allemi | <span dir="rtl">بتذاكري</span> | betzakri |
 | ele | <span dir="rtl">بيدرس</span> | beyedres | <span dir="rtl">بيتعلم</span> | beyet3allem | <span dir="rtl">بيذاكر</span> | beyzaker |
 | ela | <span dir="rtl">بتدرس</span> | betedres | <span dir="rtl">بتتعلم</span> | betet3allem | <span dir="rtl">بتذاكر</span> | betzaker |
 | nós | <span dir="rtl">بندرس</span> | benedres | <span dir="rtl">بنتعلم</span> | benet3allem | <span dir="rtl">بنذاكر</span> | benzaker |
@@ -57,10 +57,10 @@ As línguas estão em [Falar e entender](Speaking_and_Understanding.qmd).
 
 | Português | Árabe | Franco |
 |:--|--:|:--|
-| O que você estuda? (a uma mulher) | <span dir="rtl">بتدرسي إيه؟</span> | betedresi eih? |
+| O que tu estudas? (a uma mulher) | <span dir="rtl">بتدرسي إيه؟</span> | betedresi eih? |
 | Minha filha estuda medicina na universidade. | <span dir="rtl">بنتي بتدرس طب في الجامعة.</span> | benti betedres tebb fel gam3a. |
 | O irmão dela estuda direito. | <span dir="rtl">أخوها بيدرس حقوق.</span> | a5uha beyedres 7o2u2. |
-| Você estuda ou trabalha? (a um homem) | <span dir="rtl">بتدرس ولا بتشتغل؟</span> | betedres walla beteshta8al? |
+| Tu estudas ou trabalhas? (a um homem) | <span dir="rtl">بتدرس ولا بتشتغل؟</span> | betedres walla beteshta8al? |
 | Trabalho, mas aprendo línguas no tempo livre. | <span dir="rtl">بشتغل، بس بتعلم لغات في وقت فراغي.</span> | bashta8al, bas bat3allem lo8at fi wa2t fara8i. |
 | Minha esposa está aprendendo a tocar piano. | <span dir="rtl">مراتي بتتعلم تعزف بيانو.</span> | merati betet3allem te3zef biano. |
 | Meu irmão ensina inglês. | <span dir="rtl">أخويا بيدرّس إنجليزي.</span> | a5uya beydarres engelizi. |
@@ -74,13 +74,13 @@ As línguas estão em [Falar e entender](Speaking_and_Understanding.qmd).
 
 ## Pratique
 
-Diga em árabe antes de abrir as respostas.
+Diz em árabe antes de abrir as respostas.
 
 1. Estou aprendendo árabe.
 2. O filho deles estuda engenharia.
 3. Minha irmã está aprendendo a tocar alaúde.
 4. Nós estudamos (revisamos) todos os dias.
-5. Você estuda na universidade? (a um homem)
+5. Tu estudas na universidade? (a um homem)
 6. Minha filha tem prova hoje.
 
 <details>

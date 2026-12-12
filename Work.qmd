@@ -1,8 +1,8 @@
 # Trabalho {.unnumbered}
 
-O que você faz, onde trabalha e como é o seu dia de trabalho. A conjugação completa está em [trabalhar](Everyday_Verbs.qmd#eshta8al). No franco: *3* = <span dir="rtl">ع</span>, *7* = <span dir="rtl">ح</span>, *5* = <span dir="rtl">خ</span>, *8* = <span dir="rtl">غ</span>, *2* = <span dir="rtl">ء</span> ou <span dir="rtl">ق</span>.
+O que tu fazes, onde trabalhas e como é o teu dia de trabalho. A conjugação completa está em [trabalhar](Everyday_Verbs.qmd#eshta8al). No franco: *3* = <span dir="rtl">ع</span>, *7* = <span dir="rtl">ح</span>, *5* = <span dir="rtl">خ</span>, *8* = <span dir="rtl">غ</span>, *2* = <span dir="rtl">ء</span> ou <span dir="rtl">ق</span>.
 
-## O que você faz? Onde?
+## O que tu fazes? Onde?
 
 A profissão vem **direto** depois do verbo, sem «como». O lugar pede *fi* (em).
 
@@ -18,11 +18,11 @@ A profissão vem **direto** depois do verbo, sem «como». O lugar pede *fi* (em
 
 | Português | A um homem | Franco | A uma mulher | Franco |
 |:--|--:|:--|--:|:--|
-| **O que você faz?** | <span dir="rtl">بتشتغل إيه؟</span> | beteshta8al eih? | <span dir="rtl">بتشتغلي إيه؟</span> | beteshta8ali eih? |
-| **Onde você trabalha?** | <span dir="rtl">بتشتغل فين؟</span> | beteshta8al fein? | <span dir="rtl">بتشتغلي فين؟</span> | beteshta8ali fein? |
+| **O que tu fazes?** | <span dir="rtl">بتشتغل إيه؟</span> | beteshta8al eih? | <span dir="rtl">بتشتغلي إيه؟</span> | beteshta8ali eih? |
+| **Onde tu trabalhas?** | <span dir="rtl">بتشتغل فين؟</span> | beteshta8al fein? | <span dir="rtl">بتشتغلي فين؟</span> | beteshta8ali fein? |
 | **Onde exatamente?** | <span dir="rtl">فين بالظبط؟</span> | fein bezzabt? | <span dir="rtl">فين بالظبط؟</span> | fein bezzabt? |
-| **Trabalha lá há quanto tempo?** | <span dir="rtl">بتشتغل هناك من إمتى؟</span> | beteshta8al henak men emta? | <span dir="rtl">بتشتغلي هناك من إمتى؟</span> | beteshta8ali henak men emta? |
-| **Gosta do seu trabalho?** | <span dir="rtl">بتحب شغلك؟</span> | bet7ebb sho8lak? | <span dir="rtl">بتحبي شغلك؟</span> | bet7ebbi sho8lek? |
+| **Tu trabalhas lá há quanto tempo?** | <span dir="rtl">بتشتغل هناك من إمتى؟</span> | beteshta8al henak men emta? | <span dir="rtl">بتشتغلي هناك من إمتى؟</span> | beteshta8ali henak men emta? |
+| **Tu gostas do teu trabalho?** | <span dir="rtl">بتحب شغلك؟</span> | bet7ebb sho8lak? | <span dir="rtl">بتحبي شغلك؟</span> | bet7ebbi sho8lek? |
 
 ## Profissões
 
@@ -70,21 +70,21 @@ O feminino quase sempre só ganha um *-a*.
 | Estou de férias. | <span dir="rtl">أنا في أجازة.</span> | ana fi agaza. |
 | Procuro um trabalho novo. | <span dir="rtl">بدور على شغل جديد.</span> | badawwar 3ala sho8l gedid. |
 
-## Conversa: o que você faz?
+## Conversa: o que tu fazes?
 
 | Português | Árabe | Franco |
 |:--|--:|:--|
-| **Amr:** O que você faz? | <span dir="rtl">بتشتغلي إيه؟</span> | beteshta8ali eih? |
+| **Amr:** O que tu fazes? | <span dir="rtl">بتشتغلي إيه؟</span> | beteshta8ali eih? |
 | **Dalia:** Trabalho como médica num hospital. | <span dir="rtl">بشتغل دكتورة في مستشفى.</span> | bashta8al doktora fi mostashfa. |
 | **Amr:** Onde exatamente? | <span dir="rtl">فين بالظبط؟</span> | fein bezzabt? |
-| **Dalia:** Num hospital grande no Cairo. E você? | <span dir="rtl">في مستشفى كبيرة في القاهرة. وإنتَ؟</span> | fi mostashfa kebira fel 2ahera. w enta? |
+| **Dalia:** Num hospital grande no Cairo. E tu? | <span dir="rtl">في مستشفى كبيرة في القاهرة. وإنتَ؟</span> | fi mostashfa kebira fel 2ahera. w enta? |
 | **Amr:** Sou engenheiro, trabalho numa empresa. | <span dir="rtl">أنا مهندس، بشتغل في شركة.</span> | ana mohandes, bashta8al fi sherka. |
 
 ## Pratique
 
-Diga em árabe antes de abrir as respostas.
+Diz em árabe antes de abrir as respostas.
 
-1. O que você faz? (a um homem)
+1. O que tu fazes? (a um homem)
 2. Minha irmã é engenheira.
 3. Trabalho num escritório pequeno.
 4. O marido dela trabalha num restaurante.

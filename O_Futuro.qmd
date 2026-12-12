@@ -1,16 +1,16 @@
 # O futuro {.unnumbered}
 
-O que você vai fazer amanhã, na próxima semana, nas férias. No franco: *3* = <span dir="rtl">ع</span>, *7* = <span dir="rtl">ح</span>, *5* = <span dir="rtl">خ</span>, *8* = <span dir="rtl">غ</span>, *2* = <span dir="rtl">ء</span> ou <span dir="rtl">ق</span>.
+O que tu vais fazer amanhã, na próxima semana, nas férias. No franco: *3* = <span dir="rtl">ع</span>, *7* = <span dir="rtl">ح</span>, *5* = <span dir="rtl">خ</span>, *8* = <span dir="rtl">غ</span>, *2* = <span dir="rtl">ء</span> ou <span dir="rtl">ق</span>.
 
-## A regra: tire o b-, ponha o h-
+## A regra: tira o b-, põe o h-
 
 O futuro é o presente com outra letra na frente. O resto do verbo não muda.
 
 | Pessoa | Viajo (costume) | Franco | Vou viajar (plano) | Franco |
 |:--|--:|:--|--:|:--|
 | eu | <span dir="rtl">بسافر</span> | basafer | <span dir="rtl">هسافر</span> | hasafer |
-| você (m) | <span dir="rtl">بتسافر</span> | betsafer | <span dir="rtl">هتسافر</span> | hatsafer |
-| você (f) | <span dir="rtl">بتسافري</span> | betsafri | <span dir="rtl">هتسافري</span> | hatsafri |
+| tu (m) | <span dir="rtl">بتسافر</span> | betsafer | <span dir="rtl">هتسافر</span> | hatsafer |
+| tu (f) | <span dir="rtl">بتسافري</span> | betsafri | <span dir="rtl">هتسافري</span> | hatsafri |
 | ele | <span dir="rtl">بيسافر</span> | beysafer | <span dir="rtl">هيسافر</span> | haysafer |
 | ela | <span dir="rtl">بتسافر</span> | betsafer | <span dir="rtl">هتسافر</span> | hatsafer |
 | nós | <span dir="rtl">بنسافر</span> | bensafer | <span dir="rtl">هنسافر</span> | hansafer |
@@ -46,23 +46,23 @@ Todos na forma do «eu».
 
 | Português | Árabe | Franco |
 |:--|--:|:--|
-| O que você vai fazer amanhã? (a um homem) | <span dir="rtl">هتعمل إيه بكرة؟</span> | hate3mel eih bokra? |
-| O que você vai fazer amanhã? (a uma mulher) | <span dir="rtl">هتعملي إيه بكرة؟</span> | hate3meli eih bokra? |
+| O que tu vais fazer amanhã? (a um homem) | <span dir="rtl">هتعمل إيه بكرة؟</span> | hate3mel eih bokra? |
+| O que tu vais fazer amanhã? (a uma mulher) | <span dir="rtl">هتعملي إيه بكرة؟</span> | hate3meli eih bokra? |
 | O que vocês vão fazer no próximo fim de semana? | <span dir="rtl">هتعملوا إيه الويك إند الجاي؟</span> | hate3melu eih elweekend elgay? |
 | O que vamos fazer amanhã? | <span dir="rtl">هنعمل إيه بكرة؟</span> | hane3mel eih bokra? |
-| Quanto tempo você vai ficar lá? (a um homem) | <span dir="rtl">هتقعد هناك قد إيه؟</span> | hato23od henak 2add eih? |
+| Quanto tempo tu vais ficar lá? (a um homem) | <span dir="rtl">هتقعد هناك قد إيه؟</span> | hato23od henak 2add eih? |
 | Para onde vocês gostam de viajar no verão? | <span dir="rtl">بتحبوا تسافروا فين في الصيف؟</span> | bet7ebbu tsafru fein fel seif? |
 
 ## Planos
 
-Para os dias e as semanas, veja [Horas e tempo](horas_e_tempo.qmd).
+Para os dias e as semanas, vê [Horas e tempo](horas_e_tempo.qmd).
 
 | Português | Árabe | Franco |
 |:--|--:|:--|
 | Vou comer peixe amanhã. | <span dir="rtl">هاكل سمك بكرة.</span> | hakol samak bokra. |
 | Vamos comer fava. | <span dir="rtl">هناكل فول.</span> | hanakol ful. |
 | Ele vai beber café amanhã de manhã. | <span dir="rtl">هيشرب قهوة بكرة الصبح.</span> | hayeshrab 2ahwa bokra essob7. |
-| Você vai assistir ao jogo? (a um homem) | <span dir="rtl">هتتفرج على الماتش؟</span> | hatetfarrag 3al match? |
+| Tu vais assistir ao jogo? (a um homem) | <span dir="rtl">هتتفرج على الماتش؟</span> | hatetfarrag 3al match? |
 | Ela vai dormir cedo. | <span dir="rtl">هي هتنام بدري.</span> | heyya hatnam badri. |
 | Eles vão jogar bola na próxima semana. | <span dir="rtl">هيلعبوا كورة الأسبوع الجاي.</span> | hayel3abu kora elosbo3 elgay. |
 | Minha filha vai tocar piano amanhã. | <span dir="rtl">بنتي هتعزف بيانو بكرة.</span> | benti hate3zef biano bokra. |
@@ -85,20 +85,20 @@ Para os dias e as semanas, veja [Horas e tempo](horas_e_tempo.qmd).
 | Português | Árabe | Franco |
 |:--|--:|:--|
 | **Ahmed:** Amanhã vou viajar para Alexandria de trem, de manhã. | <span dir="rtl">بكرة هسافر إسكندرية بالقطر الصبح.</span> | bokra hasafer eskendereyya bel 2atr essob7. |
-| **Mona:** Que sorte a sua! Quanto tempo vai ficar lá? | <span dir="rtl">يا بختك! هتقعد هناك قد إيه؟</span> | ya ba5tak! hato23od henak 2add eih? |
+| **Mona:** Que sorte a tua! Quanto tempo vais ficar lá? | <span dir="rtl">يا بختك! هتقعد هناك قد إيه؟</span> | ya ba5tak! hato23od henak 2add eih? |
 | **Ahmed:** Vou ficar uma semana, e vou nadar no mar todo dia. | <span dir="rtl">هقعد أسبوع، وهعوم في البحر كل يوم.</span> | ha23od osbo3, w ha3um fel ba7r kol yom. |
-| **Mona:** Está bem. Vou terminar o trabalho amanhã e ligo para você, para a gente se encontrar. | <span dir="rtl">طيب، أنا هخلص الشغل بكرة وهكلمك عشان نتقابل.</span> | tayyeb, ana ha5allas eshsho8l bokra w hakallemak 3ashan net2abel. |
+| **Mona:** Está bem. Vou terminar o trabalho amanhã e te ligo, para a gente se encontrar. | <span dir="rtl">طيب، أنا هخلص الشغل بكرة وهكلمك عشان نتقابل.</span> | tayyeb, ana ha5allas eshsho8l bokra w hakallemak 3ashan net2abel. |
 
 ## Pratique
 
-Diga em árabe antes de abrir as respostas.
+Diz em árabe antes de abrir as respostas.
 
 1. Vou beber café.
 2. Ele vai viajar na próxima semana.
 3. Não vou comer agora.
 4. Minha esposa vai comprar uma bolsa nova.
 5. Vamos ficar três dias no Cairo.
-6. O que você vai fazer hoje à noite? (a uma mulher)
+6. O que tu vais fazer hoje à noite? (a uma mulher)
 
 <details>
 <summary>Ver respostas</summary>

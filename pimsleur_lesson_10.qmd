@@ -6,11 +6,11 @@ O narrador repete estes comandos em todas as aulas.
 
 | Árabe | Franco | Português |
 |--:|:--|:--|
-| <span dir="rtl">اسمع المحادثة التليفونية دي</span> | esma3 elmo7adsa ettelefoneyya di | Ouça esta conversa telefônica. |
-| <span dir="rtl">اسمع وعيد</span> | esma3 w 3id | Ouça e repita. |
-| <span dir="rtl">اسمع مرة تانية</span> | esma3 marra tanya | Ouça mais uma vez. |
-| <span dir="rtl">اسمع دلوقتي</span> | esma3 delwa2ti | Ouça agora. |
-| <span dir="rtl">قوليلي</span> | 2olili | Diga-me (a uma mulher). |
+| <span dir="rtl">اسمع المحادثة التليفونية دي</span> | esma3 elmo7adsa ettelefoneyya di | Ouve esta conversa telefônica. |
+| <span dir="rtl">اسمع وعيد</span> | esma3 w 3id | Ouve e repete. |
+| <span dir="rtl">اسمع مرة تانية</span> | esma3 marra tanya | Ouve mais uma vez. |
+| <span dir="rtl">اسمع دلوقتي</span> | esma3 delwa2ti | Ouve agora. |
+| <span dir="rtl">قوليلي</span> | 2olili | Diz-me (a uma mulher). |
 
 *3id* (عيد) = «repete, faz de novo»; o *3* é o ع. Em *2olili*, o *2* é a hamza que no Cairo substitui o ق.
 
@@ -50,7 +50,7 @@ Marcar e perguntar as horas. Novidades: números 3, 4 e 5, o futuro com *ha-*, *
 
 | Árabe | Franco | Português |
 |--:|:--|:--|
-| <span dir="rtl">لا مؤاخذة يا أستاذ، الساعة كام؟</span> | la mo2a5za ya ostaz, essa3a kam? | desculpe, senhor, que horas são? |
+| <span dir="rtl">لا مؤاخذة يا أستاذ، الساعة كام؟</span> | la mo2a5za ya ostaz, essa3a kam? | desculpa, senhor, que horas são? |
 | <span dir="rtl">الساعة كام دلوقتي؟</span> | essa3a kam delwa2ti? | que horas são agora? |
 | <span dir="rtl">الساعة واحدة دلوقتي.</span> | essa3a wa7da delwa2ti. | agora é uma hora. |
 | <span dir="rtl">الساعة اتنين</span> | essa3a etnein | são duas |

@@ -204,7 +204,7 @@ Notas de pronúncia: em *momassel* o ث diz-se *s*; em *musii2i* e *sawwaa2* o �
 
 ## Exercícios
 
-### 1. Traduza para árabe
+### 1. Traduz para árabe
 
 1. Quem é este senhor?
 2. Este é o meu amigo. Chama-se Karim.
@@ -226,7 +226,7 @@ Notas de pronúncia: em *momassel* o ث diz-se *s*; em *musii2i* e *sawwaa2* o �
 | 6 | <span dir="rtl">إنتَ عارف المدام دي؟</span> | enta 3aref el-madaam di? |
 :::
 
-### 2. Passe para o feminino
+### 2. Passa para o feminino
 
 | Nº | Árabe | Franco |
 |:--|--:|:--|
@@ -248,7 +248,7 @@ Notas de pronúncia: em *momassel* o ث diz-se *s*; em *musii2i* e *sawwaa2* o �
 | 5 | <span dir="rtl">هي مش جرسونة</span> | heyya mesh garsoona |
 :::
 
-### 3. Passe para a negativa
+### 3. Passa para a negativa
 
 | Nº | Árabe | Franco |
 |:--|--:|:--|
@@ -268,7 +268,7 @@ Notas de pronúncia: em *momassel* o ث diz-se *s*; em *musii2i* e *sawwaa2* o �
 | 4 | <span dir="rtl">أنا مش عارفه</span> | ana mesh 3arfo |
 :::
 
-### 4. Complete com ده ou دي
+### 4. Completa com ده ou دي
 
 | Nº | Árabe | Franco |
 |:--|--:|:--|

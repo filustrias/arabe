@@ -6,11 +6,11 @@ O narrador repete estes comandos em todas as aulas.
 
 | Árabe | Franco | Português |
 |--:|:--|:--|
-| <span dir="rtl">اسمع المحادثة التليفونية دي</span> | esma3 elmo7adsa ettelefoneyya di | Ouça esta conversa telefônica. |
-| <span dir="rtl">اسمع وعيد</span> | esma3 w 3id | Ouça e repita. |
-| <span dir="rtl">اسمع مرة تانية</span> | esma3 marra tanya | Ouça mais uma vez. |
-| <span dir="rtl">اسمع دلوقتي</span> | esma3 delwa2ti | Ouça agora. |
-| <span dir="rtl">قوليلي</span> | 2olili | Diga-me (a uma mulher). |
+| <span dir="rtl">اسمع المحادثة التليفونية دي</span> | esma3 elmo7adsa ettelefoneyya di | Ouve esta conversa telefônica. |
+| <span dir="rtl">اسمع وعيد</span> | esma3 w 3id | Ouve e repete. |
+| <span dir="rtl">اسمع مرة تانية</span> | esma3 marra tanya | Ouve mais uma vez. |
+| <span dir="rtl">اسمع دلوقتي</span> | esma3 delwa2ti | Ouve agora. |
+| <span dir="rtl">قوليلي</span> | 2olili | Diz-me (a uma mulher). |
 
 *3id* (عيد) = «repete, faz de novo»; o *3* é o ع. Em *2olili*, o *2* é a hamza que no Cairo substitui o ق.
 
@@ -25,7 +25,7 @@ Uma americana e o marido, Jack, num restaurante no Cairo.
 | Garçom | <span dir="rtl">تحبوا تشربوا حاجة؟</span> | te7ebbu teshrabu 7aga? | Querem beber alguma coisa? |
 | Mulher | <span dir="rtl">أيوه، من فضلك. عندك إيه؟</span> | aywa, men fadlak. 3andak eih? | Sim, por favor. O que tem? |
 | Garçom | <span dir="rtl">شاي أو قهوة يا مدام.</span> | shay aw 2ahwa ya madam. | Chá ou café, senhora. |
-| Mulher | <span dir="rtl">جاك، تحب تشرب شوية قهوة؟</span> | jack, te7ebb teshrab shwayyet 2ahwa? | Jack, quer beber um pouco de café? |
+| Mulher | <span dir="rtl">جاك، تحب تشرب شوية قهوة؟</span> | jack, te7ebb teshrab shwayyet 2ahwa? | Jack, queres beber um pouco de café? |
 | Jack | <span dir="rtl">لأ، مش قهوة. شاي. أحب أشرب شوية شاي.</span> | la2, mesh 2ahwa. shay. a7ebb ashrab shwayyet shay. | Não, café não. Chá. Queria beber um pouco de chá. |
 | Mulher | <span dir="rtl">جوزي يحب يشرب شاي.</span> | gozi ye7ebb yeshrab shay. | Meu marido quer beber chá. |
 | Garçom | <span dir="rtl">طيب، واحد شاي. وإنتي يا مدام؟</span> | tayyeb, wa7ed shay. w enti ya madam? | Está bem, um chá. E a senhora? |
@@ -41,7 +41,7 @@ Pedir bebidas para duas pessoas num restaurante e, depois, apresentar-se e dizer
 | Árabe | Franco | Português |
 |--:|:--|:--|
 | <span dir="rtl">تحبوا تشربوا</span> | te7ebbu teshrabu | vocês querem beber |
-| <span dir="rtl">عندك إيه؟</span> | 3andak eih? | o que você (m) tem? |
+| <span dir="rtl">عندك إيه؟</span> | 3andak eih? | o que tu (m) tens? |
 | <span dir="rtl">أو</span> | aw | ou |
 | <span dir="rtl">جوزي</span> | gozi | meu marido |
 | <span dir="rtl">يحب يشرب</span> | ye7ebb yeshrab | ele quer beber |
@@ -60,8 +60,8 @@ Pedir bebidas para duas pessoas num restaurante e, depois, apresentar-se e dizer
 | Pessoa | Árabe | Franco | Português |
 |:--|--:|:--|:--|
 | eu | <span dir="rtl">أحب أشرب</span> | a7ebb ashrab | quero beber |
-| você (m) | <span dir="rtl">تحب تشرب</span> | te7ebb teshrab | você quer beber |
-| você (f) | <span dir="rtl">تحبي تشربي</span> | te7ebbi teshrabi | você quer beber |
+| tu (m) | <span dir="rtl">تحب تشرب</span> | te7ebb teshrab | tu queres beber |
+| tu (f) | <span dir="rtl">تحبي تشربي</span> | te7ebbi teshrabi | tu queres beber |
 | ele | <span dir="rtl">يحب يشرب</span> | ye7ebb yeshrab | ele quer beber |
 | ela | <span dir="rtl">تحب تشرب</span> | te7ebb teshrab | ela quer beber |
 | nós | <span dir="rtl">نحب نشرب</span> | ne7ebb neshrab | queremos beber |
@@ -70,7 +70,7 @@ Pedir bebidas para duas pessoas num restaurante e, depois, apresentar-se e dizer
 | Árabe | Franco | Português |
 |--:|:--|:--|
 | <span dir="rtl">تحبوا تشربوا حاجة؟</span> | te7ebbu teshrabu 7aga? | querem beber alguma coisa? |
-| <span dir="rtl">جاك، تحب تشرب شوية قهوة؟</span> | jack, te7ebb teshrab shwayyet 2ahwa? | Jack, quer beber um pouco de café? |
+| <span dir="rtl">جاك، تحب تشرب شوية قهوة؟</span> | jack, te7ebb teshrab shwayyet 2ahwa? | Jack, queres beber um pouco de café? |
 | <span dir="rtl">إحنا نحب نشرب شاي.</span> | e7na ne7ebb neshrab shay. | nós queremos beber chá. |
 
 **2. Meu marido quer…** *Gozi* + verbo com *ye-*, porque o marido é «ele».
@@ -109,7 +109,7 @@ Pedir bebidas para duas pessoas num restaurante e, depois, apresentar-se e dizer
 | <span dir="rtl">أهلًا وسهلًا، أنا الأستاذ رمزي.</span> | ahlan w sahlan, ana el ostaz ramzi. | seja bem-vinda, sou o Sr. Ramzi. |
 | <span dir="rtl">اتشرفت يا أستاذ.</span> | etsharraft ya ostaz. | muito prazer, senhor. |
 
-**7. Morar — saken.** É uma forma sem *b-* que concorda como adjetivo: *saken* (m), *sakna* (f), *sakneen* (plural). Serve para eu, você, ele, ela…
+**7. Morar — saken.** É uma forma sem *b-* que concorda como adjetivo: *saken* (m), *sakna* (f), *sakneen* (plural). Serve para eu, tu, ele, ela…
 
 | Pessoa | Árabe | Franco | Português |
 |:--|--:|:--|:--|
@@ -119,8 +119,8 @@ Pedir bebidas para duas pessoas num restaurante e, depois, apresentar-se e dizer
 
 | Árabe | Franco | Português |
 |--:|:--|:--|
-| <span dir="rtl">إنتَ ساكن فين؟</span> | enta saken fein? | onde você mora? (m) |
-| <span dir="rtl">إنتي ساكنة فين؟</span> | enti sakna fein? | onde você mora? (f) |
+| <span dir="rtl">إنتَ ساكن فين؟</span> | enta saken fein? | onde tu moras? (m) |
+| <span dir="rtl">إنتي ساكنة فين؟</span> | enti sakna fein? | onde tu moras? (f) |
 | <span dir="rtl">إحنا ساكنين في القاهرة.</span> | e7na sakneen fel 2ahera. | nós moramos no Cairo. |
 
 No dia a dia, o Cairo também é chamado simplesmente *masr* (مصر), o mesmo nome do Egito.

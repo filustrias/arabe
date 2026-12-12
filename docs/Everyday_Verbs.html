@@ -683,7 +683,7 @@ try { var d = document.documentElement, f = localStorage.getItem("leitura-fonte"
 </header>
 
 
-<p>Escolha um verbo para ver a raiz, a conjugação, o particípio e frases de exemplo. No franco: <em>3</em> = <span dir="rtl">ع</span>, <em>7</em> = <span dir="rtl">ح</span>, <em>5</em> = <span dir="rtl">خ</span>, <em>8</em> = <span dir="rtl">غ</span>, <em>2</em> = <span dir="rtl">ء</span> ou <span dir="rtl">ق</span>.</p>
+<p>Escolhe um verbo para ver a raiz, a conjugação, o particípio e frases de exemplo. No franco: <em>3</em> = <span dir="rtl">ع</span>, <em>7</em> = <span dir="rtl">ح</span>, <em>5</em> = <span dir="rtl">خ</span>, <em>8</em> = <span dir="rtl">غ</span>, <em>2</em> = <span dir="rtl">ء</span> ou <span dir="rtl">ق</span>.</p>
 <style>
 .vb-barra { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; margin: 1rem 0 .75rem; }
 .vb-barra input { flex: 1 1 16rem; font: inherit; padding: .5rem .75rem; color: var(--c-text); background: var(--c-bg-elv); border: 1px solid var(--c-text); border-radius: 4px; }
@@ -727,13 +727,13 @@ try { var d = document.documentElement, f = localStorage.getItem("leitura-fonte"
   <div class="vb-painel" id="vb-painel" aria-live="polite">
     <h3 style="margin-top:0" class="anchored">Como funciona</h3>
     <p>Quase todo verbo árabe nasce de <strong>três consoantes</strong>, a raiz. De <span dir="rtl">ك ت ب</span> (k-t-b) vêm <em>katab</em> (escreveu), <em>kateb</em> (que escreveu) e <em>ketab</em> (livro).</p>
-    <p>O verbo aparece na lista na forma «ele fez», como nos dicionários: <em>katab</em>. Ao abrir um verbo, você escolhe o tempo e a forma afirmativa ou negativa:</p>
+    <p>O verbo aparece na lista na forma «ele fez», como nos dicionários: <em>katab</em>. Ao abrir um verbo, tu escolhes o tempo e a forma afirmativa ou negativa:</p>
     <ul>
       <li><strong>Presente:</strong> <em>b-</em> na frente: <em>bakteb</em> (escrevo).</li>
       <li><strong>Passado:</strong> a terminação mostra a pessoa: <em>katabt</em> (escrevi).</li>
       <li><strong>Futuro:</strong> <em>h-</em> na frente: <em>hakteb</em> (vou escrever).</li>
       <li><strong>Ter que…:</strong> o verbo sem <em>b-</em>: <em>lazem akteb</em> (tenho que escrever). A mesma forma serve depois de <em>3ayez</em> (quero) e <em>momken</em> (posso).</li>
-      <li><strong>Ordem:</strong> <em>ekteb!</em> (escreva!).</li>
+      <li><strong>Ordem:</strong> <em>ekteb!</em> (escreve!).</li>
       <li><strong>Negativa:</strong> <em>ma…sh</em> em volta do verbo no presente, no passado e na ordem; <em>mesh</em> antes do verbo no futuro e com <em>lazem</em>.</li>
     </ul>
   </div>
@@ -756,9 +756,10 @@ try { var d = document.documentElement, f = localStorage.getItem("leitura-fonte"
   function ar(s) { return '<span dir="rtl">' + s + "</span>"; }
   function ital(s) { return s.replace(/\*([^*]+)\*/g, "<em>$1</em>"); }
   function simples(s) { return s.toLowerCase().normalize("NFD").replace(/[̀-ًͯ-ٕ]/g, "").replace(/[أإآ]/g, "ا").replace(/ى/g, "ي"); }
+  var DIR = /^(Árabe|Pronome|Verbo)$/;   // colunas em árabe, alinhadas à direita
   function tabela(cab, linhas) {
-    return '<table class="table"><thead><tr>' + cab.map(function (c) { return '<th style="text-align:' + (c === "Árabe" ? "right" : "left") + '">' + c + "</th>"; }).join("") + "</tr></thead><tbody>" +
-      linhas.map(function (l) { return "<tr>" + l.map(function (c, i) { return '<td style="text-align:' + (cab[i] === "Árabe" ? "right" : "left") + '">' + c + "</td>"; }).join("") + "</tr>"; }).join("") + "</tbody></table>";
+    return '<table class="table"><thead><tr>' + cab.map(function (c) { return '<th style="text-align:' + (DIR.test(c) ? "right" : "left") + '">' + c + "</th>"; }).join("") + "</tr></thead><tbody>" +
+      linhas.map(function (l) { return "<tr>" + l.map(function (c, i) { return '<td style="text-align:' + (DIR.test(cab[i]) ? "right" : "left") + '">' + c + "</td>"; }).join("") + "</tr>"; }).join("") + "</tbody></table>";
   }
 
   function desenharLista() {
@@ -778,11 +779,11 @@ try { var d = document.documentElement, f = localStorage.getItem("leitura-fonte"
 
   function conjugacao() {
     if (tempo === "imperativo" && atual.o.semImp) return '<p>Este verbo não se usa como ordem.</p>';
-    return tabela(["Pessoa", "Árabe", "Franco"], V.pessoas.map(function (p, i) { return [p, i]; })
+    return tabela(["Pessoa", "Pronome", "Franco", "Verbo", "Franco"], V.pessoas.map(function (p, i) { return [p, i]; })
       .filter(function (p) { return tempo !== "imperativo" || p[1] === 1 || p[1] === 2 || p[1] === 6; })
       .map(function (p) {
         var c = V.conjugar(atual, tempo, p[1], neg), m = function (s) { return s ? "<em>" + s + "</em>" : ""; };
-        return [p[0][0], ar(c.ar), m(c.fr[0]) + c.fr[1] + m(c.fr[2])];
+        return [p[0][0], ar(p[0][1]), p[0][2], ar(c.ar), m(c.fr[0]) + c.fr[1] + m(c.fr[2])];
       })) + '<p class="vb-nota">Em vermelho, o que muda com a pessoa, o tempo e a negação.</p>';
   }
 

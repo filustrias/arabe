@@ -20,7 +20,7 @@ Agora é a egípcia quem aborda o americano.
 
 **Resposta curta.** Basta uma palavra: *shwayya* (um pouco), *aywa* (sim).
 
-**«Você» muda com o gênero.** O pronome e o verbo concordam com quem ouve:
+**«Tu» muda com o gênero.** O pronome e o verbo concordam com quem ouve:
 
 | Para | Árabe | Franco |
 |:--|--:|:--|
@@ -33,10 +33,10 @@ Agora é a egípcia quem aborda o americano.
 
 | Quem | Árabe | Franco | Português |
 |:--|--:|:--|:--|
-| Mulher | <span dir="rtl">لو سمحت، بتفهم عربي؟</span> | law sama7t, betefham 3arabi? | Por favor, você entende árabe? |
+| Mulher | <span dir="rtl">لو سمحت، بتفهم عربي؟</span> | law sama7t, betefham 3arabi? | Por favor, tu entendes árabe? |
 | Homem | <span dir="rtl">شوية.</span> | shwayya. | Um pouco. |
-| Mulher | <span dir="rtl">إنتَ أمريكي؟</span> | enta amriki? | Você é americano? |
-| Homem | <span dir="rtl">أيوه. وإنتي، بتفهمي إنجليزي؟</span> | aywa. w enti, betefhami engelizi? | Sim. E você, entende inglês? |
+| Mulher | <span dir="rtl">إنتَ أمريكي؟</span> | enta amriki? | Tu és americano? |
+| Homem | <span dir="rtl">أيوه. وإنتي، بتفهمي إنجليزي؟</span> | aywa. w enti, betefhami engelizi? | Sim. E tu, entendes inglês? |
 | Mulher | <span dir="rtl">لأ، ما بفهمش.</span> | la2, mabafhamsh. | Não, não entendo. |
 
 Aqui ela fala com um homem, por isso usa *law sama7t*, sem o *-i* final.

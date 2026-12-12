@@ -16,14 +16,14 @@ Uma senhora egípcia cumprimenta o americano pela manhã.
 
 ## Do que trata
 
-Uma saudação de manhã, a pergunta «como está?» e um elogio ao árabe do americano.
+Uma saudação de manhã, a pergunta «como estás?» e um elogio ao árabe do americano.
 
 ### Vocabulário
 
 | Árabe | Franco | Português |
 |--:|:--|:--|
 | <span dir="rtl">صباح الخير</span> | saba7 el5eir | bom dia |
-| <span dir="rtl">إزيك</span> | ezzayyak | como está? (a homem) |
+| <span dir="rtl">إزيك</span> | ezzayyak | como estás? (a homem) |
 | <span dir="rtl">كويس</span> | kwayyes | bem / bom |
 | <span dir="rtl">شكرًا</span> | shokran | obrigado |
 | <span dir="rtl">مدام</span> | madam | senhora |
@@ -47,12 +47,12 @@ Uma saudação de manhã, a pergunta «como está?» e um elogio ao árabe do am
 
 | Quem | Árabe | Franco | Português |
 |:--|--:|:--|:--|
-| Mulher | <span dir="rtl">صباح الخير! إزيك؟</span> | saba7 el5eir! ezzayyak? | Bom dia! Como vai? |
+| Mulher | <span dir="rtl">صباح الخير! إزيك؟</span> | saba7 el5eir! ezzayyak? | Bom dia! Como vais? |
 | Homem | <span dir="rtl">كويس، الحمد لله.</span> | kwayyes, el7amdu lellah. | Bem, graças a Deus. |
-| Mulher | <span dir="rtl">بتفهم عربي؟</span> | betefham 3arabi? | Entende árabe? |
+| Mulher | <span dir="rtl">بتفهم عربي؟</span> | betefham 3arabi? | Entendes árabe? |
 | Homem | <span dir="rtl">شوية، مش أوي.</span> | shwayya, mesh awi. | Um pouco, não muito. |
 | Mulher | <span dir="rtl">أمريكي؟</span> | amriki? | Americano? |
 | Homem | <span dir="rtl">أيوه.</span> | aywa. | Sim. |
-| Mulher | <span dir="rtl">بس عربيك كويس أوي!</span> | bas 3arabeyyak kwayyes awi! | Mas o seu árabe é muito bom! |
+| Mulher | <span dir="rtl">بس عربيك كويس أوي!</span> | bas 3arabeyyak kwayyes awi! | Mas o teu árabe é muito bom! |
 
 *Bas* (بس) é o «mas» do dia a dia; *lakin* é mais formal. Responder *el7amdu lellah* a *ezzayyak?* é muito comum.

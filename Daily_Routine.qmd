@@ -1,6 +1,6 @@
 # Rotina diária {.unnumbered}
 
-Contar o seu dia, do acordar ao dormir. Para todas as pessoas e tempos, veja [100 verbos](Everyday_Verbs.qmd); para as horas, [Horas e tempo](horas_e_tempo.qmd). No franco: *3* = <span dir="rtl">ع</span>, *7* = <span dir="rtl">ح</span>, *5* = <span dir="rtl">خ</span>, *8* = <span dir="rtl">غ</span>, *2* = <span dir="rtl">ء</span> ou <span dir="rtl">ق</span>.
+Contar o teu dia, do acordar ao dormir. Para todas as pessoas e tempos, vê [100 verbos](Everyday_Verbs.qmd); para as horas, [Horas e tempo](horas_e_tempo.qmd). No franco: *3* = <span dir="rtl">ع</span>, *7* = <span dir="rtl">ح</span>, *5* = <span dir="rtl">خ</span>, *8* = <span dir="rtl">غ</span>, *2* = <span dir="rtl">ء</span> ou <span dir="rtl">ق</span>.
 
 ## O meu dia
 
@@ -31,12 +31,12 @@ No Egito o almoço costuma ser a refeição principal e sai tarde, entre três e
 
 | Português | A um homem | Franco | A uma mulher | Franco |
 |:--|--:|:--|--:|:--|
-| **A que horas você acorda?** | <span dir="rtl">بتصحى الساعة كام؟</span> | betes7a essa3a kam? | <span dir="rtl">بتصحي الساعة كام؟</span> | betes7i essa3a kam? |
-| **Quando você toma café?** | <span dir="rtl">بتفطر إمتى؟</span> | beteftar emta? | <span dir="rtl">بتفطري إمتى؟</span> | beteftari emta? |
-| **O que você come de manhã?** | <span dir="rtl">بتاكل إيه الصبح؟</span> | betakol eih essob7? | <span dir="rtl">بتاكلي إيه الصبح؟</span> | betakli eih essob7? |
-| **Quando você volta para casa?** | <span dir="rtl">بترجع البيت إمتى؟</span> | beterga3 elbet emta? | <span dir="rtl">بترجعي البيت إمتى؟</span> | beterga3i elbet emta? |
-| **Você dorme cedo?** | <span dir="rtl">بتنام بدري؟</span> | betnam badri? | <span dir="rtl">بتنامي بدري؟</span> | betnami badri? |
-| **O que você faz à noite?** | <span dir="rtl">بتعمل إيه بالليل؟</span> | bete3mel eih belleil? | <span dir="rtl">بتعملي إيه بالليل؟</span> | bete3meli eih belleil? |
+| **A que horas tu acordas?** | <span dir="rtl">بتصحى الساعة كام؟</span> | betes7a essa3a kam? | <span dir="rtl">بتصحي الساعة كام؟</span> | betes7i essa3a kam? |
+| **Quando tu tomas café?** | <span dir="rtl">بتفطر إمتى؟</span> | beteftar emta? | <span dir="rtl">بتفطري إمتى؟</span> | beteftari emta? |
+| **O que tu comes de manhã?** | <span dir="rtl">بتاكل إيه الصبح؟</span> | betakol eih essob7? | <span dir="rtl">بتاكلي إيه الصبح؟</span> | betakli eih essob7? |
+| **Quando tu voltas para casa?** | <span dir="rtl">بترجع البيت إمتى؟</span> | beterga3 elbet emta? | <span dir="rtl">بترجعي البيت إمتى؟</span> | beterga3i elbet emta? |
+| **Tu dormes cedo?** | <span dir="rtl">بتنام بدري؟</span> | betnam badri? | <span dir="rtl">بتنامي بدري؟</span> | betnami badri? |
+| **O que tu fazes à noite?** | <span dir="rtl">بتعمل إيه بالليل؟</span> | bete3mel eih belleil? | <span dir="rtl">بتعملي إيه بالليل؟</span> | bete3meli eih belleil? |
 
 ## Primeiro, depois, antes
 
@@ -48,7 +48,7 @@ No Egito o almoço costuma ser a refeição principal e sai tarde, entre três e
 | antes de dormir | <span dir="rtl">قبل ما أنام</span> | 2abl ma anam |
 | depois de comer | <span dir="rtl">بعد ما آكل</span> | ba3d ma akol |
 
-Com verbo, use *2abl **ma*** e *ba3d **ma***, e o verbo vem **sem o *b-***.
+Com verbo, usa *2abl **ma*** e *ba3d **ma***, e o verbo vem **sem o *b-***.
 
 | Português | Árabe | Franco |
 |:--|--:|:--|
@@ -72,19 +72,19 @@ Com verbo, use *2abl **ma*** e *ba3d **ma***, e o verbo vem **sem o *b-***.
 
 | Português | Árabe | Franco |
 |:--|--:|:--|
-| **Mostafa:** A que horas você acorda? | <span dir="rtl">بتصحي الساعة كام؟</span> | betes7i essa3a kam? |
+| **Mostafa:** A que horas tu acordas? | <span dir="rtl">بتصحي الساعة كام؟</span> | betes7i essa3a kam? |
 | **Hind:** Acordo às seis. | <span dir="rtl">بصحى الساعة ستة.</span> | bas7a essa3a setta. |
-| **Mostafa:** E quando toma café da manhã? | <span dir="rtl">وبتفطري إمتى؟</span> | w beteftari emta? |
+| **Mostafa:** E quando tomas café da manhã? | <span dir="rtl">وبتفطري إمتى؟</span> | w beteftari emta? |
 | **Hind:** Tomo café às sete e vou para o trabalho. | <span dir="rtl">بفطر الساعة سبعة، وبروح الشغل.</span> | baftar essa3a sab3a, w baru7 eshsho8l. |
-| **Mostafa:** E dorme cedo? | <span dir="rtl">وبتنامي بدري؟</span> | w betnami badri? |
+| **Mostafa:** E dormes cedo? | <span dir="rtl">وبتنامي بدري؟</span> | w betnami badri? |
 | **Hind:** Não, durmo à meia-noite. | <span dir="rtl">لأ، بنام الساعة اتناشر.</span> | la2, banam essa3a etnashar. |
 
 ## Pratique
 
-Diga em árabe antes de abrir as respostas.
+Diz em árabe antes de abrir as respostas.
 
 1. Acordo cedo todo dia.
-2. A que horas você almoça? (a uma mulher)
+2. A que horas tu almoças? (a uma mulher)
 3. Meu marido volta às sete.
 4. Bebo chá depois do jantar.
 5. Estudo antes de dormir.

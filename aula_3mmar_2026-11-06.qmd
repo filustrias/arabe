@@ -13,14 +13,14 @@
 
 | Árabe | Franco | Português |
 |--:|:--|:--|
-| <span dir="rtl">اُسبوعَك كان عامِل اِزاي؟</span> | <span class="fr">osbo3ak kan 3amel ezzay?</span> | Como foi a sua semana? |
+| <span dir="rtl">اُسبوعَك كان عامِل اِزاي؟</span> | <span class="fr">osbo3ak kan 3amel ezzay?</span> | Como foi a tua semana? |
 | <span dir="rtl">اُسْبوعي كان كويس.</span> | <span class="fr">osbo3i kan kwayyes.</span> | Minha semana foi boa. |
 | <span dir="rtl">ازاي؟</span> | <span class="fr">ezzay?</span> | Como? |
 | <span dir="rtl">ليه؟</span> | <span class="fr">leh?</span> | Por quê? |
 | <span dir="rtl">عشان لولا فاز في الاِنْتِخَابات.</span> | <span class="fr">3ashan lula faz fel-enti5abat.</span> | Porque o Lula ganhou as eleições. |
-| <span dir="rtl">اِزايَّك؟</span> | <span class="fr">ezzayyak?</span> | Como vai? |
-| <span dir="rtl">عامل ايه؟</span> | <span class="fr">3amel eh?</span> | Como vai? (= ezzayyak) |
-| <span dir="rtl">اِنْتَ عَمَلت اِيه اِمْبارِح؟</span> | <span class="fr">enta 3amalt eh embare7?</span> | O que você fez ontem? |
+| <span dir="rtl">اِزايَّك؟</span> | <span class="fr">ezzayyak?</span> | Como vais? |
+| <span dir="rtl">عامل ايه؟</span> | <span class="fr">3amel eh?</span> | Como vais? (= ezzayyak) |
+| <span dir="rtl">اِنْتَ عَمَلت اِيه اِمْبارِح؟</span> | <span class="fr">enta 3amalt eh embare7?</span> | O que tu fizeste ontem? |
 | <span dir="rtl">أنا شِرِبْت كِتير اِمبارح.</span> | <span class="fr">ana shrebt ketir embare7.</span> | Eu bebi muito ontem. |
 
 ## Tempo
@@ -46,8 +46,8 @@
 |--:|:--|:--|
 | <span dir="rtl">السلامُ عليكم</span> | <span class="fr">essalamu 3aleikom</span> | A paz esteja convosco (saudação) |
 | <span dir="rtl">لو سمحت</span> | <span class="fr">law sama7t</span> | Por favor / com licença |
-| <span dir="rtl">أنا آسف</span> | <span class="fr">ana asef</span> | Sinto muito / desculpe |
-| <span dir="rtl">ولا يهمك</span> | <span class="fr">wala yhemmak</span> | Não tem problema / não se preocupe |
+| <span dir="rtl">أنا آسف</span> | <span class="fr">ana asef</span> | Sinto muito / desculpa |
+| <span dir="rtl">ولا يهمك</span> | <span class="fr">wala yhemmak</span> | Não tem problema / não te preocupes |
 | <span dir="rtl">اديني شوية وقت</span> | <span class="fr">eddini shwayyet wa2t</span> | Me dá um pouco de tempo |
 
 ## Querer, saber e compreender
@@ -93,8 +93,8 @@ São particípios ativos: mudam com o gênero e o número de quem fala, não com
 | Pessoa | Árabe | Franco | Português |
 |:--|--:|:--|:--|
 | eu | <span dir="rtl">أنا عَنْدِي</span> | <span class="fr">ana 3andi</span> | eu tenho |
-| você (m) | <span dir="rtl">انت عَنْدَك</span> | <span class="fr">enta 3andak</span> | você tem |
-| você (f) | <span dir="rtl">انتي عَنْدِك</span> | <span class="fr">enti 3andek</span> | você tem |
+| tu (m) | <span dir="rtl">انت عَنْدَك</span> | <span class="fr">enta 3andak</span> | tu tens |
+| tu (f) | <span dir="rtl">انتي عَنْدِك</span> | <span class="fr">enti 3andek</span> | tu tens |
 | ele | <span dir="rtl">هو عَنْدُه</span> | <span class="fr">howwa 3ando</span> | ele tem |
 | ela | <span dir="rtl">هي عَنْدَها</span> | <span class="fr">heyya 3andaha</span> | ela tem |
 | nós | <span dir="rtl">احنا عَنْدِنا</span> | <span class="fr">e7na 3andena</span> | nós temos |
@@ -139,6 +139,6 @@ O segundo verbo vem no presente sem *b-*.
 | <span dir="rtl">أنا عايز أحب</span> | <span class="fr">ana 3ayez a7ebb</span> | Eu quero amar |
 | <span dir="rtl">أنا عايز أكل</span> | <span class="fr">ana 3ayez akol</span> | Eu quero comer |
 | <span dir="rtl">أنا بحب اكل كتير</span> | <span class="fr">ana ba7ebb akol ketir</span> | Eu gosto muito de comer |
-| <span dir="rtl">انت بتحب تاكل ايه؟</span> | <span class="fr">enta bet7ebb takol eh?</span> | O que você gosta de comer? |
-| <span dir="rtl">مِرَاتَك بتحب تاكل ايه؟</span> | <span class="fr">mratak bet7ebb takol eh?</span> | O que sua esposa gosta de comer? |
+| <span dir="rtl">انت بتحب تاكل ايه؟</span> | <span class="fr">enta bet7ebb takol eh?</span> | O que tu gostas de comer? |
+| <span dir="rtl">مِرَاتَك بتحب تاكل ايه؟</span> | <span class="fr">mratak bet7ebb takol eh?</span> | O que tua esposa gosta de comer? |
 | <span dir="rtl">يَعني ايه لحمة؟</span> | <span class="fr">ya3ni eh la7ma?</span> | O que quer dizer «la7ma»? (carne) |

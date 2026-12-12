@@ -24,8 +24,8 @@ Uma pergunta sobre nacionalidade e um elogio a quem fala árabe. Os egípcios co
 |--:|:--|:--|
 | <span dir="rtl">مصري</span> | masri | egípcio |
 | <span dir="rtl">أمريكية</span> | amrikeyya | americana |
-| <span dir="rtl">وإنتي؟</span> | w enti? | e você (f)? |
-| <span dir="rtl">بتتكلمي</span> | betetkallemi | você (f) fala |
+| <span dir="rtl">وإنتي؟</span> | w enti? | e tu (f)? |
+| <span dir="rtl">بتتكلمي</span> | betetkallemi | tu (f) falas |
 
 ### Conceitos
 
@@ -84,16 +84,16 @@ Uma pergunta sobre nacionalidade e um elogio a quem fala árabe. Os egípcios co
 | eu (homem) | <span dir="rtl">أنا عايز آكل حاجة</span> | ana 3ayez akol 7aga | eu quero comer algo |
 | eu (mulher) | <span dir="rtl">أنا عايزة آكل حاجة</span> | ana 3ayza akol 7aga | eu quero comer algo |
 
-**Devolver a pergunta.** *w enta?* / *w enti?* = «e você?».
+**Devolver a pergunta.** *w enta?* / *w enti?* = «e tu?».
 
 ## Versão informal
 
 | Quem | Árabe | Franco | Português |
 |:--|--:|:--|:--|
-| Mulher | <span dir="rtl">لو سمحت، إنتَ مصري؟</span> | law sama7t, enta masri? | Por favor, você é egípcio? |
-| Homem | <span dir="rtl">أيوه. وإنتي؟</span> | aywa. w enti? | Sim. E você? |
+| Mulher | <span dir="rtl">لو سمحت، إنتَ مصري؟</span> | law sama7t, enta masri? | Por favor, tu és egípcio? |
+| Homem | <span dir="rtl">أيوه. وإنتي؟</span> | aywa. w enti? | Sim. E tu? |
 | Mulher | <span dir="rtl">أمريكية.</span> | amrikeyya. | Americana. |
-| Homem | <span dir="rtl">بس بتتكلمي عربي كويس أوي!</span> | bas betetkallemi 3arabi kwayyes awi! | Mas você fala árabe muito bem! |
+| Homem | <span dir="rtl">بس بتتكلمي عربي كويس أوي!</span> | bas betetkallemi 3arabi kwayyes awi! | Mas tu falas árabe muito bem! |
 | Mulher | <span dir="rtl">شوية بس. شكرًا!</span> | shwayya bas. shokran! | Só um pouco. Obrigada! |
 
 *Shwayya bas* = «só um pouco». Aqui *bas* quer dizer «só», e não «mas».

@@ -8,7 +8,7 @@ Um homem pergunta a uma moça quando ela quer comer.
 |:--|--:|:--|:--|
 | Homem | <span dir="rtl">يا آنسة.</span> | ya 2anesa. | Senhorita. |
 | Mulher | <span dir="rtl">أيوه يا أستاذ.</span> | aywa ya ostaz. | Pois não, senhor. |
-| Homem | <span dir="rtl">تحبي تاكلي إمتى يا آنسة؟ دلوقتي؟</span> | te7ebbi takli emta ya 2anesa? delwa2ti? | Quando quer comer, senhorita? Agora? |
+| Homem | <span dir="rtl">تحبي تاكلي إمتى يا آنسة؟ دلوقتي؟</span> | te7ebbi takli emta ya 2anesa? delwa2ti? | Quando queres comer, senhorita? Agora? |
 | Mulher | <span dir="rtl">لأ يا أستاذ، مش دلوقتي. بعدين من فضلك. لكن أحب أشرب حاجة دلوقتي.</span> | la2 ya ostaz, mesh delwa2ti. ba3dein men fadlak. lakin a7ebb ashrab 7aga delwa2ti. | Não, senhor, agora não. Depois, por favor. Mas queria beber algo agora. |
 | Homem | <span dir="rtl">فين؟</span> | fein? | Onde? |
 | Mulher | <span dir="rtl">معرفش.</span> | ma3rafsh. | Não sei. |

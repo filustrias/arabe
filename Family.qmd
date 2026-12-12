@@ -39,15 +39,15 @@ As mesmas terminações servem para dizer **de quem é** (*ebn-*, filho) e **que
 | Dono | filho de… | Franco | … tem | Franco |
 |:--|--:|:--|--:|:--|
 | eu | <span dir="rtl">ابني</span> | ebni | <span dir="rtl">عندي</span> | 3andi |
-| você (m) | <span dir="rtl">ابنك</span> | ebnak | <span dir="rtl">عندك</span> | 3andak |
-| você (f) | <span dir="rtl">ابنك</span> | ebnek | <span dir="rtl">عندك</span> | 3andek |
+| tu (m) | <span dir="rtl">ابنك</span> | ebnak | <span dir="rtl">عندك</span> | 3andak |
+| tu (f) | <span dir="rtl">ابنك</span> | ebnek | <span dir="rtl">عندك</span> | 3andek |
 | ele | <span dir="rtl">ابنه</span> | ebno | <span dir="rtl">عنده</span> | 3ando |
 | ela | <span dir="rtl">ابنها</span> | ebnaha | <span dir="rtl">عندها</span> | 3andaha |
 | nós | <span dir="rtl">ابننا</span> | ebnena | <span dir="rtl">عندنا</span> | 3andena |
 | vocês | <span dir="rtl">ابنكوا</span> | ebnoko | <span dir="rtl">عندكوا</span> | 3andoko |
 | eles | <span dir="rtl">ابنهم</span> | ebnohom | <span dir="rtl">عندهم</span> | 3andohom |
 
-*Ab* e *a5* ganham um *u* antes da terminação: *abuya* (meu pai), *abuk* (seu, m), *abuki* (seu, f), *abuh* (dele), *abuha* (dela), *abuna* (nosso).
+*Ab* e *a5* ganham um *u* antes da terminação: *abuya* (meu pai), *abuk* (teu, m), *abuki* (teu, f), *abuh* (dele), *abuha* (dela), *abuna* (nosso).
 
 **Esposa de quem? Filho de quem?** Com um nome, basta pôr as duas palavras juntas: *merat Peter* (a esposa do Peter).
 
@@ -68,7 +68,7 @@ Primeiro a pessoa, depois *3and-* com a terminação dela: «minha esposa, ela t
 | Português | Árabe | Franco |
 |:--|--:|:--|
 | Minha esposa tem uma casa grande. | <span dir="rtl">مراتي عندها بيت كبير.</span> | merati 3andaha bet kebir. |
-| Seu marido tem um carro azul. | <span dir="rtl">جوزك عنده عربية زرقا.</span> | gozek 3ando 3arabeyya zar2a. |
+| Teu marido tem um carro azul. | <span dir="rtl">جوزك عنده عربية زرقا.</span> | gozek 3ando 3arabeyya zar2a. |
 | Nosso filho tem três camisas brancas. | <span dir="rtl">ابننا عنده تلات قمصان بيضا.</span> | ebnena 3ando talat 2omsan beda. |
 | Minha irmã tem uma bolsa vermelha. | <span dir="rtl">أختي عندها شنطة حمرا.</span> | o5ti 3andaha shanta 7amra. |
 | Meu irmão tem duas canetas e um caderno verde. | <span dir="rtl">أخويا عنده قلمين وكشكول أخضر.</span> | a5uya 3ando 2alamein w kashkool a5dar. |
@@ -87,8 +87,8 @@ O mesmo *3and-*, com *ma* na frente e *-sh* no fim.
 | Pessoa | … não tem | Franco |
 |:--|--:|:--|
 | eu | <span dir="rtl">ما عنديش</span> | ma3andish |
-| você (m) | <span dir="rtl">ما عندكش</span> | ma3andaksh |
-| você (f) | <span dir="rtl">ما عندكيش</span> | ma3andekish |
+| tu (m) | <span dir="rtl">ما عندكش</span> | ma3andaksh |
+| tu (f) | <span dir="rtl">ما عندكيش</span> | ma3andekish |
 | ele | <span dir="rtl">ما عندوش</span> | ma3andush |
 | ela | <span dir="rtl">ما عندهاش</span> | ma3andahash |
 | nós | <span dir="rtl">ما عندناش</span> | ma3andenash |
@@ -100,14 +100,14 @@ O mesmo *3and-*, com *ma* na frente e *-sh* no fim.
 | Ela tem amigos? | <span dir="rtl">هي عندها أصحاب؟</span> | heyya 3andaha as7ab? |
 | Sim, tem muitos amigos na sala de aula. | <span dir="rtl">أيوه، عندها أصحاب كتير في الفصل.</span> | aywa, 3andaha as7ab ketir fel fasl. |
 | Ela não tem relógio, tem celular. | <span dir="rtl">ما عندهاش ساعة، عندها موبايل.</span> | ma3andahash sa3a, 3andaha mobayl. |
-| Você tem câmera? (a um homem) | <span dir="rtl">عندك كاميرا؟</span> | 3andak kamera? |
+| Tu tens câmera? (a um homem) | <span dir="rtl">عندك كاميرا؟</span> | 3andak kamera? |
 | Não, mas tenho um computador. | <span dir="rtl">لأ، بس عندي كمبيوتر.</span> | la2, bas 3andi kombyuter. |
 | Ele não tem tempo. | <span dir="rtl">ما عندوش وقت.</span> | ma3andush wa2t. |
 | Não temos as chaves. | <span dir="rtl">ما عندناش المفاتيح.</span> | ma3andenash elmafati7. |
 
 ## Morar — saken
 
-*Saken* (ele), *sakna* (ela), *sakneen* (plural). Para «eu» e «você», vale o gênero da pessoa.
+*Saken* (ele), *sakna* (ela), *sakneen* (plural). Para «eu» e «tu», vale o gênero da pessoa.
 
 | Português | Árabe | Franco |
 |:--|--:|:--|
@@ -115,7 +115,7 @@ O mesmo *3and-*, com *ma* na frente e *-sh* no fim.
 | Minha irmã mora numa casa branca. | <span dir="rtl">أختي ساكنة في بيت أبيض.</span> | o5ti sakna fi bet abyad. |
 | Meu pai e minha mãe moram num apartamento pequeno. | <span dir="rtl">أبويا وأمي ساكنين في شقة صغيرة.</span> | abuya w ommi sakneen fi sha22a so8ayyara. |
 | Minha avó mora com a gente. | <span dir="rtl">جدتي ساكنة معانا.</span> | geddeti sakna ma3ana. |
-| Onde mora a sua filha? | <span dir="rtl">بنتك ساكنة فين؟</span> | bentak sakna fein? (a um homem) |
+| Onde mora a tua filha? | <span dir="rtl">بنتك ساكنة فين؟</span> | bentak sakna fein? (a um homem) |
 
 ## Trabalhar — beyeshta8al
 
@@ -140,16 +140,16 @@ Sem verbo «ser»: pessoa + adjetivo. Para negar, *mesh*.
 | Nossa filha é pequena. | <span dir="rtl">بنتنا صغيرة.</span> | bentena so8ayyara. |
 | Meu filho é inteligente. | <span dir="rtl">ابني ذكي.</span> | ebni zaki. |
 | A filha dela é inteligente. | <span dir="rtl">بنتها ذكية.</span> | bentaha zakeyya. |
-| Seu filho é grande? (a um homem) | <span dir="rtl">ابنك كبير؟</span> | ebnak kebir? |
+| Teu filho é grande? (a um homem) | <span dir="rtl">ابنك كبير؟</span> | ebnak kebir? |
 | Minha esposa é egípcia. | <span dir="rtl">مراتي مصرية.</span> | merati masreyya. |
-| Você é casado? (a um homem) | <span dir="rtl">إنتَ متجوز؟</span> | enta metgawwez? |
-| Você é casado desde quando? (a um homem) | <span dir="rtl">متجوز من إمتى؟</span> | metgawwez men emta? |
+| Tu és casado? (a um homem) | <span dir="rtl">إنتَ متجوز؟</span> | enta metgawwez? |
+| Tu és casado desde quando? (a um homem) | <span dir="rtl">متجوز من إمتى؟</span> | metgawwez men emta? |
 | Minha irmã é casada. | <span dir="rtl">أختي متجوزة.</span> | o5ti metgawweza. |
 | Meu irmão não é casado. | <span dir="rtl">أخويا مش متجوز.</span> | a5uya mesh metgawwez. |
 
 ## Pratique
 
-Diga em árabe antes de abrir as respostas.
+Diz em árabe antes de abrir as respostas.
 
 1. Minha filha tem um carro vermelho.
 2. O marido dela tem duas casas.

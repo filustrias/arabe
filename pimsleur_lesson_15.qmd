@@ -6,11 +6,11 @@ O narrador repete estes comandos em todas as aulas.
 
 | Árabe | Franco | Português |
 |--:|:--|:--|
-| <span dir="rtl">اسمع المحادثة التليفونية دي</span> | esma3 elmo7adsa ettelefoneyya di | Ouça esta conversa telefônica. |
-| <span dir="rtl">اسمع وعيد</span> | esma3 w 3id | Ouça e repita. |
-| <span dir="rtl">اسمع مرة تانية</span> | esma3 marra tanya | Ouça mais uma vez. |
-| <span dir="rtl">اسمع دلوقتي</span> | esma3 delwa2ti | Ouça agora. |
-| <span dir="rtl">قوليلي</span> | 2olili | Diga-me (a uma mulher). |
+| <span dir="rtl">اسمع المحادثة التليفونية دي</span> | esma3 elmo7adsa ettelefoneyya di | Ouve esta conversa telefônica. |
+| <span dir="rtl">اسمع وعيد</span> | esma3 w 3id | Ouve e repete. |
+| <span dir="rtl">اسمع مرة تانية</span> | esma3 marra tanya | Ouve mais uma vez. |
+| <span dir="rtl">اسمع دلوقتي</span> | esma3 delwa2ti | Ouve agora. |
+| <span dir="rtl">قوليلي</span> | 2olili | Diz-me (a uma mulher). |
 
 *3id* (عيد) = «repete, faz de novo»; o *3* é o ع. Em *2olili*, o *2* é a hamza que no Cairo substitui o ق.
 
@@ -21,24 +21,24 @@ Kamal conversa com a esposa, que vai sair.
 | Quem | Árabe | Franco | Português |
 |:--|--:|:--|:--|
 | Esposa | <span dir="rtl">مع السلامة يا كمال.</span> | ma3a salama ya kamal. | Tchau, Kamal. |
-| Kamal | <span dir="rtl">مع السلامة؟ لكن هتروحي فين؟</span> | ma3a salama? lakin hatro7i fein? | Tchau? Mas aonde você vai? |
+| Kamal | <span dir="rtl">مع السلامة؟ لكن هتروحي فين؟</span> | ma3a salama? lakin hatro7i fein? | Tchau? Mas aonde tu vais? |
 | Esposa | <span dir="rtl">أنا؟ هشتري حاجة.</span> | ana? hashteri 7aga. | Eu? Vou comprar uma coisa. |
-| Kamal | <span dir="rtl">لكن ما عندكيش أي جنيهات.</span> | lakin ma3andekish ay geneihat. | Mas você não tem nenhuma libra. |
+| Kamal | <span dir="rtl">لكن ما عندكيش أي جنيهات.</span> | lakin ma3andekish ay geneihat. | Mas tu não tens nenhuma libra. |
 | Esposa | <span dir="rtl">عارفة. ما عنديش أي جنيهات، لكن عندي دولارات.</span> | 3arfa. ma3andish ay geneihat, lakin 3andi dolarat. | Eu sei. Não tenho libras, mas tenho dólares. |
-| Kamal | <span dir="rtl">كام دولار عندك؟</span> | kam dolar 3andek? | Quantos dólares você tem? |
+| Kamal | <span dir="rtl">كام دولار عندك؟</span> | kam dolar 3andek? | Quantos dólares tu tens? |
 | Esposa | <span dir="rtl">أربعتاشر أو خمستاشر.</span> | arba3tashar aw 5amastashar. | Catorze ou quinze. |
-| Kamal | <span dir="rtl">اتفضلي عشرة دولار، وجنيهات كمان. اتفضلي.</span> | etfaddali 3ashara dolar, w geneihat kaman. etfaddali. | Tome dez dólares, e libras também. Tome. |
+| Kamal | <span dir="rtl">اتفضلي عشرة دولار، وجنيهات كمان. اتفضلي.</span> | etfaddali 3ashara dolar, w geneihat kaman. etfaddali. | Toma dez dólares, e libras também. Toma. |
 | Esposa | <span dir="rtl">شكرًا يا كمال.</span> | shokran ya kamal. | Obrigada, Kamal. |
 
 ## Do que trata
 
-Falar do que se vai fazer e do que se tem ou não tem. Novidades: *momken* (posso? / é possível?), «para mim / para você», o preço com *be-* e contas simples de somar.
+Falar do que se vai fazer e do que se tem ou não tem. Novidades: *momken* (posso? / é possível?), «para mim / para ti», o preço com *be-* e contas simples de somar.
 
 ### Vocabulário
 
 | Árabe | Franco | Português |
 |--:|:--|:--|
-| <span dir="rtl">هتروحي فين؟</span> | hatro7i fein? | aonde você (f) vai? |
+| <span dir="rtl">هتروحي فين؟</span> | hatro7i fein? | aonde tu (f) vais? |
 | <span dir="rtl">هشتري</span> | hashteri | vou comprar |
 | <span dir="rtl">أي</span> | ay | nenhum / qualquer |
 | <span dir="rtl">جنيهات / دولارات</span> | geneihat / dolarat | libras / dólares |
@@ -46,7 +46,7 @@ Falar do que se vai fazer e do que se tem ou não tem. Novidades: *momken* (poss
 | <span dir="rtl">ممكن؟</span> | momken? | posso? / é possível? |
 | <span dir="rtl">مش ممكن</span> | mesh momken | não é possível |
 | <span dir="rtl">ليا</span> | leyya | para mim |
-| <span dir="rtl">ليك / ليكي</span> | leek / leeki | para você (m / f) |
+| <span dir="rtl">ليك / ليكي</span> | leek / leeki | para ti (m / f) |
 | <span dir="rtl">بجنيه</span> | begeneih | por uma libra |
 | <span dir="rtl">جنيهين</span> | geneihein | duas libras |
 | <span dir="rtl">و</span> | w | e / mais |
@@ -57,7 +57,7 @@ Falar do que se vai fazer e do que se tem ou não tem. Novidades: *momken* (poss
 
 | Árabe | Franco | Português |
 |--:|:--|:--|
-| <span dir="rtl">هتروحي فين؟</span> | hatro7i fein? | aonde você vai? (f) |
+| <span dir="rtl">هتروحي فين؟</span> | hatro7i fein? | aonde tu vais? (f) |
 | <span dir="rtl">هشتري حاجة.</span> | hashteri 7aga. | vou comprar uma coisa. |
 
 **2. Ter = 3and + pessoa.**
@@ -65,15 +65,15 @@ Falar do que se vai fazer e do que se tem ou não tem. Novidades: *momken* (poss
 | Pessoa | Afirmativo | Negativo |
 |:--|:--|:--|
 | eu | 3andi | ma3andish |
-| você (m) | 3andak | ma3andaksh |
-| você (f) | 3andek | ma3andekish |
+| tu (m) | 3andak | ma3andaksh |
+| tu (f) | 3andek | ma3andekish |
 
 **3. Kam + singular.** *Kam dolar?* = «quantos dólares?». O substantivo fica no singular.
 
 | Árabe | Franco | Português |
 |--:|:--|:--|
-| <span dir="rtl">كام دولار عندك؟</span> | kam dolar 3andek? | quantos dólares você tem? (f) |
-| <span dir="rtl">عندك كام جنيه؟</span> | 3andak kam geneih? | quantas libras você tem? (m) |
+| <span dir="rtl">كام دولار عندك؟</span> | kam dolar 3andek? | quantos dólares tu tens? (f) |
+| <span dir="rtl">عندك كام جنيه؟</span> | 3andak kam geneih? | quantas libras tu tens? (m) |
 
 **4. Posso? É possível? — momken.** Serve para pedir licença e para perguntar se algo dá para fazer. *Momken* + verbo sem *b-*. A negativa é *mesh momken*.
 
@@ -85,18 +85,18 @@ Falar do que se vai fazer e do que se tem ou não tem. Novidades: *momken* (poss
 | <span dir="rtl">أيوه، ممكن.</span> | aywa, momken. | sim, pode. |
 | <span dir="rtl">لأ، مش ممكن دلوقتي.</span> | la2, mesh momken delwa2ti. | não, agora não é possível. |
 
-**5. Para mim, para você — le- + pessoa.**
+**5. Para mim, para ti — le- + pessoa.**
 
 | Pessoa | Árabe | Franco | Português |
 |:--|--:|:--|:--|
 | eu | <span dir="rtl">ليا</span> | leyya | para mim |
-| você (m) | <span dir="rtl">ليك</span> | leek | para você |
-| você (f) | <span dir="rtl">ليكي</span> | leeki | para você |
+| tu (m) | <span dir="rtl">ليك</span> | leek | para ti |
+| tu (f) | <span dir="rtl">ليكي</span> | leeki | para ti |
 
 | Árabe | Franco | Português |
 |--:|:--|:--|
-| <span dir="rtl">الشاي ليا والقهوة ليك.</span> | elshay leyya wel 2ahwa leek. | o chá é para mim e o café é para você. (m) |
-| <span dir="rtl">ده ليكي.</span> | da leeki. | isto é para você. (f) |
+| <span dir="rtl">الشاي ليا والقهوة ليك.</span> | elshay leyya wel 2ahwa leek. | o chá é para mim e o café é para ti. (m) |
+| <span dir="rtl">ده ليكي.</span> | da leeki. | isto é para ti. (f) |
 
 **6. Preço com be-.** *Be-* + quantia = «custa…». Para duas libras, usa-se o dual *geneihein*, não *etnein geneih*.
 
@@ -116,10 +116,10 @@ Falar do que se vai fazer e do que se tem ou não tem. Novidades: *momken* (poss
 | Atendente | <span dir="rtl">لأ يا أستاذ، مش ممكن دلوقتي.</span> | la2 ya ostaz, mesh momken delwa2ti. | Não, senhor, agora não é possível. |
 | Cliente | <span dir="rtl">طيب، ممكن أشرب شاي؟</span> | tayyeb, momken ashrab shay? | Está bem, posso beber um chá? |
 | Atendente | <span dir="rtl">أيوه ممكن، الشاي بجنيه.</span> | aywa momken, elshay begeneih. | Sim, pode, o chá custa uma libra. |
-| Cliente | <span dir="rtl">ما عنديش أي جنيهات. ممكن أديكي دولارات؟</span> | ma3andish ay geneihat. momken adiki dolarat? | Não tenho nenhuma libra. Posso lhe dar dólares? |
+| Cliente | <span dir="rtl">ما عنديش أي جنيهات. ممكن أديكي دولارات؟</span> | ma3andish ay geneihat. momken adiki dolarat? | Não tenho nenhuma libra. Posso te dar dólares? |
 | Atendente | <span dir="rtl">لأ، مش ممكن.</span> | la2, mesh momken. | Não, não é possível. |
 
-*Adiki* = «dou-lhe» (a uma mulher); a um homem, *adilak*.
+*Adiki* = «dou-te» (a uma mulher); a um homem, *adilak*.
 
 **8. Contas — X w Y kam?** *W* (e) faz as vezes de «mais»; *kam?* pergunta o resultado.
 
@@ -138,10 +138,10 @@ Falar do que se vai fazer e do que se tem ou não tem. Novidades: *momken* (poss
 | Quem | Árabe | Franco | Português |
 |:--|--:|:--|:--|
 | Esposa | <span dir="rtl">أنا نازلة.</span> | ana nazla. | Estou saindo. |
-| Kamal | <span dir="rtl">رايحة فين؟</span> | ray7a fein? | Vai aonde? |
+| Kamal | <span dir="rtl">رايحة فين؟</span> | ray7a fein? | Vais aonde? |
 | Esposa | <span dir="rtl">هشتري حاجة.</span> | hashteri 7aga. | Vou comprar uma coisa. |
-| Kamal | <span dir="rtl">معاكي فلوس؟</span> | ma3aki felus? | Tem dinheiro aí? |
+| Kamal | <span dir="rtl">معاكي فلوس؟</span> | ma3aki felus? | Tens dinheiro aí? |
 | Esposa | <span dir="rtl">دولارات بس.</span> | dolarat bas. | Só dólares. |
-| Kamal | <span dir="rtl">خدي، اتفضلي.</span> | 5odi, etfaddali. | Pegue, tome. |
+| Kamal | <span dir="rtl">خدي، اتفضلي.</span> | 5odi, etfaddali. | Pega, toma. |
 
-*Felus* = dinheiro. *Ma3aki* («com você») é a forma comum de perguntar se a pessoa tem algo consigo agora.
+*Felus* = dinheiro. *Ma3aki* («contigo») é a forma comum de perguntar se a pessoa tem algo consigo agora.

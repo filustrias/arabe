@@ -6,11 +6,11 @@ O narrador repete estes comandos em todas as aulas.
 
 | Árabe | Franco | Português |
 |--:|:--|:--|
-| <span dir="rtl">اسمع المحادثة التليفونية دي</span> | esma3 elmo7adsa ettelefoneyya di | Ouça esta conversa telefônica. |
-| <span dir="rtl">اسمع وعيد</span> | esma3 w 3id | Ouça e repita. |
-| <span dir="rtl">اسمع مرة تانية</span> | esma3 marra tanya | Ouça mais uma vez. |
-| <span dir="rtl">اسمع دلوقتي</span> | esma3 delwa2ti | Ouça agora. |
-| <span dir="rtl">قوليلي</span> | 2olili | Diga-me (a uma mulher). |
+| <span dir="rtl">اسمع المحادثة التليفونية دي</span> | esma3 elmo7adsa ettelefoneyya di | Ouve esta conversa telefônica. |
+| <span dir="rtl">اسمع وعيد</span> | esma3 w 3id | Ouve e repete. |
+| <span dir="rtl">اسمع مرة تانية</span> | esma3 marra tanya | Ouve mais uma vez. |
+| <span dir="rtl">اسمع دلوقتي</span> | esma3 delwa2ti | Ouve agora. |
+| <span dir="rtl">قوليلي</span> | 2olili | Diz-me (a uma mulher). |
 
 *3id* (عيد) = «repete, faz de novo»; o *3* é o ع. Em *2olili*, o *2* é a hamza que no Cairo substitui o ق.
 
@@ -27,14 +27,14 @@ O Sr. Jones visita a casa do casal Ramzi.
 | Jones | <span dir="rtl">يا مدام، أحب أتكلم مع الأستاذ رمزي. هو هنا؟</span> | ya madam, a7ebb atkallem ma3a el ostaz ramzi. howwa hena? | Senhora, gostaria de falar com o Sr. Ramzi. Ele está? |
 | Sra. Ramzi | <span dir="rtl">جوزي؟ أيوه، هو هنا. سمير! الأستاذ جونز هنا.</span> | gozi? aywa, howwa hena. samir! el ostaz jones hena. | Meu marido? Sim, está aqui. Samir! O Sr. Jones está aqui. |
 | Jones | <span dir="rtl">اتشرفت يا أستاذ رمزي.</span> | etsharraft ya ostaz ramzi. | Muito prazer, Sr. Ramzi. |
-| Sra. Ramzi | <span dir="rtl">تحب تشرب إيه يا أستاذ جونز؟ قهوة؟ شاي؟</span> | te7ebb teshrab eih ya ostaz jones? 2ahwa? shay? | O que quer beber, Sr. Jones? Café? Chá? |
+| Sra. Ramzi | <span dir="rtl">تحب تشرب إيه يا أستاذ جونز؟ قهوة؟ شاي؟</span> | te7ebb teshrab eih ya ostaz jones? 2ahwa? shay? | O que queres beber, Sr. Jones? Café? Chá? |
 | Jones | <span dir="rtl">لأ، شكرًا يا مدام. أحب أشرب شوية مية من فضلك.</span> | la2, shokran ya madam. a7ebb ashrab shwayyet mayya men fadlek. | Não, obrigado, senhora. Queria beber um pouco de água, por favor. |
-| Sr. Ramzi | <span dir="rtl">قولّي يا أستاذ جونز، المدام جونز فين؟ هي معاك؟</span> | 2olli ya ostaz jones, el madam jones fein? heyya ma3ak? | Diga, Sr. Jones, onde está a Sra. Jones? Ela está com o senhor? |
+| Sr. Ramzi | <span dir="rtl">قولّي يا أستاذ جونز، المدام جونز فين؟ هي معاك؟</span> | 2olli ya ostaz jones, el madam jones fein? heyya ma3ak? | Diz, Sr. Jones, onde está a Sra. Jones? Ela está com o senhor? |
 | Jones | <span dir="rtl">لأ، مراتي مش معايا. هي في أمريكا.</span> | la2, merati mesh ma3aya. heyya fi amrika. | Não, minha esposa não está comigo. Ela está nos Estados Unidos. |
 
 ## Do que trata
 
-Uma visita à casa dos Ramzi: receber alguém, apresentar-se, oferecer bebida, perguntar onde uma pessoa está e falar dos filhos. Novidades: *ahlan w sahlan*, *etsharraft*, *mayya* (água), *merati* (minha esposa), *ma3ak / ma3aya* (com você / comigo), *atfal* (crianças), o dual *waladein / bentein* e *kobar* (grandes).
+Uma visita à casa dos Ramzi: receber alguém, apresentar-se, oferecer bebida, perguntar onde uma pessoa está e falar dos filhos. Novidades: *ahlan w sahlan*, *etsharraft*, *mayya* (água), *merati* (minha esposa), *ma3ak / ma3aya* (contigo / comigo), *atfal* (crianças), o dual *waladein / bentein* e *kobar* (grandes).
 
 ### Vocabulário
 
@@ -45,8 +45,8 @@ Uma visita à casa dos Ramzi: receber alguém, apresentar-se, oferecer bebida, p
 | <span dir="rtl">أتكلم مع</span> | atkallem ma3a | falar com |
 | <span dir="rtl">مية</span> | mayya | água |
 | <span dir="rtl">جوزي / مراتي</span> | gozi / merati | meu marido / minha esposa |
-| <span dir="rtl">قولّي</span> | 2olli | diga-me (a homem) |
-| <span dir="rtl">معاك / معايا</span> | ma3ak / ma3aya | com você (m) / comigo |
+| <span dir="rtl">قولّي</span> | 2olli | diz-me (a homem) |
+| <span dir="rtl">معاك / معايا</span> | ma3ak / ma3aya | contigo (m) / comigo |
 | <span dir="rtl">هنا</span> | hena | aqui |
 | <span dir="rtl">أمريكا</span> | amrika | Estados Unidos |
 | <span dir="rtl">طفل / أطفال</span> | tefl / atfal | criança / crianças, filhos |
@@ -57,11 +57,11 @@ Uma visita à casa dos Ramzi: receber alguém, apresentar-se, oferecer bebida, p
 
 ### Conceitos
 
-**1. Receber uma visita.** *Ahlan w sahlan* = «seja bem-vindo»; *ezzayyak* (a homem) / *ezzayyek* (a mulher) = «como está?»; *etsharraft* = «muito prazer».
+**1. Receber uma visita.** *Ahlan w sahlan* = «seja bem-vindo»; *ezzayyak* (a homem) / *ezzayyek* (a mulher) = «como estás?»; *etsharraft* = «muito prazer».
 
 | Árabe | Franco | Português |
 |--:|:--|:--|
-| <span dir="rtl">أهلًا وسهلًا. إزيك؟</span> | ahlan w sahlan. ezzayyak? | seja bem-vindo. como está? (a um homem) |
+| <span dir="rtl">أهلًا وسهلًا. إزيك؟</span> | ahlan w sahlan. ezzayyak? | seja bem-vindo. como estás? (a um homem) |
 | <span dir="rtl">كويس أوي، شكرًا. وإنتي؟</span> | kwayyes awi, shokran. w enti? | muito bem, obrigado. e a senhora? |
 | <span dir="rtl">أنا كويسة أوي.</span> | ana kwayyesa awi. | estou muito bem. (mulher) |
 | <span dir="rtl">اتشرفت يا أستاذ رمزي.</span> | etsharraft ya ostaz ramzi. | muito prazer, Sr. Ramzi. |
@@ -71,16 +71,16 @@ Uma visita à casa dos Ramzi: receber alguém, apresentar-se, oferecer bebida, p
 | Árabe | Franco | Português |
 |--:|:--|:--|
 | <span dir="rtl">أحب أتكلم مع الأستاذ رمزي.</span> | a7ebb atkallem ma3a el ostaz ramzi. | gostaria de falar com o Sr. Ramzi. |
-| <span dir="rtl">تحب تشرب إيه؟</span> | te7ebb teshrab eih? | o que quer beber? (a um homem) |
+| <span dir="rtl">تحب تشرب إيه؟</span> | te7ebb teshrab eih? | o que queres beber? (a um homem) |
 | <span dir="rtl">أحب أشرب شوية مية من فضلك.</span> | a7ebb ashrab shwayyet mayya men fadlek. | queria beber um pouco de água, por favor. (a uma mulher) |
 
-**3. «Meu / minha» com -i.** *Gozi* (meu marido), *merati* (minha esposa). *Merat* vem de *mara*: o *-a* final vira *-at* antes do sufixo. A um homem, «sua esposa» é *meratak*; a uma mulher, «seu marido» é *gozek*.
+**3. «Meu / minha» com -i.** *Gozi* (meu marido), *merati* (minha esposa). *Merat* vem de *mara*: o *-a* final vira *-at* antes do sufixo. A um homem, «tua esposa» é *meratak*; a uma mulher, «teu marido» é *gozek*.
 
 | Árabe | Franco | Português |
 |--:|:--|:--|
 | <span dir="rtl">جوزي؟ أيوه، هو هنا.</span> | gozi? aywa, howwa hena. | meu marido? sim, está aqui. |
 | <span dir="rtl">مراتي في أمريكا.</span> | merati fi amrika. | minha esposa está nos Estados Unidos. |
-| <span dir="rtl">مراتك فين؟</span> | meratak fein? | onde está sua esposa? (a um homem) |
+| <span dir="rtl">مراتك فين؟</span> | meratak fein? | onde está tua esposa? (a um homem) |
 
 **4. Estar em algum lugar.** Não há verbo: *howwa hena* (ele está aqui), *heyya fi amrika* (ela está nos EUA).
 
@@ -91,19 +91,19 @@ Uma visita à casa dos Ramzi: receber alguém, apresentar-se, oferecer bebida, p
 | <span dir="rtl">المدام جونز فين؟</span> | el madam jones fein? | onde está a Sra. Jones? |
 | <span dir="rtl">هي في أمريكا.</span> | heyya fi amrika. | ela está nos Estados Unidos. |
 
-**5. Com — ma3a + pessoa.** *Ma3aya* (comigo), *ma3ak* (com você, m), *ma3aki* (com você, f). A negativa é *mesh ma3aya*.
+**5. Com — ma3a + pessoa.** *Ma3aya* (comigo), *ma3ak* (contigo, m), *ma3aki* (contigo, f). A negativa é *mesh ma3aya*.
 
 | Árabe | Franco | Português |
 |--:|:--|:--|
-| <span dir="rtl">هي معاك؟</span> | heyya ma3ak? | ela está com você? (a um homem) |
+| <span dir="rtl">هي معاك؟</span> | heyya ma3ak? | ela está contigo? (a um homem) |
 | <span dir="rtl">لأ، مراتي مش معايا.</span> | la2, merati mesh ma3aya. | não, minha esposa não está comigo. |
 
-**6. 2olli / 2olili.** «Diga-me» muda com quem ouve: *2olli* (homem), *2olili* (mulher).
+**6. 2olli / 2olili.** «Diz-me» muda com quem ouve: *2olli* (homem), *2olili* (mulher).
 
 | Árabe | Franco | Português |
 |--:|:--|:--|
-| <span dir="rtl">قولّي يا أستاذ جونز…</span> | 2olli ya ostaz jones… | diga, Sr. Jones… |
-| <span dir="rtl">قوليلي يا مدام…</span> | 2olili ya madam… | diga, senhora… |
+| <span dir="rtl">قولّي يا أستاذ جونز…</span> | 2olli ya ostaz jones… | diz, Sr. Jones… |
+| <span dir="rtl">قوليلي يا مدام…</span> | 2olili ya madam… | diz, senhora… |
 
 **7. Filhos — tefl, atfal.** *Tefl* = criança; o plural *atfal* também quer dizer «filhos». Com *kam*, o substantivo fica no singular. Com um número antes de plural, *arba3a* vira *arba3* e *talata* vira *talat*.
 
@@ -142,11 +142,11 @@ Uma visita à casa dos Ramzi: receber alguém, apresentar-se, oferecer bebida, p
 
 | Quem | Árabe | Franco | Português |
 |:--|--:|:--|:--|
-| Sra. Ramzi | <span dir="rtl">أهلًا! اتفضل.</span> | ahlan! etfaddal. | Olá! Entre. |
+| Sra. Ramzi | <span dir="rtl">أهلًا! اتفضل.</span> | ahlan! etfaddal. | Olá! Entra. |
 | Jones | <span dir="rtl">سمير موجود؟</span> | samir mawgoud? | O Samir está? |
-| Sra. Ramzi | <span dir="rtl">أيوه، جوه. تشرب إيه؟</span> | aywa, gowwa. teshrab eih? | Está, lá dentro. Bebe o quê? |
+| Sra. Ramzi | <span dir="rtl">أيوه، جوه. تشرب إيه؟</span> | aywa, gowwa. teshrab eih? | Está, lá dentro. Bebes o quê? |
 | Jones | <span dir="rtl">مية بس، شكرًا.</span> | mayya bas, shokran. | Só água, obrigado. |
-| Samir | <span dir="rtl">ومراتك فين؟</span> | w meratak fein? | E sua esposa, onde está? |
+| Samir | <span dir="rtl">ومراتك فين؟</span> | w meratak fein? | E tua esposa, onde está? |
 | Jones | <span dir="rtl">في أمريكا.</span> | fi amrika. | Nos Estados Unidos. |
 
-*Etfaddal* também quer dizer «entre / fique à vontade»; *gowwa* = lá dentro; *meratak* = sua esposa.
+*Etfaddal* também quer dizer «entra / fica à vontade»; *gowwa* = lá dentro; *meratak* = tua esposa.

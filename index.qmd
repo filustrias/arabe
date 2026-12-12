@@ -16,7 +16,7 @@ Minhas notas de estudo do árabe falado no Egito (<span dir="rtl">العامية
 
 - **Leia o árabe primeiro.** O franco (árabe em letras latinas) fica na coluna ao lado, para conferir.
 - **No franco, alguns números são letras:** *2* = <span dir="rtl">ء</span> ou <span dir="rtl">ق</span>, *3* = <span dir="rtl">ع</span>, *5* = <span dir="rtl">خ</span>, *7* = <span dir="rtl">ح</span>, *8* = <span dir="rtl">غ</span>. Os sons estão em [O alfabeto](intro.qmd).
-- **Quase toda página termina com «Pratique».** Diga as frases em voz alta antes de abrir as respostas.
+- **Quase toda página termina com «Pratique».** Diz as frases em voz alta antes de abrir as respostas.
 
 ## As páginas
 

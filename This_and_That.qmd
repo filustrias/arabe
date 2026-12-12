@@ -104,14 +104,14 @@ Para **coisas** no plural, o mais comum é *di*: *elkotob di* (estes livros).
 | Quem são estes? — São meus filhos. | <span dir="rtl">دول مين؟ — دول أولادي.</span> | dol min? — dol awladi. |
 | Quem é aquele homem lá? | <span dir="rtl">مين الراجل اللي هناك ده؟</span> | min erragel elli henak da? |
 | De quem é isto? | <span dir="rtl">ده بتاع مين؟</span> | da beta3 min? |
-| Este celular é seu? (a um homem) | <span dir="rtl">الموبايل ده بتاعك؟</span> | elmobayl da beta3ak? |
+| Este celular é teu? (a um homem) | <span dir="rtl">الموبايل ده بتاعك؟</span> | elmobayl da beta3ak? |
 | Não, é da minha irmã. | <span dir="rtl">لأ، ده بتاع أختي.</span> | la2, da beta3 o5ti. |
 | Esta bolsa é minha. | <span dir="rtl">الشنطة دي بتاعتي.</span> | esshanta di beta3ti. |
 | Este carro é do marido dela. | <span dir="rtl">العربية دي بتاعة جوزها.</span> | el3arabeyya di beta3et gozha. |
 
 ## Pratique
 
-Diga em árabe antes de abrir as respostas.
+Diz em árabe antes de abrir as respostas.
 
 1. O que é aquilo lá?
 2. Quanto custa esta camisa?

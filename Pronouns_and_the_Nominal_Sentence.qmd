@@ -1,14 +1,14 @@
 # Pronomes, artigo e posse {.unnumbered}
 
-As peças pequenas da frase: quem, o artigo *el-*, «meu» e «seu», e as palavras que ligam. No franco: *3* = <span dir="rtl">ع</span>, *7* = <span dir="rtl">ح</span>, *5* = <span dir="rtl">خ</span>, *8* = <span dir="rtl">غ</span>, *2* = <span dir="rtl">ء</span> ou <span dir="rtl">ق</span>.
+As peças pequenas da frase: quem, o artigo *el-*, «meu» e «teu», e as palavras que ligam. No franco: *3* = <span dir="rtl">ع</span>, *7* = <span dir="rtl">ح</span>, *5* = <span dir="rtl">خ</span>, *8* = <span dir="rtl">غ</span>, *2* = <span dir="rtl">ء</span> ou <span dir="rtl">ق</span>.
 
 ## Os pronomes
 
 | Pessoa | Árabe | Franco | Pessoa | Árabe | Franco |
 |:--|--:|:--|:--|--:|:--|
 | eu | <span dir="rtl">أنا</span> | ana | nós | <span dir="rtl">إحنا</span> | e7na |
-| você (a um homem) | <span dir="rtl">إنتَ</span> | enta | vocês | <span dir="rtl">إنتو</span> | ento |
-| você (a uma mulher) | <span dir="rtl">إنتي</span> | enti | eles, elas | <span dir="rtl">هم</span> | homma |
+| tu (a um homem) | <span dir="rtl">إنتَ</span> | enta | vocês | <span dir="rtl">إنتو</span> | ento |
+| tu (a uma mulher) | <span dir="rtl">إنتي</span> | enti | eles, elas | <span dir="rtl">هم</span> | homma |
 | ele | <span dir="rtl">هو</span> | howwa | | | |
 | ela | <span dir="rtl">هي</span> | heyya | | | |
 
@@ -29,12 +29,12 @@ No presente, basta pôr as duas partes lado a lado. Para negar, *mesh*.
 | Está quente hoje. | <span dir="rtl">الجو حر النهارده.</span> | eggaw 7arr ennaharda. |
 | Está frio à noite. | <span dir="rtl">الجو برد بالليل.</span> | eggaw bard belleil. |
 
-No passado e no futuro, o verbo aparece: *kan* (era, estava) e *haykun* (vai ser). Veja [ser, estar](Everyday_Verbs.qmd#kan).
+No passado e no futuro, o verbo aparece: *kan* (era, estava) e *haykun* (vai ser). Vê [ser, estar](Everyday_Verbs.qmd#kan).
 
 ## Masculino e feminino
 
 - **Termina em *-a*, é feminino:** *madrasa* (escola), *sa3a* (relógio), *3arabeyya* (carro).
-- **O adjetivo concorda:** *bet kebir* (casa grande, m), *3arabeyya kebira* (carro grande, f). Veja [Cores e tamanhos](Colors.qmd).
+- **O adjetivo concorda:** *bet kebir* (casa grande, m), *3arabeyya kebira* (carro grande, f). Vê [Cores e tamanhos](Colors.qmd).
 - **Coisas no plural pedem o adjetivo no feminino:** *kotob gedida* (livros novos).
 - **Cidades e quase todos os países são femininos:** *masr 7elwa* (o Egito é bonito).
 - **Alguns femininos não têm *-a*:** <span dir="rtl">شمس</span> *shams* (sol), <span dir="rtl">إيد</span> *id* (mão), <span dir="rtl">عين</span> *3ein* (olho).
@@ -55,17 +55,17 @@ O *l* se ouve antes de algumas letras e **some** antes de outras, que ficam dobr
 | a fruta | <span dir="rtl">الفاكهة</span> | elfakha | as pessoas | <span dir="rtl">الناس</span> | ennas |
 
 - **Somem com o *l*:** *t, d, s, z, sh, r, n* e o próprio *l*. No Cairo também o *g*: *eggaw* (o clima), *eggom3a* (a sexta-feira).
-- **Com adjetivo, o artigo se repete:** *elfustan ela7mar* (o vestido vermelho). Sem repetir, vira frase: *elfustan a7mar* (o vestido **é** vermelho). Veja os exemplos em [Cores e tamanhos](Colors.qmd).
+- **Com adjetivo, o artigo se repete:** *elfustan ela7mar* (o vestido vermelho). Sem repetir, vira frase: *elfustan a7mar* (o vestido **é** vermelho). Vê os exemplos em [Cores e tamanhos](Colors.qmd).
 
-## Meu, seu, dele
+## Meu, teu, dele
 
 A posse é uma terminação. Palavra feminina em *-a* ganha um *-t-* no meio.
 
 | Dono | casa | Franco | carro | Franco |
 |:--|--:|:--|--:|:--|
 | meu | <span dir="rtl">بيتي</span> | bet**i** | <span dir="rtl">عربيتي</span> | 3arabeyy**eti** |
-| seu (de um homem) | <span dir="rtl">بيتك</span> | bet**ak** | <span dir="rtl">عربيتك</span> | 3arabeyy**etak** |
-| seu (de uma mulher) | <span dir="rtl">بيتك</span> | bet**ek** | <span dir="rtl">عربيتك</span> | 3arabeyy**etek** |
+| teu (de um homem) | <span dir="rtl">بيتك</span> | bet**ak** | <span dir="rtl">عربيتك</span> | 3arabeyy**etak** |
+| teu (de uma mulher) | <span dir="rtl">بيتك</span> | bet**ek** | <span dir="rtl">عربيتك</span> | 3arabeyy**etek** |
 | dele | <span dir="rtl">بيته</span> | bet**o** | <span dir="rtl">عربيته</span> | 3arabeyy**eto** |
 | dela | <span dir="rtl">بيتها</span> | bet**ha** | <span dir="rtl">عربيتها</span> | 3arabeyy**etha** |
 | nosso | <span dir="rtl">بيتنا</span> | bet**na** | <span dir="rtl">عربيتنا</span> | 3arabeyy**etna** |
@@ -94,9 +94,9 @@ As mesmas terminações vão no verbo. Só «me» muda: *-ni*.
 
 | Português | Árabe | Franco |
 |:--|--:|:--|
-| Amo você. (a uma mulher) | <span dir="rtl">بحبك.</span> | ba7ebbek. |
-| Está me ouvindo? (a um homem) | <span dir="rtl">سامعني؟</span> | same3ni? |
-| Ligo para você amanhã. (a um homem) | <span dir="rtl">هكلمك بكرة.</span> | hakallemak bokra. |
+| Te amo. (a uma mulher) | <span dir="rtl">بحبك.</span> | ba7ebbek. |
+| Estás me ouvindo? (a um homem) | <span dir="rtl">سامعني؟</span> | same3ni? |
+| Te ligo amanhã. (a um homem) | <span dir="rtl">هكلمك بكرة.</span> | hakallemak bokra. |
 | Este vestido? Eu comprei ontem. | <span dir="rtl">الفستان ده؟ اشتريته امبارح.</span> | elfustan da? eshtareito embare7. |
 
 ## Palavras que ligam
@@ -116,17 +116,17 @@ As mesmas terminações vão no verbo. Só «me» muda: *-ni*.
 | Café ou chá? Os dois! | <span dir="rtl">قهوة ولا شاي؟ الاتنين!</span> | 2ahwa walla shay? eletnein! |
 | Moro sozinho. | <span dir="rtl">ساكن لوحدي.</span> | saken lewa7di. |
 | Quando volto para casa, descanso. | <span dir="rtl">لما برجع البيت، برتاح.</span> | lamma barga3 elbet, barta7. |
-| Se você quiser, vamos juntos. (a um homem) | <span dir="rtl">لو عايز، نروح مع بعض.</span> | law 3ayez, neru7 ma3a ba3d. |
+| Se quiseres, vamos juntos. (a um homem) | <span dir="rtl">لو عايز، نروح مع بعض.</span> | law 3ayez, neru7 ma3a ba3d. |
 
 ## Pratique
 
-Diga em árabe antes de abrir as respostas.
+Diz em árabe antes de abrir as respostas.
 
 1. Somos brasileiros.
 2. O carro dela é vermelho.
 3. O médico não está aqui.
 4. Minha casa é pequena.
-5. Vi você ontem. (a uma mulher)
+5. Te vi ontem. (a uma mulher)
 6. Este celular é do meu filho.
 
 <details>

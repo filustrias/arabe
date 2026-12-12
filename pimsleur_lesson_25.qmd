@@ -6,11 +6,11 @@ O narrador repete estes comandos em todas as aulas.
 
 | Árabe | Franco | Português |
 |--:|:--|:--|
-| <span dir="rtl">اسمع المحادثة التليفونية دي</span> | esma3 elmo7adsa ettelefoneyya di | Ouça esta conversa telefônica. |
-| <span dir="rtl">اسمع وعيد</span> | esma3 w 3id | Ouça e repita. |
-| <span dir="rtl">اسمع مرة تانية</span> | esma3 marra tanya | Ouça mais uma vez. |
-| <span dir="rtl">اسمع دلوقتي</span> | esma3 delwa2ti | Ouça agora. |
-| <span dir="rtl">قوليلي</span> | 2olili | Diga-me (a uma mulher). |
+| <span dir="rtl">اسمع المحادثة التليفونية دي</span> | esma3 elmo7adsa ettelefoneyya di | Ouve esta conversa telefônica. |
+| <span dir="rtl">اسمع وعيد</span> | esma3 w 3id | Ouve e repete. |
+| <span dir="rtl">اسمع مرة تانية</span> | esma3 marra tanya | Ouve mais uma vez. |
+| <span dir="rtl">اسمع دلوقتي</span> | esma3 delwa2ti | Ouve agora. |
+| <span dir="rtl">قوليلي</span> | 2olili | Diz-me (a uma mulher). |
 
 *3id* (عيد) = «repete, faz de novo»; o *3* é o ع. Em *2olili*, o *2* é a hamza que no Cairo substitui o ق.
 
@@ -20,11 +20,11 @@ Uma mulher pede o caminho para o Cairo.
 
 | Quem | Árabe | Franco | Português |
 |:--|--:|:--|:--|
-| Homem | <span dir="rtl">رايحة فين يا مدام؟</span> | ray7a fein ya madam? | Aonde vai, senhora? |
+| Homem | <span dir="rtl">رايحة فين يا مدام؟</span> | ray7a fein ya madam? | Aonde vais, senhora? |
 | Mulher | <span dir="rtl">رايحة القاهرة. طريق القاهرة فين؟</span> | ray7a el2ahera. tari2 el2ahera fein? | Vou para o Cairo. Onde é a estrada do Cairo? |
 | Homem | <span dir="rtl">الطريق المظبوط هناك.</span> | ettari2 elmazbout hnak. | A estrada certa é ali. |
 | Mulher | <span dir="rtl">فين؟</span> | fein? | Onde? |
-| Homem | <span dir="rtl">خدي شمال، وبعدين خدي يمين.</span> | 5odi shmal, w ba3dein 5odi yemin. | Vire à esquerda, e depois vire à direita. |
+| Homem | <span dir="rtl">خدي شمال، وبعدين خدي يمين.</span> | 5odi shmal, w ba3dein 5odi yemin. | Vira à esquerda, e depois vira à direita. |
 | Mulher | <span dir="rtl">شكرًا يا أستاذ.</span> | shokran ya ostaz. | Obrigada, senhor. |
 
 ## Do que trata
@@ -39,7 +39,7 @@ Pedir o caminho e fazer compras na cidade. Novidades: direções simples, lojas 
 | <span dir="rtl">القاهرة</span> | el2ahera | Cairo |
 | <span dir="rtl">طريق</span> | tari2 | estrada / caminho |
 | <span dir="rtl">مظبوط</span> | mazbout | certo / correto |
-| <span dir="rtl">خد / خدي</span> | 5od / 5odi | pegue / vire (m / f) |
+| <span dir="rtl">خد / خدي</span> | 5od / 5odi | pega / vira (m / f) |
 | <span dir="rtl">شمال</span> | shmal | esquerda |
 | <span dir="rtl">يمين</span> | yemin | direita |
 | <span dir="rtl">محل / محلات</span> | ma7all / ma7allat | loja / lojas |
@@ -59,14 +59,14 @@ Pedir o caminho e fazer compras na cidade. Novidades: direções simples, lojas 
 |--:|:--|:--|
 | <span dir="rtl">رايحة فين يا مدام؟</span> | ray7a fein ya madam? | aonde vai, senhora? |
 | <span dir="rtl">رايحة القاهرة.</span> | ray7a el2ahera. | vou para o Cairo. (mulher) |
-| <span dir="rtl">رايح فين يا أستاذ؟</span> | raye7 fein ya ostaz? | aonde vai, senhor? |
+| <span dir="rtl">رايح فين يا أستاذ؟</span> | raye7 fein ya ostaz? | aonde vais, senhor? |
 
-**2. Imperativo.** *5od* (a homem), *5odi* (a mulher): *5odi shmal* = «vire à esquerda».
+**2. Imperativo.** *5od* (a homem), *5odi* (a mulher): *5odi shmal* = «vira à esquerda».
 
 | Árabe | Franco | Português |
 |--:|:--|:--|
-| <span dir="rtl">خدي شمال، وبعدين خدي يمين.</span> | 5odi shmal, w ba3dein 5odi yemin. | vire à esquerda, e depois vire à direita. (a uma mulher) |
-| <span dir="rtl">خد يمين.</span> | 5od yemin. | vire à direita. (a um homem) |
+| <span dir="rtl">خدي شمال، وبعدين خدي يمين.</span> | 5odi shmal, w ba3dein 5odi yemin. | vira à esquerda, e depois vira à direita. (a uma mulher) |
+| <span dir="rtl">خد يمين.</span> | 5od yemin. | vira à direita. (a um homem) |
 
 **3. Adjetivo com el-.** Se o substantivo tem *el-*, o adjetivo também leva: *ettari2 elmazbout* (a estrada certa). Sem *el-* no adjetivo, a frase vira «a estrada é certa».
 
@@ -115,7 +115,7 @@ Pedir o caminho e fazer compras na cidade. Novidades: direções simples, lojas 
 | Comprador | <span dir="rtl">ليه؟</span> | leih? | Por quê? |
 | Amigo | <span dir="rtl">لأن المحلات مقفولة، لأنه متأخر. الساعة تمانية.</span> | la2en elma7allat ma2fula, la2enno met2a5ar. essa3a tamanya. | Porque as lojas estão fechadas, porque é tarde. São oito horas. |
 | Comprador | <span dir="rtl">مش متأخر! المحلات مفتوحة بالليل.</span> | mesh met2a5ar! elma7allat maftu7a bel leil. | Não é tarde! As lojas ficam abertas à noite. |
-| Amigo | <span dir="rtl">المحلات مفتوحة دلوقتي، لكن بكره المحلات مقفولة. تحب تشتري إيه؟</span> | elma7allat maftu7a delwa2ti, lakin bokra elma7allat ma2fula. te7ebb teshteri eih? | As lojas estão abertas agora, mas amanhã estarão fechadas. O que você quer comprar? |
+| Amigo | <span dir="rtl">المحلات مفتوحة دلوقتي، لكن بكره المحلات مقفولة. تحب تشتري إيه؟</span> | elma7allat maftu7a delwa2ti, lakin bokra elma7allat ma2fula. te7ebb teshteri eih? | As lojas estão abertas agora, mas amanhã estarão fechadas. O que tu queres comprar? |
 | Comprador | <span dir="rtl">حاجة لمراتي.</span> | 7aga le merati. | Uma coisa para a minha esposa. |
 
 ## Versão informal

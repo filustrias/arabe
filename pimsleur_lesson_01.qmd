@@ -20,7 +20,7 @@ Um estrangeiro pede licença, pergunta se a pessoa fala inglês e diz que entend
 
 | Árabe | Franco | Português |
 |--:|:--|:--|
-| <span dir="rtl">لا مؤاخذة</span> | la mo2a5za | com licença / desculpe |
+| <span dir="rtl">لا مؤاخذة</span> | la mo2a5za | com licença / desculpa |
 | <span dir="rtl">إنجليزي</span> | engelizi | inglês |
 | <span dir="rtl">عربي</span> | 3arabi | árabe |
 | <span dir="rtl">أمريكي</span> | amriki | americano |
@@ -37,8 +37,8 @@ Um estrangeiro pede licença, pergunta se a pessoa fala inglês e diz que entend
 | Pessoa | Árabe | Franco |
 |:--|--:|:--|
 | eu | <span dir="rtl">أنا بفهم</span> | ana bafham |
-| você (m) | <span dir="rtl">إنتَ بتفهم</span> | enta betefham |
-| você (f) | <span dir="rtl">إنتي بتفهمي</span> | enti betefhami |
+| tu (m) | <span dir="rtl">إنتَ بتفهم</span> | enta betefham |
+| tu (f) | <span dir="rtl">إنتي بتفهمي</span> | enti betefhami |
 
 **Negação ma-…-sh.** O verbo fica entre as duas partes: *bafham* → *mabafhamsh* (não entendo).
 
@@ -50,10 +50,10 @@ Um estrangeiro pede licença, pergunta se a pessoa fala inglês e diz que entend
 
 | Quem | Árabe | Franco | Português |
 |:--|--:|:--|:--|
-| Homem | <span dir="rtl">لو سمحتي، بتفهمي إنجليزي؟</span> | law sama7ti, betefhami engelizi? | Por favor, você entende inglês? |
+| Homem | <span dir="rtl">لو سمحتي، بتفهمي إنجليزي؟</span> | law sama7ti, betefhami engelizi? | Por favor, tu entendes inglês? |
 | Mulher | <span dir="rtl">لأ، ما بفهمش إنجليزي.</span> | la2, mabafhamsh engelizi. | Não, não entendo inglês. |
 | Homem | <span dir="rtl">أنا بفهم عربي شوية.</span> | ana bafham 3arabi shwayya. | Eu entendo um pouco de árabe. |
-| Mulher | <span dir="rtl">إنتَ أمريكي؟</span> | enta amriki? | Você é americano? |
+| Mulher | <span dir="rtl">إنتَ أمريكي؟</span> | enta amriki? | Tu és americano? |
 | Homem | <span dir="rtl">أيوه.</span> | aywa. | Sim. |
 
 *Law sama7t* (لو سمحت) é a forma usada com um homem; *law sama7ti* (لو سمحتي) é a forma usada com uma mulher.

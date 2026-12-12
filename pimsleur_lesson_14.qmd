@@ -6,12 +6,12 @@ O narrador repete estes comandos em todas as aulas.
 
 | Árabe | Franco | Português |
 |--:|:--|:--|
-| <span dir="rtl">اسمع المحادثة التليفونية دي</span> | esma3 elmo7adsa ettelefoneyya di | Ouça esta conversa telefônica. |
-| <span dir="rtl">اسمع المحادثة العربية دي</span> | esma3 elmo7adsa el3arabeyya di | Ouça esta conversa em árabe. |
-| <span dir="rtl">اسمع وعيد</span> | esma3 w 3id | Ouça e repita. |
-| <span dir="rtl">اسمع مرة تانية</span> | esma3 marra tanya | Ouça mais uma vez. |
-| <span dir="rtl">اسمع دلوقتي</span> | esma3 delwa2ti | Ouça agora. |
-| <span dir="rtl">قوليلي</span> | 2olili | Diga-me (a uma mulher). |
+| <span dir="rtl">اسمع المحادثة التليفونية دي</span> | esma3 elmo7adsa ettelefoneyya di | Ouve esta conversa telefônica. |
+| <span dir="rtl">اسمع المحادثة العربية دي</span> | esma3 elmo7adsa el3arabeyya di | Ouve esta conversa em árabe. |
+| <span dir="rtl">اسمع وعيد</span> | esma3 w 3id | Ouve e repete. |
+| <span dir="rtl">اسمع مرة تانية</span> | esma3 marra tanya | Ouve mais uma vez. |
+| <span dir="rtl">اسمع دلوقتي</span> | esma3 delwa2ti | Ouve agora. |
+| <span dir="rtl">قوليلي</span> | 2olili | Diz-me (a uma mulher). |
 
 *3id* (عيد) = «repete, faz de novo»; o *3* é o ع. Em *2olili*, o *2* é a hamza que no Cairo substitui o ق.
 
@@ -21,7 +21,7 @@ Um americano compra um jornal.
 
 | Quem | Árabe | Franco | Português |
 |:--|--:|:--|:--|
-| Homem | <span dir="rtl">يا مدام، عندك جريدة أمريكية من فضلك؟</span> | ya madam, 3andek gerida amrikeyya men fadlek? | Senhora, tem um jornal americano, por favor? |
+| Homem | <span dir="rtl">يا مدام، عندك جريدة أمريكية من فضلك؟</span> | ya madam, 3andek gerida amrikeyya men fadlek? | Senhora, tens um jornal americano, por favor? |
 | Vendedora | <span dir="rtl">أيوه يا أستاذ، اتفضل.</span> | aywa ya ostaz, etfaddal. | Sim, senhor, aqui está. |
 | Homem | <span dir="rtl">شكرًا. بكام ده؟</span> | shokran. bekam da? | Obrigado. Quanto custa? |
 | Vendedora | <span dir="rtl">خمسة جنيه من فضلك.</span> | 5amsa geneih men fadlak. | Cinco libras, por favor. |
@@ -55,7 +55,7 @@ Comprar um jornal, desfazer uma confusão com o preço e descobrir que não se t
 
 | Árabe | Franco | Português |
 |--:|:--|:--|
-| <span dir="rtl">عندك جريدة أمريكية من فضلك؟</span> | 3andek gerida amrikeyya men fadlek? | tem um jornal americano, por favor? (f) |
+| <span dir="rtl">عندك جريدة أمريكية من فضلك؟</span> | 3andek gerida amrikeyya men fadlek? | tens um jornal americano, por favor? (f) |
 | <span dir="rtl">أيوه يا أستاذ، اتفضل.</span> | aywa ya ostaz, etfaddal. | sim, senhor, aqui está. |
 
 **2. Aqui está — etfaddal / etfaddali.** Usa-se ao entregar algo, ao convidar alguém a entrar ou a sentar-se: *etfaddal* para homem, *etfaddali* para mulher.
@@ -71,7 +71,7 @@ Comprar um jornal, desfazer uma confusão com o preço e descobrir que não se t
 |--:|:--|:--|
 | <span dir="rtl">خمسة جنيه من فضلك.</span> | 5amsa geneih men fadlak. | cinco libras, por favor. |
 | <span dir="rtl">خمستاشر جنيه؟</span> | 5amastashar geneih? | quinze libras? |
-| <span dir="rtl">لأ، إنتَ مش فاهم. ده بخمسة جنيه.</span> | la2, enta mesh fahem. da be5amsa geneih. | não, você não entendeu. custa cinco libras. |
+| <span dir="rtl">لأ، إنتَ مش فاهم. ده بخمسة جنيه.</span> | la2, enta mesh fahem. da be5amsa geneih. | não, tu não entendeste. custa cinco libras. |
 | <span dir="rtl">فاهم دلوقتي.</span> | fahem delwa2ti. | agora entendi. |
 
 **4. Libras e dólares no plural.** *Geneih* → *geneihat*; *dollar* → *dollarat*. Com um número, a moeda fica no singular (*5amsa geneih*); sem número, vai para o plural.
@@ -112,7 +112,7 @@ Comprar um jornal, desfazer uma confusão com o preço e descobrir que não se t
 
 | Quem | Árabe | Franco | Português |
 |:--|--:|:--|:--|
-| Homem | <span dir="rtl">في جرايد أمريكاني؟</span> | fi garayed amrikani? | Tem jornais americanos? |
+| Homem | <span dir="rtl">في جرايد أمريكاني؟</span> | fi garayed amrikani? | Tens jornais americanos? |
 | Vendedora | <span dir="rtl">أيوه، اتفضل.</span> | aywa, etfaddal. | Tem, aqui está. |
 | Homem | <span dir="rtl">بكام؟</span> | bekam? | Quanto é? |
 | Vendedora | <span dir="rtl">بخمسة.</span> | be5amsa. | Cinco. |

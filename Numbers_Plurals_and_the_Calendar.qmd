@@ -1,6 +1,6 @@
 # Números, plurais e calendário {.unnumbered}
 
-Contar, dizer preços, formar o plural, e os dias e meses. Para as horas e para «ontem, hoje, amanhã», veja [Horas e tempo](horas_e_tempo.qmd). No franco: *3* = <span dir="rtl">ع</span>, *7* = <span dir="rtl">ح</span>, *5* = <span dir="rtl">خ</span>, *8* = <span dir="rtl">غ</span>, *2* = <span dir="rtl">ء</span> ou <span dir="rtl">ق</span>.
+Contar, dizer preços, formar o plural, e os dias e meses. Para as horas e para «ontem, hoje, amanhã», vê [Horas e tempo](horas_e_tempo.qmd). No franco: *3* = <span dir="rtl">ع</span>, *7* = <span dir="rtl">ح</span>, *5* = <span dir="rtl">خ</span>, *8* = <span dir="rtl">غ</span>, *2* = <span dir="rtl">ء</span> ou <span dir="rtl">ق</span>.
 
 ## De 0 a 19
 
@@ -82,7 +82,7 @@ A palavra contada muda conforme a quantidade.
 
 ## Plurais para decorar
 
-Não há uma regra única: aprenda o plural junto com a palavra.
+Não há uma regra única: aprende o plural junto com a palavra.
 
 | Português | Singular | Franco | Plural | Franco |
 |:--|--:|:--|--:|:--|
@@ -125,7 +125,7 @@ A semana começa no domingo, e os nomes de domingo a quinta vêm dos números de
 | sexta-feira | <span dir="rtl">الجمعة</span> | eggom3a |
 | sábado | <span dir="rtl">السبت</span> | essabt |
 
-Para «na sexta», diga *yom* antes: *yom eggom3a*. O fim de semana no Egito é sexta e sábado.
+Para «na sexta», diz *yom* antes: *yom eggom3a*. O fim de semana no Egito é sexta e sábado.
 
 ## Os meses
 
@@ -157,7 +157,7 @@ No dia a dia é muito comum dizer o mês pelo número: *shahr wa7ed* (mês um, j
 
 ## Pratique
 
-Diga em árabe antes de abrir as respostas.
+Diz em árabe antes de abrir as respostas.
 
 1. 47
 2. 315

@@ -6,11 +6,11 @@ O narrador repete estes comandos em todas as aulas.
 
 | Árabe | Franco | Português |
 |--:|:--|:--|
-| <span dir="rtl">اسمع المحادثة التليفونية دي</span> | esma3 elmo7adsa ettelefoneyya di | Ouça esta conversa telefônica. |
-| <span dir="rtl">اسمع وعيد</span> | esma3 w 3id | Ouça e repita. |
-| <span dir="rtl">اسمع مرة تانية</span> | esma3 marra tanya | Ouça mais uma vez. |
-| <span dir="rtl">اسمع دلوقتي</span> | esma3 delwa2ti | Ouça agora. |
-| <span dir="rtl">قوليلي</span> | 2olili | Diga-me (a uma mulher). |
+| <span dir="rtl">اسمع المحادثة التليفونية دي</span> | esma3 elmo7adsa ettelefoneyya di | Ouve esta conversa telefônica. |
+| <span dir="rtl">اسمع وعيد</span> | esma3 w 3id | Ouve e repete. |
+| <span dir="rtl">اسمع مرة تانية</span> | esma3 marra tanya | Ouve mais uma vez. |
+| <span dir="rtl">اسمع دلوقتي</span> | esma3 delwa2ti | Ouve agora. |
+| <span dir="rtl">قوليلي</span> | 2olili | Diz-me (a uma mulher). |
 
 *3id* (عيد) = «repete, faz de novo»; o *3* é o ع. Em *2olili*, o *2* é a hamza que no Cairo substitui o ق.
 
@@ -21,10 +21,10 @@ Abbas telefona para Nada. Aparece também o nome de outra mulher, Warda.
 | Quem | Árabe | Franco | Português |
 |:--|--:|:--|:--|
 | Abbas | <span dir="rtl">ألو، أحب أتكلم مع ندى من فضلك.</span> | alo, a7ebb atkallem ma3a nada men fadlek. | Alô, gostaria de falar com a Nada, por favor. |
-| Abbas | <span dir="rtl">آه، إنتي ندى؟ صباح الخير. أنا عباس.</span> | ah, enti nada? saba7 el5eir. ana 3abbas. | Ah, é você, Nada? Bom dia. É o Abbas. |
-| Nada | <span dir="rtl">صباح النور يا عباس. إنتَ كويس؟</span> | saba7 ennur ya 3abbas. enta kwayyes? | Bom dia, Abbas. Você está bem? |
-| Abbas | <span dir="rtl">أيوه، شكرًا. قوليلي يا ندى، تحبي تاكلي معايا النهارده بالليل الساعة ستة؟</span> | aywa, shokran. 2olili ya nada, te7ebbi takli ma3aya ennaharda bel leil essa3a setta? | Sim, obrigado. Diga-me, Nada, quer jantar comigo hoje às seis? |
-| Nada | <span dir="rtl">لأ يا عباس، هاكل مع وردة بالليل. لكن تحب تشرب حاجة في المطعم بعدين؟</span> | la2 ya 3abbas, hakol ma3a warda bel leil. lakin te7ebb teshrab 7aga fel mat3am ba3dein? | Não, Abbas, vou jantar com a Warda. Mas quer beber algo no restaurante depois? |
+| Abbas | <span dir="rtl">آه، إنتي ندى؟ صباح الخير. أنا عباس.</span> | ah, enti nada? saba7 el5eir. ana 3abbas. | Ah, és tu, Nada? Bom dia. É o Abbas. |
+| Nada | <span dir="rtl">صباح النور يا عباس. إنتَ كويس؟</span> | saba7 ennur ya 3abbas. enta kwayyes? | Bom dia, Abbas. Tu estás bem? |
+| Abbas | <span dir="rtl">أيوه، شكرًا. قوليلي يا ندى، تحبي تاكلي معايا النهارده بالليل الساعة ستة؟</span> | aywa, shokran. 2olili ya nada, te7ebbi takli ma3aya ennaharda bel leil essa3a setta? | Sim, obrigado. Diz-me, Nada, queres jantar comigo hoje às seis? |
+| Nada | <span dir="rtl">لأ يا عباس، هاكل مع وردة بالليل. لكن تحب تشرب حاجة في المطعم بعدين؟</span> | la2 ya 3abbas, hakol ma3a warda bel leil. lakin te7ebb teshrab 7aga fel mat3am ba3dein? | Não, Abbas, vou jantar com a Warda. Mas queres beber algo no restaurante depois? |
 | Abbas | <span dir="rtl">أيوه، أحب أشرب حاجة. الساعة كام؟</span> | aywa, a7ebb ashrab 7aga. essa3a kam? | Sim, gostaria de beber algo. A que horas? |
 | Nada | <span dir="rtl">الساعة تسعة؟ أو بعدين، الساعة عشرة؟</span> | essa3a tes3a? aw ba3dein, essa3a 3ashara? | Às nove? Ou mais tarde, às dez? |
 | Abbas | <span dir="rtl">الساعة عشرة. طيب، الساعة عشرة في المطعم.</span> | essa3a 3ashara. tayyeb, essa3a 3ashara fel mat3am. | Às dez. Está bem, às dez no restaurante. |
@@ -43,7 +43,7 @@ Pedir para falar com alguém ao telefone, recusar um convite e propor outro prog
 | <span dir="rtl">مساء الخير</span> | masa2 el5eir | boa tarde / boa noite |
 | <span dir="rtl">مساء النور</span> | masa2 ennur | boa tarde / boa noite (resposta) |
 | <span dir="rtl">عندي</span> | 3andi | tenho |
-| <span dir="rtl">عندك</span> | 3andak / 3andek | você tem (homem / mulher) |
+| <span dir="rtl">عندك</span> | 3andak / 3andek | tu tens (homem / mulher) |
 | <span dir="rtl">كام؟</span> | kam? | quantos? / quantas? |
 | <span dir="rtl">دولار</span> | dollar | dólar |
 | <span dir="rtl">بالدولار / بالجنيه</span> | bel dollar / bel geneih | em dólares / em libras |
@@ -58,7 +58,7 @@ Pedir para falar com alguém ao telefone, recusar um convite e propor outro prog
 | Árabe | Franco | Português |
 |--:|:--|:--|
 | <span dir="rtl">ألو، أحب أتكلم مع ندى من فضلك.</span> | alo, a7ebb atkallem ma3a nada men fadlek. | alô, gostaria de falar com a Nada, por favor. |
-| <span dir="rtl">آه، إنتي ندى؟</span> | ah, enti nada? | ah, é você, Nada? |
+| <span dir="rtl">آه، إنتي ندى؟</span> | ah, enti nada? | ah, és tu, Nada? |
 | <span dir="rtl">أنا عباس.</span> | ana 3abbas. | é o Abbas. |
 
 **2. Boa tarde, boa noite — masa2 el5eir.** Vale da tarde até a noite. A resposta troca *el5eir* (o bem) por *ennur* (a luz), como em *saba7 el5eir* → *saba7 ennur*.
@@ -69,12 +69,12 @@ Pedir para falar com alguém ao telefone, recusar um convite e propor outro prog
 | <span dir="rtl">مساء الخير يا مدام.</span> | masa2 el5eir ya madam. | boa tarde, senhora. |
 | <span dir="rtl">مساء النور يا أستاذ.</span> | masa2 ennur ya ostaz. | boa tarde, senhor. |
 
-**3. Recusar e propor.** *La2 …, lakin te7ebb …?* = «não …, mas você quer …?». O futuro com *ha-* explica a recusa.
+**3. Recusar e propor.** *La2 …, lakin te7ebb …?* = «não …, mas tu queres …?». O futuro com *ha-* explica a recusa.
 
 | Árabe | Franco | Português |
 |--:|:--|:--|
 | <span dir="rtl">لأ، هاكل مع وردة بالليل.</span> | la2, hakol ma3a warda bel leil. | não, vou jantar com a Warda. |
-| <span dir="rtl">لكن تحب تشرب حاجة في المطعم بعدين؟</span> | lakin te7ebb teshrab 7aga fel mat3am ba3dein? | mas quer beber algo no restaurante depois? (m) |
+| <span dir="rtl">لكن تحب تشرب حاجة في المطعم بعدين؟</span> | lakin te7ebb teshrab 7aga fel mat3am ba3dein? | mas queres beber algo no restaurante depois? (m) |
 | <span dir="rtl">أيوه، أحب أشرب حاجة.</span> | aywa, a7ebb ashrab 7aga. | sim, gostaria de beber algo. |
 
 **4. Ter — 3and + terminação.** Não há verbo «ter»: usa-se *3and* (junto de) com a terminação da pessoa. A pergunta de quantidade é *3andak kam …?*
@@ -82,14 +82,14 @@ Pedir para falar com alguém ao telefone, recusar um convite e propor outro prog
 | Pessoa | Árabe | Franco | Português |
 |:--|--:|:--|:--|
 | eu | <span dir="rtl">عندي</span> | 3andi | tenho |
-| você (m) | <span dir="rtl">عندك</span> | 3andak | você tem |
-| você (f) | <span dir="rtl">عندك</span> | 3andek | você tem |
+| tu (m) | <span dir="rtl">عندك</span> | 3andak | tu tens |
+| tu (f) | <span dir="rtl">عندك</span> | 3andek | tu tens |
 
 | Árabe | Franco | Português |
 |--:|:--|:--|
-| <span dir="rtl">عندك كام جنيه؟</span> | 3andak kam geneih? | quantas libras você tem? (m) |
+| <span dir="rtl">عندك كام جنيه؟</span> | 3andak kam geneih? | quantas libras tu tens? (m) |
 | <span dir="rtl">عندي أربعتاشر جنيه.</span> | 3andi arba3tashar geneih. | tenho catorze libras. |
-| <span dir="rtl">عندك كام دولار؟</span> | 3andak kam dollar? | quantos dólares você tem? (m) |
+| <span dir="rtl">عندك كام دولار؟</span> | 3andak kam dollar? | quantos dólares tu tens? (m) |
 | <span dir="rtl">عندي خمستاشر دولار.</span> | 3andi 5amastashar dollar. | tenho quinze dólares. |
 
 **5. Pagar em dólar ou em libra — bel-.** *Be-* + *el* = *bel*: «com o / em».
@@ -112,8 +112,8 @@ Pedir para falar com alguém ao telefone, recusar um convite e propor outro prog
 
 | Árabe | Franco | Português |
 |--:|:--|:--|
-| <span dir="rtl">قولّي</span> | 2olli | diga-me (a um homem) |
-| <span dir="rtl">قوليلي</span> | 2olili | diga-me (a uma mulher) |
+| <span dir="rtl">قولّي</span> | 2olli | diz-me (a um homem) |
+| <span dir="rtl">قوليلي</span> | 2olili | diz-me (a uma mulher) |
 
 **8. Na loja.** Um comprador e uma vendedora falam de preço e moeda.
 

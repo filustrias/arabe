@@ -6,11 +6,11 @@ O narrador repete estes comandos em todas as aulas.
 
 | Árabe | Franco | Português |
 |--:|:--|:--|
-| <span dir="rtl">اسمع المحادثة التليفونية دي</span> | esma3 elmo7adsa ettelefoneyya di | Ouça esta conversa telefônica. |
-| <span dir="rtl">اسمع وعيد</span> | esma3 w 3id | Ouça e repita. |
-| <span dir="rtl">اسمع مرة تانية</span> | esma3 marra tanya | Ouça mais uma vez. |
-| <span dir="rtl">اسمع دلوقتي</span> | esma3 delwa2ti | Ouça agora. |
-| <span dir="rtl">قوليلي</span> | 2olili | Diga-me (a uma mulher). |
+| <span dir="rtl">اسمع المحادثة التليفونية دي</span> | esma3 elmo7adsa ettelefoneyya di | Ouve esta conversa telefônica. |
+| <span dir="rtl">اسمع وعيد</span> | esma3 w 3id | Ouve e repete. |
+| <span dir="rtl">اسمع مرة تانية</span> | esma3 marra tanya | Ouve mais uma vez. |
+| <span dir="rtl">اسمع دلوقتي</span> | esma3 delwa2ti | Ouve agora. |
+| <span dir="rtl">قوليلي</span> | 2olili | Diz-me (a uma mulher). |
 
 *3id* (عيد) = «repete, faz de novo»; o *3* é o ع. Em *2olili*, o *2* é a hamza que no Cairo substitui o ق.
 
@@ -20,9 +20,9 @@ Uma pergunta sobre há quanto tempo alguém está na cidade.
 
 | Quem | Árabe | Franco | Português |
 |:--|--:|:--|:--|
-| A | <span dir="rtl">إنتي هنا من إمتى؟</span> | enti hena men emta? | Desde quando você está aqui? |
+| A | <span dir="rtl">إنتي هنا من إمتى؟</span> | enti hena men emta? | Desde quando tu estás aqui? |
 | B | <span dir="rtl">من يومين.</span> | men yomein. | Há dois dias. |
-| A | <span dir="rtl">وهتقضي كام يوم هنا؟</span> | w hate2addi kam yom hena? | E quantos dias vai passar aqui? |
+| A | <span dir="rtl">وهتقضي كام يوم هنا؟</span> | w hate2addi kam yom hena? | E quantos dias vais passar aqui? |
 | B | <span dir="rtl">معرفش. جايز أسبوع.</span> | ma3rafsh. gayez esbou3. | Não sei. Talvez uma semana. |
 
 ## Do que trata
@@ -35,7 +35,7 @@ Falar de tempo: há quanto tempo e por quanto tempo. Depois, uma família conta 
 |--:|:--|:--|
 | <span dir="rtl">من إمتى؟</span> | men emta? | desde quando? |
 | <span dir="rtl">يوم / يومين</span> | yom / yomein | dia / dois dias |
-| <span dir="rtl">هتقضي</span> | hate2addi | você (f) vai passar |
+| <span dir="rtl">هتقضي</span> | hate2addi | tu (f) vais passar |
 | <span dir="rtl">أسبوع</span> | esbou3 | semana |
 | <span dir="rtl">الصبح</span> | essob7 | de manhã / a manhã |
 | <span dir="rtl">امبارح الصبح</span> | embare7 essob7 | ontem de manhã |
@@ -52,7 +52,7 @@ Falar de tempo: há quanto tempo e por quanto tempo. Depois, uma família conta 
 
 | Árabe | Franco | Português |
 |--:|:--|:--|
-| <span dir="rtl">إنتي هنا من إمتى؟</span> | enti hena men emta? | desde quando você está aqui? (f) |
+| <span dir="rtl">إنتي هنا من إمتى؟</span> | enti hena men emta? | desde quando tu estás aqui? (f) |
 | <span dir="rtl">من يومين.</span> | men yomein. | há dois dias. |
 | <span dir="rtl">من أسبوع.</span> | men esbou3. | há uma semana. |
 
@@ -63,11 +63,11 @@ Falar de tempo: há quanto tempo e por quanto tempo. Depois, uma família conta 
 | <span dir="rtl">يوم / يومين</span> | yom / yomein | um dia / dois dias |
 | <span dir="rtl">أسبوع / أسبوعين</span> | esbou3 / esbou3ein | uma semana / duas semanas |
 
-**3. Kam yom?** *Kam* + singular: «quantos dias?». *Hate2addi* = «você vai passar».
+**3. Kam yom?** *Kam* + singular: «quantos dias?». *Hate2addi* = «tu vais passar».
 
 | Árabe | Franco | Português |
 |--:|:--|:--|
-| <span dir="rtl">هتقضي كام يوم هنا؟</span> | hate2addi kam yom hena? | quantos dias vai passar aqui? |
+| <span dir="rtl">هتقضي كام يوم هنا؟</span> | hate2addi kam yom hena? | quantos dias vais passar aqui? |
 | <span dir="rtl">جايز أسبوع.</span> | gayez esbou3. | talvez uma semana. |
 
 **4. De manhã — essob7.** Vem depois do dia: *embare7 essob7* = «ontem de manhã»; a hora vem em seguida.
@@ -78,12 +78,12 @@ Falar de tempo: há quanto tempo e por quanto tempo. Depois, uma família conta 
 | <span dir="rtl">امبارح الصبح</span> | embare7 essob7 | ontem de manhã |
 | <span dir="rtl">امبارح الصبح الساعة تمانية</span> | embare7 essob7 essa3a tamanya | ontem de manhã, às oito |
 
-**5. Gosto — ba7ebb.** Presente com *b-*: *ba7ebb* (eu), *bet7ebb* (você, m), *bet7ebbi* (você, f). O que se gosta vem direto, sem preposição.
+**5. Gosto — ba7ebb.** Presente com *b-*: *ba7ebb* (eu), *bet7ebb* (tu, m), *bet7ebbi* (tu, f). O que se gosta vem direto, sem preposição.
 
 | Árabe | Franco | Português |
 |--:|:--|:--|
-| <span dir="rtl">بتحبي القاهرة؟</span> | bet7ebbi el2ahera? | você gosta do Cairo? (f) |
-| <span dir="rtl">بتحب مصر؟</span> | bet7ebb masr? | você gosta do Egito? (m) |
+| <span dir="rtl">بتحبي القاهرة؟</span> | bet7ebbi el2ahera? | tu gostas do Cairo? (f) |
+| <span dir="rtl">بتحب مصر؟</span> | bet7ebb masr? | tu gostas do Egito? (m) |
 | <span dir="rtl">أيوه، بحب مصر.</span> | aywa, ba7ebb masr. | sim, gosto do Egito. |
 | <span dir="rtl">بحب القاهرة أوي.</span> | ba7ebb el2ahera awi. | gosto muito do Cairo. |
 
@@ -92,7 +92,7 @@ Falar de tempo: há quanto tempo e por quanto tempo. Depois, uma família conta 
 | Pessoa | Árabe | Franco | Português |
 |:--|--:|:--|:--|
 | eu | <span dir="rtl">وصلت / رحت / اشتريت / أكلت</span> | wselt / ro7t / eshtareit / akalt | cheguei / fui / comprei / comi |
-| você (f) | <span dir="rtl">وصلتي / رحتي / اشتريتي / أكلتي</span> | wselti / ro7ti / eshtareiti / akalti | você chegou / foi / comprou / comeu |
+| tu (f) | <span dir="rtl">وصلتي / رحتي / اشتريتي / أكلتي</span> | wselti / ro7ti / eshtareiti / akalti | tu chegaste / foste / compraste / comeste |
 | nós | <span dir="rtl">وصلنا / رحنا / اشترينا / أكلنا</span> | wselna / ro7na / eshtareina / akalna | chegamos / fomos / compramos / comemos |
 | vocês | <span dir="rtl">وصلتوا / رحتوا / اشتريتوا / أكلتوا</span> | wselto / ro7to / eshtareito / akalto | vocês chegaram / foram / compraram / comeram |
 
@@ -118,16 +118,16 @@ Falar de tempo: há quanto tempo e por quanto tempo. Depois, uma família conta 
 | Quem | Árabe | Franco | Português |
 |:--|--:|:--|:--|
 | B | <span dir="rtl">اشترينا حاجات كتير امبارح، وأكلنا في مطعم كويس. أكلنا في مطعم الهرم، في شارع أبو عباس.</span> | eshtareina 7agat ketir embare7, w akalna fi mat3am kwayyes. akalna fi mat3am el haram, fi share3 abu 3abbas. | Compramos muitas coisas ontem e comemos num bom restaurante. Comemos no restaurante Al-Haram, na rua Abu Abbas. |
-| A | <span dir="rtl">بتحبي القاهرة؟</span> | bet7ebbi el2ahera? | Você gosta do Cairo? |
+| A | <span dir="rtl">بتحبي القاهرة؟</span> | bet7ebbi el2ahera? | Tu gostas do Cairo? |
 | B | <span dir="rtl">أيوه، بحب مصر وبحب القاهرة أوي.</span> | aywa, ba7ebb masr w ba7ebb el2ahera awi. | Sim, gosto do Egito e gosto muito do Cairo. |
 
 ## Versão informal
 
 | Quem | Árabe | Franco | Português |
 |:--|--:|:--|:--|
-| A | <span dir="rtl">وصلتي إمتى؟</span> | wselti emta? | Quando você chegou? |
+| A | <span dir="rtl">وصلتي إمتى؟</span> | wselti emta? | Quando tu chegaste? |
 | B | <span dir="rtl">من يومين.</span> | men yomein. | Há dois dias. |
-| A | <span dir="rtl">قاعدة قد إيه؟</span> | 2a3da 2add eih? | Vai ficar quanto tempo? |
+| A | <span dir="rtl">قاعدة قد إيه؟</span> | 2a3da 2add eih? | Vais ficar quanto tempo? |
 | B | <span dir="rtl">أسبوع تقريبًا.</span> | esbou3 ta2riban. | Uma semana, mais ou menos. |
 
-*Wselti* = você chegou (f); *2a3da* = ficando (f); *ta2riban* = mais ou menos.
+*Wselti* = tu chegaste (f); *2a3da* = ficando (f); *ta2riban* = mais ou menos.

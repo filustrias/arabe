@@ -19,15 +19,15 @@ Tudo para conhecer alguém, na ordem em que a conversa costuma acontecer: nome, 
 
 | Português | Homem | Franco | Mulher | Franco |
 |:--|--:|:--|--:|:--|
-| **Como você se chama?** | <span dir="rtl">اسمك إيه؟</span> | esmak eih? | <span dir="rtl">اسمك إيه؟</span> | esmek eih? |
+| **Como tu te chamas?** | <span dir="rtl">اسمك إيه؟</span> | esmak eih? | <span dir="rtl">اسمك إيه؟</span> | esmek eih? |
 | Eu me chamo Adel / Mona. | <span dir="rtl">أنا اسمي عادل.</span> | ana esmi 3adel. | <span dir="rtl">أنا اسمي منى.</span> | ana esmi mona. |
 | Muito prazer. | <span dir="rtl">اتشرفت.</span> | etsharraft. | <span dir="rtl">اتشرفت.</span> | etsharraft. |
 
-## 2. De onde você é
+## 2. De onde tu és
 
 | Português | Homem | Franco | Mulher | Franco |
 |:--|--:|:--|--:|:--|
-| **De onde você é?** | <span dir="rtl">إنتَ منين؟</span> | enta menein? | <span dir="rtl">إنتي منين؟</span> | enti menein? |
+| **De onde tu és?** | <span dir="rtl">إنتَ منين؟</span> | enta menein? | <span dir="rtl">إنتي منين؟</span> | enti menein? |
 | Sou do Brasil. | <span dir="rtl">أنا من البرازيل.</span> | ana men elbrazil. | <span dir="rtl">أنا من البرازيل.</span> | ana men elbrazil. |
 | Sou brasileiro / brasileira. | <span dir="rtl">أنا برازيلي.</span> | ana brazili. | <span dir="rtl">أنا برازيلية.</span> | ana brazileyya. |
 
@@ -45,41 +45,41 @@ Tudo para conhecer alguém, na ordem em que a conversa costuma acontecer: nome, 
 - A forma masculina também é o nome da **língua**: *borto8ali* (português), *almani* (alemão). A língua árabe é *3arabi* <span dir="rtl">عربي</span>.
 - Os **países** são femininos: *masr 7elwa* (o Egito é bonito).
 
-## 3. Onde você mora
+## 3. Onde tu moras
 
 | Português | Homem | Franco | Mulher | Franco |
 |:--|--:|:--|--:|:--|
-| **Onde você mora?** | <span dir="rtl">عايش فين؟</span> | 3ayesh fein? | <span dir="rtl">عايشة فين؟</span> | 3aysha fein? |
+| **Onde tu moras?** | <span dir="rtl">عايش فين؟</span> | 3ayesh fein? | <span dir="rtl">عايشة فين؟</span> | 3aysha fein? |
 | Moro no Rio. | <span dir="rtl">عايش في ريو.</span> | 3ayesh fi rio. | <span dir="rtl">عايشة في ريو.</span> | 3aysha fi rio. |
 
 Também se diz *saken* / *sakna*, como em [Família](Family.qmd).
 
 ## 4. A idade
 
-Não existe verbo «ter»: usa-se *3and-* <span dir="rtl">عند</span> com uma terminação. A mesma palavra serve para a idade: «você tem quantos anos?».
+Não existe verbo «ter»: usa-se *3and-* <span dir="rtl">عند</span> com uma terminação. A mesma palavra serve para a idade: «tu tens quantos anos?».
 
 | Português | Homem | Franco | Mulher | Franco |
 |:--|--:|:--|--:|:--|
-| **Quantos anos você tem?** | <span dir="rtl">عندك كام سنة؟</span> | 3andak kam sana? | <span dir="rtl">عندك كام سنة؟</span> | 3andek kam sana? |
+| **Quantos anos tu tens?** | <span dir="rtl">عندك كام سنة؟</span> | 3andak kam sana? | <span dir="rtl">عندك كام سنة؟</span> | 3andek kam sana? |
 | Tenho quarenta anos. | <span dir="rtl">عندي أربعين سنة.</span> | 3andi arbe3in sana. | <span dir="rtl">عندي أربعين سنة.</span> | 3andi arbe3in sana. |
 
 | Pessoa | Árabe | Franco | Pessoa | Árabe | Franco |
 |:--|--:|:--|:--|--:|:--|
 | eu tenho | <span dir="rtl">عندي</span> | 3andi | ele tem | <span dir="rtl">عنده</span> | 3ando |
-| você tem (m) | <span dir="rtl">عندك</span> | 3andak | ela tem | <span dir="rtl">عندها</span> | 3andaha |
-| você tem (f) | <span dir="rtl">عندك</span> | 3andek | nós temos | <span dir="rtl">عندنا</span> | 3andena |
+| tu tens (m) | <span dir="rtl">عندك</span> | 3andak | ela tem | <span dir="rtl">عندها</span> | 3andaha |
+| tu tens (f) | <span dir="rtl">عندك</span> | 3andek | nós temos | <span dir="rtl">عندنا</span> | 3andena |
 
 ## 5. Trabalho, estudo e línguas
 
 | Português | Homem | Franco | Mulher | Franco |
 |:--|--:|:--|--:|:--|
-| **Você trabalha ou estuda?** | <span dir="rtl">بتشتغل ولا بتدرس؟</span> | beteshta8al walla betedres? | <span dir="rtl">بتشتغلي ولا بتدرسي؟</span> | beteshta8ali walla betedresi? |
+| **Tu trabalhas ou estudas?** | <span dir="rtl">بتشتغل ولا بتدرس؟</span> | beteshta8al walla betedres? | <span dir="rtl">بتشتغلي ولا بتدرسي؟</span> | beteshta8ali walla betedresi? |
 | Trabalho, e estou aprendendo árabe. | <span dir="rtl">بشتغل، وبتعلم عربي.</span> | bashta8al, w bat3allem 3arabi. | <span dir="rtl">بشتغل، وبتعلم عربي.</span> | bashta8al, w bat3allem 3arabi. |
-| **O que você faz?** | <span dir="rtl">بتشتغل إيه؟</span> | beteshta8al eih? | <span dir="rtl">بتشتغلي إيه؟</span> | beteshta8ali eih? |
+| **O que tu fazes?** | <span dir="rtl">بتشتغل إيه؟</span> | beteshta8al eih? | <span dir="rtl">بتشتغلي إيه؟</span> | beteshta8ali eih? |
 | Sou médico / médica. | <span dir="rtl">أنا دكتور.</span> | ana doktor. | <span dir="rtl">أنا دكتورة.</span> | ana doktora. |
-| **Que línguas você fala?** | <span dir="rtl">بتتكلم لغات إيه؟</span> | betetkallem lo8at eih? | <span dir="rtl">بتتكلمي لغات إيه؟</span> | betetkallemi lo8at eih? |
+| **Que línguas tu falas?** | <span dir="rtl">بتتكلم لغات إيه؟</span> | betetkallem lo8at eih? | <span dir="rtl">بتتكلمي لغات إيه؟</span> | betetkallemi lo8at eih? |
 | Falo português e inglês. | <span dir="rtl">بتكلم برتغالي وإنجليزي.</span> | batkallem borto8ali w engelizi. | <span dir="rtl">بتكلم برتغالي وإنجليزي.</span> | batkallem borto8ali w engelizi. |
-| **Por que você está aprendendo árabe?** | <span dir="rtl">بتتعلم عربي ليه؟</span> | betet3allem 3arabi leih? | <span dir="rtl">بتتعلمي عربي ليه؟</span> | betet3allemi 3arabi leih? |
+| **Por que tu estás aprendendo árabe?** | <span dir="rtl">بتتعلم عربي ليه؟</span> | betet3allem 3arabi leih? | <span dir="rtl">بتتعلمي عربي ليه؟</span> | betet3allemi 3arabi leih? |
 | Porque sou curioso / curiosa. | <span dir="rtl">عشان عندي فضول.</span> | 3ashan 3andi fodul. | <span dir="rtl">عشان عندي فضول.</span> | 3ashan 3andi fodul. |
 
 Os verbos completos estão em [Estudar e aprender](Studying_and_Learning.qmd) e [Falar e entender](Speaking_and_Understanding.qmd).
@@ -101,25 +101,25 @@ Hany conversa com um recém-chegado num encontro de línguas.
 
 | Quem | Português | Árabe | Franco |
 |:--|:--|--:|:--|
-| Hany | Olá! De onde você é? | <span dir="rtl">أهلًا! إنتَ منين؟</span> | ahlan! enta menein? |
+| Hany | Olá! De onde tu és? | <span dir="rtl">أهلًا! إنتَ منين؟</span> | ahlan! enta menein? |
 | Visitante | Sou do Brasil. | <span dir="rtl">أنا من البرازيل.</span> | ana men elbrazil. |
-| Hany | E onde você mora agora? | <span dir="rtl">وعايش فين دلوقتي؟</span> | w 3ayesh fein delwa2ti? |
+| Hany | E onde tu moras agora? | <span dir="rtl">وعايش فين دلوقتي؟</span> | w 3ayesh fein delwa2ti? |
 | Visitante | Moro no Rio. | <span dir="rtl">عايش في ريو.</span> | 3ayesh fi rio. |
-| Hany | Você trabalha ou estuda? | <span dir="rtl">بتشتغل ولا بتدرس؟</span> | beteshta8al walla betedres? |
+| Hany | Tu trabalhas ou estudas? | <span dir="rtl">بتشتغل ولا بتدرس؟</span> | beteshta8al walla betedres? |
 | Visitante | Trabalho, e estou aprendendo árabe. | <span dir="rtl">بشتغل، وبتعلم عربي.</span> | bashta8al, w bat3allem 3arabi. |
-| Hany | Sério? Por que você está aprendendo árabe? | <span dir="rtl">بجد؟ بتتعلم عربي ليه؟</span> | begad? betet3allem 3arabi leih? |
+| Hany | Sério? Por que tu estás aprendendo árabe? | <span dir="rtl">بجد؟ بتتعلم عربي ليه؟</span> | begad? betet3allem 3arabi leih? |
 | Visitante | Porque sou curioso. | <span dir="rtl">عشان عندي فضول.</span> | 3ashan 3andi fodul. |
 
 ## Pratique
 
-Diga em árabe antes de abrir as respostas.
+Diz em árabe antes de abrir as respostas.
 
 1. onde? quem? quantos?
-2. Como você se chama? (a uma mulher)
-3. De onde você é? (a um homem)
-4. Quantos anos você tem? (a uma mulher)
+2. Como tu te chamas? (a uma mulher)
+3. De onde tu és? (a um homem)
+4. Quantos anos tu tens? (a uma mulher)
 5. Tenho um irmão.
-6. Você trabalha ou estuda? (a um homem)
+6. Tu trabalhas ou estudas? (a um homem)
 
 <details>
 <summary>Ver respostas</summary>

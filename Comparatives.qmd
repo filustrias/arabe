@@ -20,7 +20,7 @@ Como dizer «maior», «mais bonito», «menos», e como perguntar altura, idade
 
 - **Não muda com o gênero:** *howwa atwal* (ele é mais alto), *heyya atwal* (ela é mais alta).
 - **«Do que» = *men*:** *atwal men a5uya* (mais alto do que meu irmão).
-- **Com pronome:** *menni* (do que eu), *mennak* / *mennek* (do que você, m / f), *menno* (do que ele), *menha* (do que ela).
+- **Com pronome:** *menni* (do que eu), *mennak* / *mennek* (do que tu, m / f), *menno* (do que ele), *menha* (do que ela).
 - **«O maior», «o melhor»:** o comparativo vem antes do nome: *a7san mat3am* (o melhor restaurante).
 
 ## Frases
@@ -42,28 +42,28 @@ Como dizer «maior», «mais bonito», «menos», e como perguntar altura, idade
 
 ## Quanto? — 2add eih
 
-*2add eih* <span dir="rtl">قد إيه</span> pergunta medida: altura, idade, tamanho, duração. Para preço, use *bekam* <span dir="rtl">بكام</span>.
+*2add eih* <span dir="rtl">قد إيه</span> pergunta medida: altura, idade, tamanho, duração. Para preço, usa *bekam* <span dir="rtl">بكام</span>.
 
 | Português | Árabe | Franco |
 |:--|--:|:--|
-| Qual é a sua altura? (a um homem / a uma mulher) | <span dir="rtl">طولك قد إيه؟</span> | tulak 2add eih? / tulek 2add eih? |
+| Qual é a tua altura? (a um homem / a uma mulher) | <span dir="rtl">طولك قد إيه؟</span> | tulak 2add eih? / tulek 2add eih? |
 | Tenho um metro e setenta e cinco. | <span dir="rtl">طولي متر وخمسة وسبعين.</span> | tuli metr w 5amsa w sab3in. |
-| Qual é a sua idade? (a um homem / a uma mulher) | <span dir="rtl">عمرك قد إيه؟</span> | 3omrak 2add eih? / 3omrek 2add eih? |
-| Quantos anos você tem? (a um homem / a uma mulher) | <span dir="rtl">عندك كام سنة؟</span> | 3andak kam sana? / 3andek kam sana? |
+| Qual é a tua idade? (a um homem / a uma mulher) | <span dir="rtl">عمرك قد إيه؟</span> | 3omrak 2add eih? / 3omrek 2add eih? |
+| Quantos anos tu tens? (a um homem / a uma mulher) | <span dir="rtl">عندك كام سنة؟</span> | 3andak kam sana? / 3andek kam sana? |
 | Minha filha tem doze anos. | <span dir="rtl">بنتي عندها اتناشر سنة.</span> | benti 3andaha etnashar sana. |
 | De que tamanho é esta bolsa? | <span dir="rtl">الشنطة دي قد إيه؟</span> | esshanta di 2add eih? |
-| Quanto você trabalha por dia? (a um homem) | <span dir="rtl">بتشتغل قد إيه في اليوم؟</span> | beteshta8al 2add eih fel yom? |
+| Quanto tu trabalhas por dia? (a um homem) | <span dir="rtl">بتشتغل قد إيه في اليوم؟</span> | beteshta8al 2add eih fel yom? |
 | Quanto tempo demora? | <span dir="rtl">بياخد قد إيه؟</span> | beya5od 2add eih? |
 
 ## Pratique
 
-Diga em árabe antes de abrir as respostas.
+Diz em árabe antes de abrir as respostas.
 
 1. Minha irmã é mais alta do que eu.
 2. Nosso filho é mais novo do que o filho deles.
 3. Esta camisa é mais barata.
 4. O carro dele é maior do que o meu carro.
-5. Qual é a altura da sua filha? (a um homem)
+5. Qual é a altura da tua filha? (a um homem)
 6. Quero mais açúcar. (mulher)
 
 <details>

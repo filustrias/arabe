@@ -128,7 +128,7 @@ Combinar com quem, onde e a que horas. Revê fazer, comprar, café/chá e «comi
 | Árabe | Franco | Português |
 |--:|:--|:--|
 | <span dir="rtl">مش يا آنسة، يا مدام.</span> | mesh ya 2anesa, ya madam. | senhorita não, senhora. |
-| <span dir="rtl">لا مؤاخذة يا مدام.</span> | la mo2a5za ya madam. | desculpe, senhora. |
+| <span dir="rtl">لا مؤاخذة يا مدام.</span> | la mo2a5za ya madam. | desculpa, senhora. |
 | <span dir="rtl">صباح الخير يا مدام.</span> | saba7 el5eir ya madam. | bom dia, senhora. |
 
 ## Versão informal

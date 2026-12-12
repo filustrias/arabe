@@ -1,6 +1,6 @@
 # Gostar e querer {.unnumbered}
 
-Dizer do que você gosta, o que quer e o que não suporta, com as comidas e bebidas do dia a dia. Conjugação completa: [gostar](Everyday_Verbs.qmd#7abb), [detestar](Everyday_Verbs.qmd#kereh). No franco: *3* = <span dir="rtl">ع</span>, *7* = <span dir="rtl">ح</span>, *5* = <span dir="rtl">خ</span>, *8* = <span dir="rtl">غ</span>, *2* = <span dir="rtl">ء</span> ou <span dir="rtl">ق</span>.
+Dizer do que tu gostas, o que queres e o que não suportas, com as comidas e bebidas do dia a dia. Conjugação completa: [gostar](Everyday_Verbs.qmd#7abb), [detestar](Everyday_Verbs.qmd#kereh). No franco: *3* = <span dir="rtl">ع</span>, *7* = <span dir="rtl">ح</span>, *5* = <span dir="rtl">خ</span>, *8* = <span dir="rtl">غ</span>, *2* = <span dir="rtl">ء</span> ou <span dir="rtl">ق</span>.
 
 ## Do «adoro» ao «detesto»
 
@@ -33,11 +33,11 @@ Dizer do que você gosta, o que quer e o que não suporta, com as comidas e bebi
 
 | Português | A um homem | Franco | A uma mulher | Franco |
 |:--|--:|:--|--:|:--|
-| **O que você quer?** | <span dir="rtl">عايز إيه؟</span> | 3ayez eih? | <span dir="rtl">عايزة إيه؟</span> | 3ayza eih? |
-| **O que gostaria de beber?** | <span dir="rtl">تحب تشرب إيه؟</span> | te7ebb teshrab eih? | <span dir="rtl">تحبي تشربي إيه؟</span> | te7ebbi teshrabi eih? |
-| **Você gosta de peixe?** | <span dir="rtl">بتحب السمك؟</span> | bet7ebb essamak? | <span dir="rtl">بتحبي السمك؟</span> | bet7ebbi essamak? |
+| **O que tu queres?** | <span dir="rtl">عايز إيه؟</span> | 3ayez eih? | <span dir="rtl">عايزة إيه؟</span> | 3ayza eih? |
+| **O que tu gostarias de beber?** | <span dir="rtl">تحب تشرب إيه؟</span> | te7ebb teshrab eih? | <span dir="rtl">تحبي تشربي إيه؟</span> | te7ebbi teshrabi eih? |
+| **Tu gostas de peixe?** | <span dir="rtl">بتحب السمك؟</span> | bet7ebb essamak? | <span dir="rtl">بتحبي السمك؟</span> | bet7ebbi essamak? |
 | **Café ou chá?** | <span dir="rtl">قهوة ولا شاي؟</span> | 2ahwa walla shay? | <span dir="rtl">قهوة ولا شاي؟</span> | 2ahwa walla shay? |
-| **De que cor você gosta?** | <span dir="rtl">بتحب لون إيه؟</span> | bet7ebb lon eih? | <span dir="rtl">بتحبي لون إيه؟</span> | bet7ebbi lon eih? |
+| **De que cor tu gostas?** | <span dir="rtl">بتحب لون إيه؟</span> | bet7ebb lon eih? | <span dir="rtl">بتحبي لون إيه؟</span> | bet7ebbi lon eih? |
 
 ## Comida e bebida
 
@@ -83,21 +83,21 @@ Dizer do que você gosta, o que quer e o que não suporta, com as comidas e bebi
 
 | Português | Árabe | Franco |
 |:--|--:|:--|
-| **Tamer:** Você gosta de café ou de chá? | <span dir="rtl">بتحبي القهوة ولا الشاي؟</span> | bet7ebbi el2ahwa walla eshshay? |
+| **Tamer:** Tu gostas de café ou de chá? | <span dir="rtl">بتحبي القهوة ولا الشاي؟</span> | bet7ebbi el2ahwa walla eshshay? |
 | **Yara:** Adoro café! | <span dir="rtl">بموت في القهوة!</span> | bamut fel 2ahwa! |
-| **Tamer:** E você come carne? | <span dir="rtl">وبتاكلي لحمة؟</span> | w betakli la7ma? |
+| **Tamer:** E tu comes carne? | <span dir="rtl">وبتاكلي لحمة؟</span> | w betakli la7ma? |
 | **Yara:** Não, detesto carne. | <span dir="rtl">لأ، بكره اللحمة.</span> | la2, bakrah ella7ma. |
-| **Tamer:** Está bem, gosta de verduras? | <span dir="rtl">طب، بتحبي الخضار؟</span> | tab, bet7ebbi el5odar? |
+| **Tamer:** Está bem, gostas de verduras? | <span dir="rtl">طب، بتحبي الخضار؟</span> | tab, bet7ebbi el5odar? |
 | **Yara:** Sim, gosto muito. | <span dir="rtl">أيوه، بحبه أوي.</span> | aywa, ba7ebbo awi. |
 
 ## Pratique
 
-Diga em árabe antes de abrir as respostas.
+Diz em árabe antes de abrir as respostas.
 
 1. Gosto muito de peixe.
 2. Não gosto de café.
 3. Quero um suco. (mulher)
-4. O que você gostaria de comer? (a um homem)
+4. O que tu gostarias de comer? (a um homem)
 5. Meu pai detesta queijo.
 6. Minha irmã gosta de viajar.
 

@@ -6,11 +6,11 @@ O narrador repete estes comandos em todas as aulas.
 
 | Árabe | Franco | Português |
 |--:|:--|:--|
-| <span dir="rtl">اسمع المحادثة التليفونية دي</span> | esma3 elmo7adsa ettelefoneyya di | Ouça esta conversa telefônica. |
-| <span dir="rtl">اسمع وعيد</span> | esma3 w 3id | Ouça e repita. |
-| <span dir="rtl">اسمع مرة تانية</span> | esma3 marra tanya | Ouça mais uma vez. |
-| <span dir="rtl">اسمع دلوقتي</span> | esma3 delwa2ti | Ouça agora. |
-| <span dir="rtl">قوليلي</span> | 2olili | Diga-me (a uma mulher). |
+| <span dir="rtl">اسمع المحادثة التليفونية دي</span> | esma3 elmo7adsa ettelefoneyya di | Ouve esta conversa telefônica. |
+| <span dir="rtl">اسمع وعيد</span> | esma3 w 3id | Ouve e repete. |
+| <span dir="rtl">اسمع مرة تانية</span> | esma3 marra tanya | Ouve mais uma vez. |
+| <span dir="rtl">اسمع دلوقتي</span> | esma3 delwa2ti | Ouve agora. |
+| <span dir="rtl">قوليلي</span> | 2olili | Diz-me (a uma mulher). |
 
 *3id* (عيد) = «repete, faz de novo»; o *3* é o ع. Em *2olili*, o *2* é a hamza que no Cairo substitui o ق.
 
@@ -20,14 +20,14 @@ Uma mulher conta a um homem que vai para Alexandria.
 
 | Quem | Árabe | Franco | Português |
 |:--|--:|:--|:--|
-| Mulher | <span dir="rtl">صباح الخير. إنتَ كويس النهارده؟</span> | saba7 el5eir. enta kwayyes ennaharda? | Bom dia. Você está bem hoje? |
-| Homem | <span dir="rtl">أيوه، أنا كويس. وإنتي؟</span> | aywa, ana kwayyes. w enti? | Sim, estou bem. E você? |
+| Mulher | <span dir="rtl">صباح الخير. إنتَ كويس النهارده؟</span> | saba7 el5eir. enta kwayyes ennaharda? | Bom dia. Tu estás bem hoje? |
+| Homem | <span dir="rtl">أيوه، أنا كويس. وإنتي؟</span> | aywa, ana kwayyes. w enti? | Sim, estou bem. E tu? |
 | Mulher | <span dir="rtl">أنا كويسة أوي.</span> | ana kwayyesa awi. | Estou muito bem. |
-| Homem | <span dir="rtl">رايحة إسكندرية؟</span> | ray7a eskendereyya? | Vai para Alexandria? |
+| Homem | <span dir="rtl">رايحة إسكندرية؟</span> | ray7a eskendereyya? | Vais para Alexandria? |
 | Mulher | <span dir="rtl">أيوه، رايحة النهارده.</span> | aywa, ray7a ennaharda. | Sim, vou hoje. |
-| Homem | <span dir="rtl">هتعملي إيه هناك، في إسكندرية؟</span> | hate3mili eih hnak, fi eskendereyya? | O que vai fazer lá, em Alexandria? |
+| Homem | <span dir="rtl">هتعملي إيه هناك، في إسكندرية؟</span> | hate3mili eih hnak, fi eskendereyya? | O que vais fazer lá, em Alexandria? |
 | Mulher | <span dir="rtl">هشوف أصحابي.</span> | hashouf as7abi. | Vou ver os meus amigos. |
-| Homem | <span dir="rtl">هتشتغلي كمان؟</span> | hateshta8ali kaman? | Vai trabalhar também? |
+| Homem | <span dir="rtl">هتشتغلي كمان؟</span> | hateshta8ali kaman? | Vais trabalhar também? |
 | Mulher | <span dir="rtl">أنا؟ أيوه، جايز.</span> | ana? aywa, gayez. | Eu? Sim, talvez. |
 
 ## Do que trata
@@ -42,7 +42,7 @@ Falar de uma viagem e do que se vai fazer lá. Novidades: dar uma opinião com c
 | <span dir="rtl">هناك</span> | hnak | lá |
 | <span dir="rtl">هشوف</span> | hashouf | vou ver |
 | <span dir="rtl">أصحابي</span> | as7abi | meus amigos |
-| <span dir="rtl">هتشتغلي</span> | hateshta8ali | você (f) vai trabalhar |
+| <span dir="rtl">هتشتغلي</span> | hateshta8ali | tu (f) vais trabalhar |
 | <span dir="rtl">جايز</span> | gayez | talvez |
 | <span dir="rtl">بيتهيألي</span> | beyethayya2li | acho que / parece-me |
 | <span dir="rtl">ولا حاجة</span> | wala 7aga | nada |
@@ -53,21 +53,21 @@ Falar de uma viagem e do que se vai fazer lá. Novidades: dar uma opinião com c
 
 ### Conceitos
 
-**1. Futuro com ha- para «você».** *Ha-* + *te-*: *hate3mili* (vai fazer), *hateshta8ali* (vai trabalhar). A homem, sem o *-i* final.
+**1. Futuro com ha- para «tu».** *Ha-* + *te-*: *hate3mili* (vais fazer), *hateshta8ali* (vais trabalhar). A homem, sem o *-i* final.
 
 | Árabe | Franco | Português |
 |--:|:--|:--|
-| <span dir="rtl">هتعملي إيه هناك؟</span> | hate3mili eih hnak? | o que você vai fazer lá? (f) |
-| <span dir="rtl">هتعمل إيه هناك؟</span> | hate3mel eih hnak? | o que você vai fazer lá? (m) |
-| <span dir="rtl">هتشتغلي كمان؟</span> | hateshta8ali kaman? | vai trabalhar também? (f) |
+| <span dir="rtl">هتعملي إيه هناك؟</span> | hate3mili eih hnak? | o que tu vais fazer lá? (f) |
+| <span dir="rtl">هتعمل إيه هناك؟</span> | hate3mel eih hnak? | o que tu vais fazer lá? (m) |
+| <span dir="rtl">هتشتغلي كمان؟</span> | hateshta8ali kaman? | vais trabalhar também? (f) |
 | <span dir="rtl">هشوف أصحابي.</span> | hashouf as7abi. | vou ver os meus amigos. |
 
 **2. Ray7a + lugar.** Não precisa de preposição: *ray7a eskendereyya* (vai para Alexandria). A homem, *raye7*.
 
 | Árabe | Franco | Português |
 |--:|:--|:--|
-| <span dir="rtl">رايحة إسكندرية؟</span> | ray7a eskendereyya? | vai para Alexandria? (f) |
-| <span dir="rtl">رايح إسكندرية؟</span> | raye7 eskendereyya? | vai para Alexandria? (m) |
+| <span dir="rtl">رايحة إسكندرية؟</span> | ray7a eskendereyya? | vais para Alexandria? (f) |
+| <span dir="rtl">رايح إسكندرية؟</span> | raye7 eskendereyya? | vais para Alexandria? (m) |
 | <span dir="rtl">أيوه، رايحة النهارده.</span> | aywa, ray7a ennaharda. | sim, vou hoje. |
 
 **3. Talvez — gayez.** Responde sem se comprometer.
@@ -114,21 +114,21 @@ Falar de uma viagem e do que se vai fazer lá. Novidades: dar uma opinião com c
 
 | Quem | Árabe | Franco | Português |
 |:--|--:|:--|:--|
-| Homem | <span dir="rtl">هتعملي إيه هناك في إسكندرية؟</span> | hate3mili eih hnak fi eskendereyya? | O que você vai fazer lá em Alexandria? |
+| Homem | <span dir="rtl">هتعملي إيه هناك في إسكندرية؟</span> | hate3mili eih hnak fi eskendereyya? | O que tu vais fazer lá em Alexandria? |
 | Mulher | <span dir="rtl">بيتهيألي هشتغل شوية، وهشوف أصحابي.</span> | beyethayya2li hashta8al shwayya, w hashouf as7abi. | Acho que vou trabalhar um pouco e vou ver meus amigos. |
 
 **9. Quero ir embora.** Ele não quer fazer nada.
 
 | Quem | Árabe | Franco | Português |
 |:--|--:|:--|:--|
-| A | <span dir="rtl">تحب تعمل إيه؟</span> | te7ebb te3mel eih? | O que você gostaria de fazer? |
+| A | <span dir="rtl">تحب تعمل إيه؟</span> | te7ebb te3mel eih? | O que tu gostarias de fazer? |
 | B | <span dir="rtl">ولا حاجة، لأني مش عايز أي حاجة. عايز أمشي.</span> | wala 7aga, la2enni mesh 3ayez ay 7aga. 3ayez amshi. | Nada, porque não quero nada. Quero ir embora. |
 
 ## Versão informal
 
 | Quem | Árabe | Franco | Português |
 |:--|--:|:--|:--|
-| Homem | <span dir="rtl">مسافرة إسكندرية؟</span> | msafra eskendereyya? | Vai viajar para Alexandria? |
+| Homem | <span dir="rtl">مسافرة إسكندرية؟</span> | msafra eskendereyya? | Vais viajar para Alexandria? |
 | Mulher | <span dir="rtl">آه، النهارده.</span> | ah, ennaharda. | Vou, hoje. |
 | Homem | <span dir="rtl">شغل ولا فسحة؟</span> | sho8l walla fos7a? | Trabalho ou passeio? |
 | Mulher | <span dir="rtl">الاتنين.</span> | el etnein. | Os dois. |

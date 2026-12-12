@@ -13,7 +13,7 @@
 | Cliente | <span dir="rtl">عندكوا إيه تاني؟</span> | <span class="fr">3andoko eeh taani?</span> | O que mais vocês têm? |
 | Vendedor | <span dir="rtl">عندنا طواجن كمان.</span> | <span class="fr">3andena tawaagen kamaan.</span> | Também temos tajines. |
 | Cliente | <span dir="rtl">يبقى أنا عايزة كشري وطاجن.</span> | <span class="fr">yeb2a ana 3ayza koshari w taagen.</span> | Então eu quero koshari e tajine. |
-| Vendedor | <span dir="rtl">تحت أمرك.</span> | <span class="fr">ta7t amrek.</span> | Às suas ordens. |
+| Vendedor | <span dir="rtl">تحت أمرك.</span> | <span class="fr">ta7t amrek.</span> | Às tuas ordens. |
 
 ## Comida
 
@@ -57,15 +57,15 @@
 
 | Árabe | Franco | Português |
 |--:|:--|:--|
-| <span dir="rtl">أسبوعك كان عامل إزاي؟</span> | <span class="fr">osboo3ak kaan 3aamel ezzaay?</span> | Como foi a sua semana? |
+| <span dir="rtl">أسبوعك كان عامل إزاي؟</span> | <span class="fr">osboo3ak kaan 3aamel ezzaay?</span> | Como foi a tua semana? |
 | <span dir="rtl">أسبوعي كان كويس.</span> | <span class="fr">osboo3i kaan kwayyes.</span> | Minha semana foi boa. |
 | <span dir="rtl">أسبوعي كان مليان شغل.</span> | <span class="fr">osboo3i kaan malyaan shoghl.</span> | Minha semana foi cheia de trabalho. |
 | <span dir="rtl">مليان × فاضي</span> | <span class="fr">malyaan × faadi</span> | cheio × vazio (m) |
 | <span dir="rtl">مليانة × فاضية</span> | <span class="fr">malyaana × fadya</span> | cheia × vazia (f) |
-| <span dir="rtl">إنت بتعمل إيه؟</span> | <span class="fr">enta bte3mel eeh?</span> | O que você está fazendo? |
+| <span dir="rtl">إنت بتعمل إيه؟</span> | <span class="fr">enta bte3mel eeh?</span> | O que tu estás fazendo? |
 | <span dir="rtl">أنا بعمل شاي.</span> | <span class="fr">ana ba3mel shaay.</span> | Estou fazendo chá. |
-| <span dir="rtl">إزيك؟ = عامل إيه؟</span> | <span class="fr">ezzayyak? = 3aamel eeh?</span> | Como vai? |
-| <span dir="rtl">إنت عملت إيه امبارح؟</span> | <span class="fr">enta 3amalt eeh embaare7?</span> | O que você fez ontem? |
+| <span dir="rtl">إزيك؟ = عامل إيه؟</span> | <span class="fr">ezzayyak? = 3aamel eeh?</span> | Como vais? |
+| <span dir="rtl">إنت عملت إيه امبارح؟</span> | <span class="fr">enta 3amalt eeh embaare7?</span> | O que tu fizeste ontem? |
 | <span dir="rtl">أنا شربت كتير امبارح.</span> | <span class="fr">ana sherebt keteer embaare7.</span> | Bebi muito ontem. |
 
 ## Como? Por quê? Porque
@@ -105,10 +105,10 @@
 |--:|:--|:--|
 | <span dir="rtl">السلام عليكم</span> | <span class="fr">es-salaamu 3aleekom</span> | A paz esteja convosco (olá) |
 | <span dir="rtl">لو سمحت</span> | <span class="fr">law sama7t</span> | Por favor |
-| <span dir="rtl">أنا آسف</span> | <span class="fr">ana aasef</span> | Sinto muito / desculpe |
+| <span dir="rtl">أنا آسف</span> | <span class="fr">ana aasef</span> | Sinto muito / desculpa |
 | <span dir="rtl">ولا يهمك</span> | <span class="fr">wala yehemmak</span> | Não tem problema |
-| <span dir="rtl">اديني شوية وقت</span> | <span class="fr">eddeeni shwayyet wa2t</span> | Me dê um tempinho |
-| <span dir="rtl">تحت أمرك</span> | <span class="fr">ta7t amrek</span> | Às suas ordens |
+| <span dir="rtl">اديني شوية وقت</span> | <span class="fr">eddeeni shwayyet wa2t</span> | Me dá um tempinho |
+| <span dir="rtl">تحت أمرك</span> | <span class="fr">ta7t amrek</span> | Às tuas ordens |
 | <span dir="rtl">كفاية</span> | <span class="fr">kefaaya</span> | Chega, basta |
 | <span dir="rtl">الخدمة هنا كويسة قوي</span> | <span class="fr">el-khedma hena kwayyesa 2awi</span> | O serviço aqui é muito bom |
 
@@ -147,8 +147,8 @@ O segundo verbo vem no presente sem *b-*.
 | <span dir="rtl">حب</span> | <span class="fr">7obb</span> | amor |
 | <span dir="rtl">أنا عايز آكل</span> | <span class="fr">ana 3aayez aakol</span> | Quero comer |
 | <span dir="rtl">أنا بحب آكل كتير</span> | <span class="fr">ana ba7ebb aakol keteer</span> | Gosto muito de comer |
-| <span dir="rtl">إنت بتحب تاكل إيه؟</span> | <span class="fr">enta bet7ebb taakol eeh?</span> | O que você gosta de comer? |
-| <span dir="rtl">مراتك بتحب تاكل إيه؟</span> | <span class="fr">meraatak bet7ebb taakol eeh?</span> | O que sua esposa gosta de comer? |
+| <span dir="rtl">إنت بتحب تاكل إيه؟</span> | <span class="fr">enta bet7ebb taakol eeh?</span> | O que tu gostas de comer? |
+| <span dir="rtl">مراتك بتحب تاكل إيه؟</span> | <span class="fr">meraatak bet7ebb taakol eeh?</span> | O que tua esposa gosta de comer? |
 
 ## Nunca
 
@@ -176,8 +176,8 @@ O segundo verbo vem no presente sem *b-*.
 | Pessoa | Árabe | Franco | Português |
 |:--|--:|:--|:--|
 | eu | <span dir="rtl">عندي</span> | <span class="fr">3andi</span> | eu tenho |
-| você (m) | <span dir="rtl">عندَك</span> | <span class="fr">3andak</span> | você tem |
-| você (f) | <span dir="rtl">عندِك</span> | <span class="fr">3andek</span> | você tem |
+| tu (m) | <span dir="rtl">عندَك</span> | <span class="fr">3andak</span> | tu tens |
+| tu (f) | <span dir="rtl">عندِك</span> | <span class="fr">3andek</span> | tu tens |
 | ele | <span dir="rtl">عندُه</span> | <span class="fr">3ando</span> | ele tem |
 | ela | <span dir="rtl">عندَها</span> | <span class="fr">3andaha</span> | ela tem |
 | nós | <span dir="rtl">عندِنا</span> | <span class="fr">3andena</span> | nós temos |

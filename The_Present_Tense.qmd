@@ -1,6 +1,6 @@
 # Presente, passado e negação {.unnumbered}
 
-A lógica dos verbos: o que muda na frente, o que muda no fim e como se diz «não». Para conjugar qualquer verbo, use [100 verbos](Everyday_Verbs.qmd); para os planos, [O futuro](O_Futuro.qmd). No franco: *3* = <span dir="rtl">ع</span>, *7* = <span dir="rtl">ح</span>, *5* = <span dir="rtl">خ</span>, *8* = <span dir="rtl">غ</span>, *2* = <span dir="rtl">ء</span> ou <span dir="rtl">ق</span>.
+A lógica dos verbos: o que muda na frente, o que muda no fim e como se diz «não». Para conjugar qualquer verbo, usa [100 verbos](Everyday_Verbs.qmd); para os planos, [O futuro](O_Futuro.qmd). No franco: *3* = <span dir="rtl">ع</span>, *7* = <span dir="rtl">ح</span>, *5* = <span dir="rtl">خ</span>, *8* = <span dir="rtl">غ</span>, *2* = <span dir="rtl">ء</span> ou <span dir="rtl">ق</span>.
 
 ## A ideia em uma tabela
 
@@ -15,21 +15,21 @@ O presente muda **na frente** do verbo. O passado muda **no fim**.
 
 ## As pessoas
 
-Aprenda uma vez com *katab* (escrever): as marcas são as mesmas em todos os verbos.
+Aprende uma vez com *katab* (escrever): as marcas são as mesmas em todos os verbos.
 
 | Pessoa | Presente | Franco | Passado | Franco |
 |:--|--:|:--|--:|:--|
 | eu | <span dir="rtl">بكتب</span> | **ba**kteb | <span dir="rtl">كتبت</span> | katab**t** |
-| você (m) | <span dir="rtl">بتكتب</span> | **bete**kteb | <span dir="rtl">كتبت</span> | katab**t** |
-| você (f) | <span dir="rtl">بتكتبي</span> | **bete**kteb**i** | <span dir="rtl">كتبتي</span> | katab**ti** |
+| tu (m) | <span dir="rtl">بتكتب</span> | **bete**kteb | <span dir="rtl">كتبت</span> | katab**t** |
+| tu (f) | <span dir="rtl">بتكتبي</span> | **bete**kteb**i** | <span dir="rtl">كتبتي</span> | katab**ti** |
 | ele | <span dir="rtl">بيكتب</span> | **beye**kteb | <span dir="rtl">كتب</span> | katab |
 | ela | <span dir="rtl">بتكتب</span> | **bete**kteb | <span dir="rtl">كتبت</span> | katab**et** |
 | nós | <span dir="rtl">بنكتب</span> | **bene**kteb | <span dir="rtl">كتبنا</span> | katab**na** |
 | vocês | <span dir="rtl">بتكتبوا</span> | **bete**kteb**u** | <span dir="rtl">كتبتوا</span> | katab**tu** |
 | eles | <span dir="rtl">بيكتبوا</span> | **beye**kteb**u** | <span dir="rtl">كتبوا</span> | katab**u** |
 
-- **No presente**, «você (m)» e «ela» são iguais: *betekteb*.
-- **No passado**, «eu» e «você (m)» são iguais: *katabt*. O contexto resolve, ou você acrescenta *ana* / *enta*.
+- **No presente**, «tu (m)» e «ela» são iguais: *betekteb*.
+- **No passado**, «eu» e «tu (m)» são iguais: *katabt*. O contexto resolve, ou tu acrescentas *ana* / *enta*.
 - **«Ele» no passado** é o verbo sem nada: *katab*. É assim que o verbo aparece nos dicionários.
 
 ## Os cinco tipos de verbo
@@ -69,25 +69,25 @@ Com **querer, saber, entender, morar, ir, ver**, o «agora» não usa o presente
 | indo | <span dir="rtl">رايح</span> | raye7 | <span dir="rtl">رايحة</span> | ray7a | <span dir="rtl">رايحين</span> | ray7in |
 | vivendo | <span dir="rtl">عايش</span> | 3ayesh | <span dir="rtl">عايشة</span> | 3aysha | <span dir="rtl">عايشين</span> | 3ayshin |
 
-Compare: *baru7 eshsho8l kol yom* (vou ao trabalho todo dia) e *ana raye7 eshsho8l* (estou indo para o trabalho).
+Compara: *baru7 eshsho8l kol yom* (vou ao trabalho todo dia) e *ana raye7 eshsho8l* (estou indo para o trabalho).
 
 ## Não: mesh ou ma…sh?
 
-Pergunte: **é um verbo conjugado no presente ou no passado?**
+Pergunta: **é um verbo conjugado no presente ou no passado?**
 
-| O que você nega | Use | Árabe | Franco | Português |
+| O que tu negas | Usa | Árabe | Franco | Português |
 |:--|:--|--:|:--|:--|
 | verbo no presente | *ma…sh* | <span dir="rtl">ما بشربش قهوة.</span> | **ma**bashrab**sh** 2ahwa. | Não bebo café. |
 | verbo no passado | *ma…sh* | <span dir="rtl">ما رحتش.</span> | **ma**ro7t**esh**. | Não fui. |
-| ordem | *ma…sh* | <span dir="rtl">ما تنساش!</span> | **ma**tensa**sh**! | Não esqueça! |
+| ordem | *ma…sh* | <span dir="rtl">ما تنساش!</span> | **ma**tensa**sh**! | Não esqueças! |
 | ter | *ma…sh* | <span dir="rtl">ما عنديش وقت.</span> | **ma**3andi**sh** wa2t. | Não tenho tempo. |
 | futuro | *mesh* | <span dir="rtl">مش هسافر.</span> | **mesh** hasafer. | Não vou viajar. |
 | particípio | *mesh* | <span dir="rtl">مش عايز.</span> | **mesh** 3ayez. | Não quero. |
 | adjetivo, nome, lugar | *mesh* | <span dir="rtl">مش هنا.</span> | **mesh** hena. | Não está aqui. |
 
-- **«Não sei»** perde o *b-*: *ma3rafsh*. Veja [Saber e conhecer](Knowing_and_Being_Acquainted.qmd).
+- **«Não sei»** perde o *b-*: *ma3rafsh*. Vê [Saber e conhecer](Knowing_and_Being_Acquainted.qmd).
 - **«Não há»** é uma palavra só: *mafish* (*mafish moshkela*, sem problema).
-- **Você também vai ouvir *mesh* com o presente:** *mesh bashrab 2ahwa*. Entende-se bem, mas *mabashrabsh* é a forma mais usual.
+- **Tu também vais ouvir *mesh* com o presente:** *mesh bashrab 2ahwa*. Entende-se bem, mas *mabashrabsh* é a forma mais usual.
 
 | Palavra | Árabe | Franco | Exemplo | Franco |
 |:--|--:|:--|--:|:--|
@@ -111,7 +111,7 @@ Pergunte: **é um verbo conjugado no presente ou no passado?**
 
 ## Pratique
 
-Diga em árabe antes de abrir as respostas.
+Diz em árabe antes de abrir as respostas.
 
 1. Ele escreve todo dia.
 2. Fui ao trabalho ontem.

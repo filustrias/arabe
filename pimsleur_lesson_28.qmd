@@ -6,11 +6,11 @@ O narrador repete estes comandos em todas as aulas.
 
 | Árabe | Franco | Português |
 |--:|:--|:--|
-| <span dir="rtl">اسمع المحادثة التليفونية دي</span> | esma3 elmo7adsa ettelefoneyya di | Ouça esta conversa telefônica. |
-| <span dir="rtl">اسمع وعيد</span> | esma3 w 3id | Ouça e repita. |
-| <span dir="rtl">اسمع مرة تانية</span> | esma3 marra tanya | Ouça mais uma vez. |
-| <span dir="rtl">اسمع دلوقتي</span> | esma3 delwa2ti | Ouça agora. |
-| <span dir="rtl">قوليلي</span> | 2olili | Diga-me (a uma mulher). |
+| <span dir="rtl">اسمع المحادثة التليفونية دي</span> | esma3 elmo7adsa ettelefoneyya di | Ouve esta conversa telefônica. |
+| <span dir="rtl">اسمع وعيد</span> | esma3 w 3id | Ouve e repete. |
+| <span dir="rtl">اسمع مرة تانية</span> | esma3 marra tanya | Ouve mais uma vez. |
+| <span dir="rtl">اسمع دلوقتي</span> | esma3 delwa2ti | Ouve agora. |
+| <span dir="rtl">قوليلي</span> | 2olili | Diz-me (a uma mulher). |
 
 *3id* (عيد) = «repete, faz de novo»; o *3* é o ع. Em *2olili*, o *2* é a hamza que no Cairo substitui o ق.
 
@@ -22,12 +22,12 @@ Abbas não está se sentindo bem.
 |:--|--:|:--|:--|
 | Abbas | <span dir="rtl">صباح الخير يا منى.</span> | saba7 el5eir ya mona. | Bom dia, Mona. |
 | Mona | <span dir="rtl">صباح النور يا عباس.</span> | saba7 ennur ya 3abbas. | Bom dia, Abbas. |
-| Abbas | <span dir="rtl">إزيك؟</span> | ezzayyek? | Como está? |
-| Mona | <span dir="rtl">كويسة. وإنتَ؟</span> | kwayyesa. w enta? | Bem. E você? |
+| Abbas | <span dir="rtl">إزيك؟</span> | ezzayyek? | Como estás? |
+| Mona | <span dir="rtl">كويسة. وإنتَ؟</span> | kwayyesa. w enta? | Bem. E tu? |
 | Abbas | <span dir="rtl">أنا مش كويس.</span> | ana mesh kwayyes. | Não estou bem. |
 | Mona | <span dir="rtl">ليه؟ في إيه؟</span> | leih? fi eih? | Por quê? O que houve? |
 | Abbas | <span dir="rtl">معرفش، لكن أنا مش كويس.</span> | ma3rafsh, lakin ana mesh kwayyes. | Não sei, mas não estou bem. |
-| Mona | <span dir="rtl">جايز بتشتغل كتير أوي.</span> | gayez beteshta8al ketir awi. | Talvez você trabalhe demais. |
+| Mona | <span dir="rtl">جايز بتشتغل كتير أوي.</span> | gayez beteshta8al ketir awi. | Talvez tu trabalhes demais. |
 | Abbas | <span dir="rtl">أيوه، جايز.</span> | aywa, gayez. | Sim, talvez. |
 
 ## Do que trata
@@ -40,7 +40,7 @@ Dizer que não se está bem e perguntar o que houve. Depois, turistas que queria
 |--:|:--|:--|
 | <span dir="rtl">مش كويس</span> | mesh kwayyes | não estou bem (m) |
 | <span dir="rtl">في إيه؟</span> | fi eih? | o que houve? |
-| <span dir="rtl">بتشتغل</span> | beteshta8al | você (m) trabalha |
+| <span dir="rtl">بتشتغل</span> | beteshta8al | tu (m) trabalhas |
 | <span dir="rtl">كتير أوي</span> | ketir awi | demais / muito |
 | <span dir="rtl">خسارة!</span> | 5asara! | que pena! |
 | <span dir="rtl">كلمة</span> | kelma | palavra |
@@ -72,14 +72,14 @@ Dizer que não se está bem e perguntar o que houve. Depois, turistas que queria
 | Pessoa | Árabe | Franco | Português |
 |:--|--:|:--|:--|
 | eu | <span dir="rtl">بشتغل / هشتغل</span> | bashta8al / hashta8al | trabalho / vou trabalhar |
-| você (m) | <span dir="rtl">بتشتغل / هتشتغل</span> | beteshta8al / hateshta8al | trabalha / vai trabalhar |
-| você (f) | <span dir="rtl">بتشتغلي / هتشتغلي</span> | beteshta8ali / hateshta8ali | trabalha / vai trabalhar |
+| tu (m) | <span dir="rtl">بتشتغل / هتشتغل</span> | beteshta8al / hateshta8al | trabalhas / vais trabalhar |
+| tu (f) | <span dir="rtl">بتشتغلي / هتشتغلي</span> | beteshta8ali / hateshta8ali | trabalhas / vais trabalhar |
 
-**4. Ketir depois do verbo.** *Beteshta8al ketir* = «você trabalha muito»; com *awi*, «demais».
+**4. Ketir depois do verbo.** *Beteshta8al ketir* = «tu trabalhas muito»; com *awi*, «demais».
 
 | Árabe | Franco | Português |
 |--:|:--|:--|
-| <span dir="rtl">جايز بتشتغل كتير أوي.</span> | gayez beteshta8al ketir awi. | talvez você trabalhe demais. (a homem) |
+| <span dir="rtl">جايز بتشتغل كتير أوي.</span> | gayez beteshta8al ketir awi. | talvez tu trabalhes demais. (a homem) |
 | <span dir="rtl">معرفش، جايز بشتغل كتير أوي.</span> | ma3rafsh, gayez bashta8al ketir awi. | não sei, talvez eu trabalhe demais. |
 
 **5. Que pena! — 5asara!** Lamento curto, usado o tempo todo.
@@ -100,7 +100,7 @@ Dizer que não se está bem e perguntar o que houve. Depois, turistas que queria
 
 | Árabe | Franco | Português |
 |--:|:--|:--|
-| <span dir="rtl">عندك وقت؟</span> | 3andak wa2t? | você tem tempo? (m) |
+| <span dir="rtl">عندك وقت؟</span> | 3andak wa2t? | tu tens tempo? (m) |
 | <span dir="rtl">ما عنديش وقت كفاية.</span> | ma3andish wa2t kefaya. | não tenho tempo suficiente. |
 
 **8. Há quanto tempo? — men emta?** *Men* = «desde»; a resposta também usa *men*: *men yomein* = «há dois dias» (dual de *yom*).
@@ -115,7 +115,7 @@ Dizer que não se está bem e perguntar o que houve. Depois, turistas que queria
 | Árabe | Franco | Português |
 |--:|:--|:--|
 | <span dir="rtl">أحب أروح بورسعيد.</span> | a7ebb aro7 bor sa3id. | gostaria de ir a Porto Said. |
-| <span dir="rtl">تحب تروح إسكندرية؟</span> | te7ebb tero7 eskendereyya? | gostaria de ir a Alexandria? (m) |
+| <span dir="rtl">تحب تروح إسكندرية؟</span> | te7ebb tero7 eskendereyya? | gostarias de ir a Alexandria? (m) |
 
 **10. Americanos — amrikan.** Plural de *amriki* (m) / *amrikeyya* (f).
 
@@ -136,9 +136,9 @@ Dizer que não se está bem e perguntar o que houve. Depois, turistas que queria
 
 | Quem | Árabe | Franco | Português |
 |:--|--:|:--|:--|
-| Mona | <span dir="rtl">مالك يا عباس؟</span> | malak ya 3abbas? | O que você tem, Abbas? |
+| Mona | <span dir="rtl">مالك يا عباس؟</span> | malak ya 3abbas? | O que tu tens, Abbas? |
 | Abbas | <span dir="rtl">تعبان شوية.</span> | ta3ban shwayya. | Estou um pouco cansado. |
 | Mona | <span dir="rtl">من الشغل؟</span> | men elsho8l? | Do trabalho? |
 | Abbas | <span dir="rtl">آه، جايز.</span> | ah, gayez. | Sim, talvez. |
 
-*Malak?* = «o que você tem?» (a homem; a mulher: *malek?*). *Ta3ban* = cansado ou doente.
+*Malak?* = «o que tu tens?» (a homem; a mulher: *malek?*). *Ta3ban* = cansado ou doente.

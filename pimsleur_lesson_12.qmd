@@ -6,11 +6,11 @@ O narrador repete estes comandos em todas as aulas.
 
 | Árabe | Franco | Português |
 |--:|:--|:--|
-| <span dir="rtl">اسمع المحادثة التليفونية دي</span> | esma3 elmo7adsa ettelefoneyya di | Ouça esta conversa telefônica. |
-| <span dir="rtl">اسمع وعيد</span> | esma3 w 3id | Ouça e repita. |
-| <span dir="rtl">اسمع مرة تانية</span> | esma3 marra tanya | Ouça mais uma vez. |
-| <span dir="rtl">اسمع دلوقتي</span> | esma3 delwa2ti | Ouça agora. |
-| <span dir="rtl">قوليلي</span> | 2olili | Diga-me (a uma mulher). |
+| <span dir="rtl">اسمع المحادثة التليفونية دي</span> | esma3 elmo7adsa ettelefoneyya di | Ouve esta conversa telefônica. |
+| <span dir="rtl">اسمع وعيد</span> | esma3 w 3id | Ouve e repete. |
+| <span dir="rtl">اسمع مرة تانية</span> | esma3 marra tanya | Ouve mais uma vez. |
+| <span dir="rtl">اسمع دلوقتي</span> | esma3 delwa2ti | Ouve agora. |
+| <span dir="rtl">قوليلي</span> | 2olili | Diz-me (a uma mulher). |
 
 *3id* (عيد) = «repete, faz de novo»; o *3* é o ع. Em *2olili*, o *2* é a hamza que no Cairo substitui o ق.
 
@@ -22,10 +22,10 @@ Hisham telefona para Nada.
 |:--|--:|:--|:--|
 | Hisham | <span dir="rtl">ألو، ندى؟</span> | alo, nada? | Alô, Nada? |
 | Nada | <span dir="rtl">أيوه؟</span> | aywa? | Sim? |
-| Hisham | <span dir="rtl">أنا هشام. إزيك؟</span> | ana hesham. ezzayyek? | É o Hisham. Como está? |
+| Hisham | <span dir="rtl">أنا هشام. إزيك؟</span> | ana hesham. ezzayyek? | É o Hisham. Como estás? |
 | Nada | <span dir="rtl">كويسة أوي يا هشام، شكرًا.</span> | kwayyesa awi ya hesham, shokran. | Muito bem, Hisham, obrigada. |
-| Hisham | <span dir="rtl">يا ندى، تحبي تاكلي معايا النهارده بالليل؟</span> | ya nada, te7ebbi takli ma3aya ennaharda bel leil? | Nada, quer jantar comigo hoje à noite? |
-| Nada | <span dir="rtl">مش النهارده بالليل يا هشام، لكن أحب آكل معاك بكره بالليل.</span> | mesh ennaharda bel leil ya hesham, lakin a7ebb akol ma3ak bokra bel leil. | Hoje à noite não, Hisham, mas gostaria de jantar com você amanhã à noite. |
+| Hisham | <span dir="rtl">يا ندى، تحبي تاكلي معايا النهارده بالليل؟</span> | ya nada, te7ebbi takli ma3aya ennaharda bel leil? | Nada, queres jantar comigo hoje à noite? |
+| Nada | <span dir="rtl">مش النهارده بالليل يا هشام، لكن أحب آكل معاك بكره بالليل.</span> | mesh ennaharda bel leil ya hesham, lakin a7ebb akol ma3ak bokra bel leil. | Hoje à noite não, Hisham, mas gostaria de jantar contigo amanhã à noite. |
 | Hisham | <span dir="rtl">طيب، الساعة كام؟ الساعة سبعة؟</span> | tayyeb, essa3a kam? essa3a sab3a? | Está bem, a que horas? Às sete? |
 | Nada | <span dir="rtl">لأ، بعدين من فضلك.</span> | la2, ba3dein men fadlak. | Não, mais tarde, por favor. |
 | Hisham | <span dir="rtl">يبقى الساعة تمانية؟</span> | yeb2a essa3a tamanya? | Então às oito? |
