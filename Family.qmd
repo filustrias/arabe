@@ -1,265 +1,120 @@
-# Family {.unnumbered}
+# Família {.unnumbered}
 
-```{=html}
-<style>
-main { text-align: right; }
-details.frase { margin: 0.3em 0 0.9em 0; }
-details.frase > summary { cursor: pointer; list-style: none; font-size: 1.45em; line-height: 1.7; }
-details.frase > summary::-webkit-details-marker { display: none; }
-details.frase > summary::after { content: " ▾"; font-size: 0.5em; opacity: 0.45; }
-details.frase[open] > summary::after { content: " ▴"; }
-.fr { display: block; font-size: 0.85em; font-style: italic; margin-top: 0.25em; }
-.en { display: block; font-size: 0.85em; font-style: italic; opacity: 0.75; }
-.rotulo { font-weight: 600; display: block; margin-top: 0.6em; }
-details.ans { margin: 0.2em 0 1em 0; }
-details.ans > summary { cursor: pointer; list-style: none; font-size: 0.95em; font-weight: 600; opacity: 0.6; }
-details.ans > summary::-webkit-details-marker { display: none; }
-details.ans > summary::after { content: " ▾"; opacity: 0.45; }
-details.ans[open] > summary::after { content: " ▴"; }
-.ans .ar { display: block; font-size: 1.3em; line-height: 1.6; }
-.ans .fr { display: block; font-size: 0.85em; font-style: italic; }
-.ans .en { display: block; font-size: 0.85em; font-style: italic; opacity: 0.75; }
-</style>
-```
+A família (*el3eila*), quem é de quem, e frases com **ter**, **morar** e **trabalhar**. No franco: *3* = <span dir="rtl">ع</span>, *7* = <span dir="rtl">ح</span>, *5* = <span dir="rtl">خ</span>, *8* = <span dir="rtl">غ</span>, *2* = <span dir="rtl">ء</span> ou <span dir="rtl">ق</span>.
 
-The whole family (العيلة — el-3eila), plus how to say "my" with each of them and how to talk about who's married. It leans on three things you already have: **عند (3and)** "to have", the **no‑"to be"** sentence, and adjectives that agree. Tap any example to reveal its franco and English.
+## As pessoas
 
-## The core family
+| Português | Árabe | Franco | meu / minha | Franco |
+|:--|--:|:--|--:|:--|
+| pai | <span dir="rtl">أب</span> | ab | <span dir="rtl">أبويا</span> | abuya |
+| mãe | <span dir="rtl">أم</span> | omm | <span dir="rtl">أمي</span> | ommi |
+| filho | <span dir="rtl">ابن</span> | ebn | <span dir="rtl">ابني</span> | ebni |
+| filha | <span dir="rtl">بنت</span> | bent | <span dir="rtl">بنتي</span> | benti |
+| irmão | <span dir="rtl">أخ</span> | a5 | <span dir="rtl">أخويا</span> | a5uya |
+| irmã | <span dir="rtl">أخت</span> | o5t | <span dir="rtl">أختي</span> | o5ti |
+| marido | <span dir="rtl">جوز</span> | goz | <span dir="rtl">جوزي</span> | gozi |
+| esposa | <span dir="rtl">مرات</span> | merat | <span dir="rtl">مراتي</span> | merati |
+| avô | <span dir="rtl">جد</span> | gedd | <span dir="rtl">جدي</span> | geddi |
+| avó | <span dir="rtl">جدة</span> | gedda | <span dir="rtl">جدتي</span> | geddeti |
+| tio (irmão do pai) | <span dir="rtl">عم</span> | 3amm | <span dir="rtl">عمي</span> | 3ammi |
+| tia (irmã do pai) | <span dir="rtl">عمة</span> | 3amma | <span dir="rtl">عمتي</span> | 3ammeti |
+| tio (irmão da mãe) | <span dir="rtl">خال</span> | 5al | <span dir="rtl">خالي</span> | 5ali |
+| tia (irmã da mãe) | <span dir="rtl">خالة</span> | 5ala | <span dir="rtl">خالتي</span> | 5alti |
+| filhos | <span dir="rtl">أولاد</span> | awlad | <span dir="rtl">أولادي</span> | awladi |
+| família | <span dir="rtl">عيلة</span> | 3eila | <span dir="rtl">عيلتي</span> | 3elti |
 
-The middle column is the "my…" form — most just take the regular ‑i ending from the *Pronouns* chapter.
+## De quem? E quem tem?
 
-| Arabic - franco | my… | English |
-|---|---|---|
-| أب - ab / بابا - baba | أبويا - abuya | father / dad |
-| أم - omm / ماما - mama | أمي - ommi | mother / mum |
-| ابن - ibn | ابني - ibni | son |
-| بنت - bint | بنتي - binti | daughter |
-| أخ - a5 | أخويا - a5uya | brother |
-| أخت - o5t | أختي - o5ti | sister |
-| جد - gedd / جدو - gedo | جدي - geddi | grandfather |
-| جدة - gedda / تيتة - teta | جدتي - geddeti | grandmother |
-| حفيد - 7afeed | حفيدي - 7afeedi | grandson |
-| حفيدة - 7afeeda | حفيدتي - 7afeedti | granddaughter |
+As mesmas terminações servem para dizer **de quem é** (*ebn-*, filho) e **quem tem** (*3and-*, ter).
 
-Two of these are irregular with the endings: **أب** and **أخ** become **أبويا (abuya)** "my father" and **أخويا (a5uya)** "my brother" — and *abuk / a5uk* for "your…". The rest behave normally.
+| Dono | filho de… | Franco | … tem | Franco |
+|:--|--:|:--|--:|:--|
+| eu | <span dir="rtl">ابني</span> | ebni | <span dir="rtl">عندي</span> | 3andi |
+| você (m) | <span dir="rtl">ابنك</span> | ebnak | <span dir="rtl">عندك</span> | 3andak |
+| você (f) | <span dir="rtl">ابنك</span> | ebnek | <span dir="rtl">عندك</span> | 3andek |
+| ele | <span dir="rtl">ابنه</span> | ebno | <span dir="rtl">عنده</span> | 3ando |
+| ela | <span dir="rtl">ابنها</span> | ebnaha | <span dir="rtl">عندها</span> | 3andaha |
+| nós | <span dir="rtl">ابننا</span> | ebnena | <span dir="rtl">عندنا</span> | 3andena |
+| vocês | <span dir="rtl">ابنكوا</span> | ebnoko | <span dir="rtl">عندكوا</span> | 3andoko |
+| eles | <span dir="rtl">ابنهم</span> | ebnohom | <span dir="rtl">عندهم</span> | 3andohom |
 
-## The wider family
+*Ab* e *a5* ganham um *u* antes da terminação: *abuya* (meu pai), *abuk* (seu, m), *abuki* (seu, f), *abuh* (dele), *abuha* (dela), *abuna* (nosso).
 
-| Arabic - franco | my… | English |
-|---|---|---|
-| جوز - goz | جوزي - gozi | husband |
-| مرات - mirat | مراتي - mirati | wife |
-| عم - 3amm | عمي - 3ammi | uncle (father's brother) |
-| خال - 5al | خالي - 5ali | uncle (mother's brother) |
-| عمة - 3amma | عمتي - 3ammeti | aunt (father's sister) |
-| خالة - 5ala | خالتي - 5alti | aunt (mother's sister) |
-| عيلة - 3eila | عيلتي - 3elti | family |
+## Ter — 3and-
 
-And two useful collectives: **أولاد (awlad)** "children / kids" and **إخوات (ekhwat)** "siblings".
+Primeiro a pessoa, depois *3and-* com a terminação dela: «minha esposa, ela tem…».
 
-## Talking about who you have
+| Português | Árabe | Franco |
+|:--|--:|:--|
+| Minha esposa tem uma casa grande. | <span dir="rtl">مراتي عندها بيت كبير.</span> | merati 3andaha bet kebir. |
+| Seu marido tem um carro azul. | <span dir="rtl">جوزك عنده عربية زرقا.</span> | gozek 3ando 3arabeyya zar2a. |
+| Nosso filho tem três camisas brancas. | <span dir="rtl">ابننا عنده تلات قمصان بيضا.</span> | ebnena 3ando talat 2omsan beda. |
+| Minha irmã tem uma bolsa vermelha. | <span dir="rtl">أختي عندها شنطة حمرا.</span> | o5ti 3andaha shanta 7amra. |
+| Meu irmão tem duas canetas e um caderno verde. | <span dir="rtl">أخويا عنده قلمين وكشكول أخضر.</span> | a5uya 3ando 2alamein w kashkool a5dar. |
+| A filha deles tem cinco livros novos. | <span dir="rtl">بنتهم عندها خمس كتب جديدة.</span> | bentohom 3andaha 5amas kotob gedida. |
+| Minha filha tem vinte canetas. | <span dir="rtl">بنتي عندها عشرين قلم.</span> | benti 3andaha 3eshrin 2alam. |
+| Meu avô não tem carro. | <span dir="rtl">جدي ما عندوش عربية.</span> | geddi ma3andush 3arabeyya. |
 
-To say you *have* family members, reach for **عند (3and)** plus an ending — no verb "to have" exists:
+- **Cor e tamanho** vêm depois do objeto e concordam com ele: *bet kebir* (m), *3arabeyya zar2a* (f). Plural de coisas pede o adjetivo no feminino: *2omsan beda*, *kotob gedida*.
+- **Número:** dois = final *-ein* (*2alamein*); de 3 a 10, objeto no plural (*talat 2omsan*); de 11 em diante, no singular (*3eshrin 2alam*).
 
-| Arabic - franco | English |
-|---|---|
-| عندي - 3andi | I have |
-| عندك - 3andak (m.) / 3andek (f.) | you have |
-| عنده - 3ando | he has |
-| عندها - 3andaha | she has |
-| عندنا - 3andina | we have |
+## Morar — saken
 
-So *3andi a5 we o5t* is "I have a brother and a sister", and *3andohom talat awlad* is "they have three children" (remember the 3–10 plural rule).
+*Saken* (ele), *sakna* (ela), *sakneen* (plural). Para «eu» e «você», vale o gênero da pessoa.
 
-## Married or not
+| Português | Árabe | Franco |
+|:--|--:|:--|
+| O filho dele mora no Cairo. | <span dir="rtl">ابنه ساكن في القاهرة.</span> | ebno saken fel 2ahera. |
+| Minha irmã mora numa casa branca. | <span dir="rtl">أختي ساكنة في بيت أبيض.</span> | o5ti sakna fi bet abyad. |
+| Meu pai e minha mãe moram num apartamento pequeno. | <span dir="rtl">أبويا وأمي ساكنين في شقة صغيرة.</span> | abuya w ommi sakneen fi sha22a so8ayyara. |
+| Minha avó mora com a gente. | <span dir="rtl">جدتي ساكنة معانا.</span> | geddeti sakna ma3ana. |
+| Onde mora a sua filha? | <span dir="rtl">بنتك ساكنة فين؟</span> | bentak sakna fein? (a um homem) |
 
-| Arabic - franco | English |
-|---|---|
-| متجوز - mitgawwiz | married (m.) |
-| متجوزة - mitgawwiza | married (f.) |
-| مش متجوز - mesh mitgawwiz | not married / single |
+## Trabalhar — beyeshta8al
 
-These are participles, so they negate with **مش** — *mesh mitgawwiz*, never *ma…sh*.
+*Bashta8al* (eu), *beyeshta8al* (ele), *beteshta8al* (ela), *beyeshta8alu* (eles).
 
-## "Whose…?"
+| Português | Árabe | Franco |
+|:--|--:|:--|
+| A esposa dele trabalha num hospital grande. | <span dir="rtl">مراته بتشتغل في مستشفى كبيرة.</span> | merato beteshta8al fi mostashfa kebira. |
+| O irmão dela trabalha como médico. | <span dir="rtl">أخوها بيشتغل دكتور.</span> | a5uha beyeshta8al doktor. |
+| Meu tio trabalha oito horas por dia. | <span dir="rtl">عمي بيشتغل تمن ساعات في اليوم.</span> | 3ammi beyeshta8al taman sa3at fel yom. |
+| Os filhos deles trabalham numa empresa nova. | <span dir="rtl">أولادهم بيشتغلوا في شركة جديدة.</span> | awladhom beyeshta8alu fi sherka gedida. |
+| Meu marido não trabalha hoje. | <span dir="rtl">جوزي ما بيشتغلش النهارده.</span> | gozi ma beyeshta8alsh ennaharda. |
 
-To ask whose someone is, drop **مين (meen)** "who" at the end:
+## Como a pessoa é
 
-<details class="frase">
-<summary>هي مرات مين؟</summary>
-<span class="fr">hiyya mirat meen?</span>
-<span class="en">whose wife is she?</span>
-</details>
+Sem verbo «ser»: pessoa + adjetivo. Para negar, *mesh*.
 
-<details class="frase">
-<summary>ده ابن مين؟</summary>
-<span class="fr">da ibn meen?</span>
-<span class="en">whose son is this?</span>
-</details>
+| Português | Árabe | Franco |
+|:--|--:|:--|
+| A filha dele é alta. | <span dir="rtl">بنته طويلة.</span> | bento tawila. |
+| O marido dela é alto e o filho dela é baixo. | <span dir="rtl">جوزها طويل وابنها قصير.</span> | gozha tawil w ebnaha 2osayyar. |
+| Nossa filha é pequena. | <span dir="rtl">بنتنا صغيرة.</span> | bentena so8ayyara. |
+| Minha irmã é casada. | <span dir="rtl">أختي متجوزة.</span> | o5ti metgawweza. |
+| Meu irmão não é casado. | <span dir="rtl">أخويا مش متجوز.</span> | a5uya mesh metgawwez. |
 
-## Examples
+## Pratique
 
-<details class="frase">
-<summary>عندي أخ وأخت</summary>
-<span class="fr">3andi a5 we o5t</span>
-<span class="en">I have a brother and a sister</span>
-</details>
+Diga em árabe antes de abrir as respostas.
 
-<details class="frase">
-<summary>ابني زكي</summary>
-<span class="fr">ibni zaki</span>
-<span class="en">my son is smart</span>
-</details>
+1. Minha filha tem um carro vermelho.
+2. O marido dela tem duas casas.
+3. Nosso filho tem quatro livros.
+4. A irmã dele mora numa casa grande.
+5. Minha esposa trabalha numa escola pequena.
+6. O filho deles é alto.
 
-<details class="frase">
-<summary>أختي عايشة في القاهرة</summary>
-<span class="fr">o5ti 3aysha fi el-Qahira</span>
-<span class="en">my sister lives in Cairo</span>
-</details>
+<details>
+<summary>Ver respostas</summary>
 
-<details class="frase">
-<summary>بابا بيشتغل دكتور</summary>
-<span class="fr">baba biyishta8al doktor</span>
-<span class="en">dad works as a doctor</span>
-</details>
+| | Árabe | Franco |
+|:--|--:|:--|
+| 1 | <span dir="rtl">بنتي عندها عربية حمرا.</span> | benti 3andaha 3arabeyya 7amra. |
+| 2 | <span dir="rtl">جوزها عنده بيتين.</span> | gozha 3ando betein. |
+| 3 | <span dir="rtl">ابننا عنده أربع كتب.</span> | ebnena 3ando arba3 kotob. |
+| 4 | <span dir="rtl">أخته ساكنة في بيت كبير.</span> | o5to sakna fi bet kebir. |
+| 5 | <span dir="rtl">مراتي بتشتغل في مدرسة صغيرة.</span> | merati beteshta8al fi madrasa so8ayyara. |
+| 6 | <span dir="rtl">ابنهم طويل.</span> | ebnohom tawil. |
 
-<details class="frase">
-<summary>أنا متجوز</summary>
-<span class="fr">ana mitgawwiz</span>
-<span class="en">I'm married</span>
-</details>
-
-## Dialogue: "Do you have siblings?"
-
-Wael and Amira compare families.
-
-<span class="rotulo">وائل — Wael</span>
-<details class="frase">
-<summary>عندك إخوات؟</summary>
-<span class="fr">3andek ekhwat?</span>
-<span class="en">Do you have siblings?</span>
-</details>
-
-<span class="rotulo">أميرة — Amira</span>
-<details class="frase">
-<summary>أيوة، عندي أخ وأختين</summary>
-<span class="fr">aywa, 3andi a5 we o5tein</span>
-<span class="en">Yes, I have a brother and two sisters</span>
-</details>
-
-<span class="rotulo">وائل — Wael</span>
-<details class="frase">
-<summary>وإنتي متجوزة؟</summary>
-<span class="fr">we inti mitgawwiza?</span>
-<span class="en">And are you married?</span>
-</details>
-
-<span class="rotulo">أميرة — Amira</span>
-<details class="frase">
-<summary>لأ، لسة. وإنت؟</summary>
-<span class="fr">la2, lessa. we inta?</span>
-<span class="en">No, not yet. And you?</span>
-</details>
-
-<span class="rotulo">وائل — Wael</span>
-<details class="frase">
-<summary>أيوة، وعندي بنت صغيرة</summary>
-<span class="fr">aywa, we 3andi bint so8ayyara</span>
-<span class="en">Yes, and I have a little daughter</span>
-</details>
-
-<span class="rotulo">أميرة — Amira</span>
-<details class="frase">
-<summary>حلو! اسمها إيه؟</summary>
-<span class="fr">7elw! esmaha eh?</span>
-<span class="en">Lovely! What's her name?</span>
-</details>
-
-<span class="rotulo">وائل — Wael</span>
-<details class="frase">
-<summary>اسمها ليلى</summary>
-<span class="fr">esmaha Layla</span>
-<span class="en">Her name is Layla</span>
-</details>
-
-## Exercises
-
-Try each one out loud first, then tap **Show answer**.
-
-### Exercise 1 — Name the family member
-
-**1.** father
-
-<details class="ans">
-<summary>Show answer</summary>
-<span class="ar">أب / بابا</span>
-<span class="fr">ab / baba</span>
-</details>
-
-**2.** sister
-
-<details class="ans">
-<summary>Show answer</summary>
-<span class="ar">أخت</span>
-<span class="fr">o5t</span>
-</details>
-
-**3.** grandmother
-
-<details class="ans">
-<summary>Show answer</summary>
-<span class="ar">جدة</span>
-<span class="fr">gedda</span>
-</details>
-
-### Exercise 2 — Say "my…"
-
-**1.** my son
-
-<details class="ans">
-<summary>Show answer</summary>
-<span class="ar">ابني</span>
-<span class="fr">ibni</span>
-</details>
-
-**2.** my brother
-
-<details class="ans">
-<summary>Show answer</summary>
-<span class="ar">أخويا</span>
-<span class="fr">a5uya (irregular)</span>
-</details>
-
-**3.** my family
-
-<details class="ans">
-<summary>Show answer</summary>
-<span class="ar">عيلتي</span>
-<span class="fr">3elti</span>
-</details>
-
-### Exercise 3 — Translate into Arabic
-
-**1.** I have a brother and a sister.
-
-<details class="ans">
-<summary>Show answer</summary>
-<span class="ar">عندي أخ وأخت</span>
-<span class="fr">3andi a5 we o5t</span>
-</details>
-
-**2.** My son is smart.
-
-<details class="ans">
-<summary>Show answer</summary>
-<span class="ar">ابني زكي</span>
-<span class="fr">ibni zaki</span>
-</details>
-
-**3.** I'm married.
-
-<details class="ans">
-<summary>Show answer</summary>
-<span class="ar">أنا متجوز</span>
-<span class="fr">ana mitgawwiz</span>
 </details>
