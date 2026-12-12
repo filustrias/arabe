@@ -56,6 +56,10 @@ A mesma pergunta serve para «a que horas?» e «que horas são?».
 | de manhã | <span dir="rtl">الصبح</span> | essob7 |
 | ao meio-dia / à tarde | <span dir="rtl">الضهر / بعد الضهر</span> | eddohr / ba3d eddohr |
 | à noite | <span dir="rtl">بالليل</span> | belleil |
+| de madrugada, ao amanhecer | <span dir="rtl">الفجر</span> | elfagr |
+| no fim da tarde | <span dir="rtl">العصر</span> | el3asr |
+| ao pôr do sol | <span dir="rtl">المغرب</span> | elma8reb |
+| durante o dia | <span dir="rtl">بالنهار</span> | bennahar |
 | daqui a pouco | <span dir="rtl">بعد شوية</span> | ba3d shwayya |
 | há pouco | <span dir="rtl">من شوية</span> | men shwayya |
 | depois de amanhã | <span dir="rtl">بعد بكرة</span> | ba3d bokra |

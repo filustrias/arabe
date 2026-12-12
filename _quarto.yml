@@ -4,6 +4,9 @@ project:
   resources:
     - Colors_and_Sizes.html
     - Prepositions_and_Place_Words.html
+    - The_Past_Tense.html
+    - Negation.html
+    - Definite_Article_and_Agreement.html
     - verbos.js
 book:
   title: ""
@@ -19,9 +22,7 @@ book:
         - polidez.qmd
         - This_and_That.qmd
         - The_Present_Tense.qmd
-        - The_Past_Tense.qmd
         - O_Futuro.qmd
-        - Negation.qmd
         - Family.qmd
         - Introductions.qmd
         - Comparatives.qmd
@@ -35,7 +36,6 @@ book:
         - Verbs_of_Movement_2.qmd
         - Liking_Wanting_Disliking.qmd
         - Colors.qmd
-        - Definite_Article_and_Agreement.qmd
         - Work.qmd
         - Daily_Routine.qmd
         - Everyday_Verbs.qmd

@@ -39,6 +39,8 @@ Três verbos para o que em português é quase sempre «estudar». No franco: *3
 | história | <span dir="rtl">تاريخ</span> | tari5 | piano | <span dir="rtl">بيانو</span> | biano |
 | ciências | <span dir="rtl">علوم</span> | 3olum | violino | <span dir="rtl">كمنجة</span> | kamanga |
 | artes | <span dir="rtl">فنون</span> | fonun | tambor | <span dir="rtl">طبلة</span> | tabla |
+| psicologia | <span dir="rtl">علم نفس</span> | 3elm nafs | curso | <span dir="rtl">كورس</span> | kors |
+| neurociência | <span dir="rtl">علم أعصاب</span> | 3elm a3sab | mestrado | <span dir="rtl">ماجستير</span> | majester |
 
 | Escola | Árabe | Franco | Cultura | Árabe | Franco |
 |:--|--:|:--|:--|--:|:--|
@@ -68,6 +70,7 @@ As línguas estão em [Falar e entender](Speaking_and_Understanding.qmd).
 | Eles têm prova amanhã. | <span dir="rtl">عندهم امتحان بكره.</span> | 3andohom emte7an bokra. |
 | Quando é a próxima aula? | <span dir="rtl">الدرس الجاي إمتى؟</span> | eddars elgay emta? |
 | Gosto muito de música egípcia. | <span dir="rtl">بحب الموسيقى المصرية أوي.</span> | ba7ebb elmosiqa elmasreyya awi. |
+| Aprendo árabe pela internet. | <span dir="rtl">بتعلم عربي على النت.</span> | bat3allem 3arabi 3alannet. |
 
 ## Pratique
 

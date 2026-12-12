@@ -41,6 +41,7 @@ O feminino quase sempre só ganha um *-a*.
 | gerente, chefe | <span dir="rtl">مدير</span> | modir | <span dir="rtl">مديرة</span> | modira |
 | cozinheiro | <span dir="rtl">طباخ</span> | tabba5 | <span dir="rtl">طباخة</span> | tabba5a |
 | motorista | <span dir="rtl">سواق</span> | sawwa2 | <span dir="rtl">سواقة</span> | sawwa2a |
+| psicólogo | <span dir="rtl">أخصائي نفسي</span> | a5essa2i nafsi | <span dir="rtl">أخصائية نفسية</span> | a5essa2eyya nafseyya |
 
 ## Palavras do trabalho
 
@@ -51,6 +52,7 @@ O feminino quase sempre só ganha um *-a*.
 | férias, folga | <span dir="rtl">أجازة</span> | agaza | escritório | <span dir="rtl">مكتب</span> | maktab |
 | salário | <span dir="rtl">مرتب</span> | morattab | empresa | <span dir="rtl">شركة</span> | sherka |
 | colegas | <span dir="rtl">زمايل</span> | zamayel | fábrica | <span dir="rtl">مصنع</span> | masna3 |
+| trabalho, emprego | <span dir="rtl">شغلانة</span> | sho8lana | clínica | <span dir="rtl">عيادة</span> | 3eyada |
 
 ## Frases
 
@@ -64,6 +66,7 @@ O feminino quase sempre só ganha um *-a*.
 | Tenho três reuniões hoje. | <span dir="rtl">عندي تلات اجتماعات النهارده.</span> | 3andi talat egtema3at ennaharda. |
 | Meu chefe é muito bom. | <span dir="rtl">المدير بتاعي كويس أوي.</span> | elmodir beta3i kwayyes awi. |
 | Tenho muito trabalho esta semana. | <span dir="rtl">عندي شغل كتير الأسبوع ده.</span> | 3andi sho8l ketir elosbo3 da. |
+| Às vezes trabalho no hospital e às vezes em casa. | <span dir="rtl">ساعات بشتغل في المستشفى وساعات من البيت.</span> | sa3at bashta8al fel mostashfa w sa3at men elbet. |
 | Estou de férias. | <span dir="rtl">أنا في أجازة.</span> | ana fi agaza. |
 | Procuro um trabalho novo. | <span dir="rtl">بدور على شغل جديد.</span> | badawwar 3ala sho8l gedid. |
 

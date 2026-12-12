@@ -72,6 +72,7 @@ A pessoa se cola no verbo com um *l* (para).
 | Meu filho ouve música no quarto dele. | <span dir="rtl">ابني بيسمع موسيقى في أوضته.</span> | ebni beyesma3 mosiqa fi odto. |
 | Me diga a verdade. (a um homem) | <span dir="rtl">قوللي الحقيقة.</span> | 2olli el7a2i2a. |
 | Não estou te ouvindo bem. (homem fala a um homem) | <span dir="rtl">مش سامعك كويس.</span> | mesh sam3ak kwayyes. |
+| Dizem que vai fazer calor amanhã. | <span dir="rtl">بيقولوا إن الجو هيبقى حر بكرة.</span> | bey2ulu enn eggaw hayeb2a 7arr bokra. |
 | O que o médico disse? | <span dir="rtl">الدكتور قال إيه؟</span> | eddoktor 2al eih? |
 | Não sei o que dizer. | <span dir="rtl">مش عارف أقول إيه.</span> | mesh 3aref a2ul eih. |
 

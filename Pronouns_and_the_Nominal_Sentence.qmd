@@ -1,213 +1,144 @@
-# Pronouns and the Nominal Sentence {.unnumbered}
+# Pronomes, artigo e posse {.unnumbered}
 
-```{=html}
-<style>
-main { text-align: right; }
-details.frase { margin: 0.3em 0 0.9em 0; }
-details.frase > summary { cursor: pointer; list-style: none; font-size: 1.45em; line-height: 1.7; }
-details.frase > summary::-webkit-details-marker { display: none; }
-details.frase > summary::after { content: " ▾"; font-size: 0.5em; opacity: 0.45; }
-details.frase[open] > summary::after { content: " ▴"; }
-.fr { display: block; font-size: 0.85em; font-style: italic; margin-top: 0.25em; }
-.en { display: block; font-size: 0.85em; font-style: italic; opacity: 0.75; }
-.rotulo { font-weight: 600; display: block; margin-top: 0.6em; }
-details.ans { margin: 0.2em 0 1em 0; }
-details.ans > summary { cursor: pointer; list-style: none; font-size: 0.95em; font-weight: 600; opacity: 0.6; }
-details.ans > summary::-webkit-details-marker { display: none; }
-details.ans > summary::after { content: " ▾"; opacity: 0.45; }
-details.ans[open] > summary::after { content: " ▴"; }
-.ans .ar { display: block; font-size: 1.3em; line-height: 1.6; }
-.ans .fr { display: block; font-size: 0.85em; font-style: italic; }
-.ans .en { display: block; font-size: 0.85em; font-style: italic; opacity: 0.75; }
-</style>
-```
+As peças pequenas da frase: quem, o artigo *el-*, «meu» e «seu», e as palavras que ligam. No franco: *3* = <span dir="rtl">ع</span>, *7* = <span dir="rtl">ح</span>, *5* = <span dir="rtl">خ</span>, *8* = <span dir="rtl">غ</span>, *2* = <span dir="rtl">ء</span> ou <span dir="rtl">ق</span>.
 
-A grammar chapter, and a foundational one. It gives you the people-words (pronouns), the fact that Egyptian has no verb "to be" in the present, how gender works, and how to attach "my / your / his" to a noun. Tap any example to reveal its franco and English.
+## Os pronomes
 
-## Personal pronouns
+| Pessoa | Árabe | Franco | Pessoa | Árabe | Franco |
+|:--|--:|:--|:--|--:|:--|
+| eu | <span dir="rtl">أنا</span> | ana | nós | <span dir="rtl">إحنا</span> | e7na |
+| você (a um homem) | <span dir="rtl">إنتَ</span> | enta | vocês | <span dir="rtl">إنتو</span> | ento |
+| você (a uma mulher) | <span dir="rtl">إنتي</span> | enti | eles, elas | <span dir="rtl">هم</span> | homma |
+| ele | <span dir="rtl">هو</span> | howwa | | | |
+| ela | <span dir="rtl">هي</span> | heyya | | | |
 
-Eight pronouns — note that "you" and "they" distinguish gender in the singular but not the plural.
+Com verbo, o pronome quase sempre cai: *bashta8al* já diz «eu trabalho».
 
-| Arabic - franco | English |
-|---|---|
-| أنا - ana | I |
-| إنت - inta | you (m.) |
-| إنتِ - inti | you (f.) |
-| هو - huwwa | he / it (m.) |
-| هي - hiyya | she / it (f.) |
-| إحنا - e7na | we |
-| إنتو - intu | you (pl.) |
-| هم - humma | they |
+## A frase sem «ser» e «estar»
 
-## The sentence without "to be"
+No presente, basta pôr as duas partes lado a lado. Para negar, *mesh*.
 
-Egyptian has **no present-tense verb "to be"**. You just place the two parts side by side — *I* + *a doctor* — and the "am" is understood.
+| Português | Árabe | Franco |
+|:--|--:|:--|
+| Sou médico. | <span dir="rtl">أنا دكتور.</span> | ana doktor. |
+| Ele é egípcio. | <span dir="rtl">هو مصري.</span> | howwa masri. |
+| Somos do Brasil. | <span dir="rtl">إحنا من البرازيل.</span> | e7na men elbarazil. |
+| A casa é grande. | <span dir="rtl">البيت كبير.</span> | elbet kebir. |
+| Não estou pronta. | <span dir="rtl">أنا مش جاهزة.</span> | ana mesh gahza. |
+| Minha mãe está em casa. | <span dir="rtl">أمي في البيت.</span> | ommi fel bet. |
+| Está quente hoje. | <span dir="rtl">الجو حر النهارده.</span> | eggaw 7arr ennaharda. |
+| Está frio à noite. | <span dir="rtl">الجو برد بالليل.</span> | eggaw bard belleil. |
 
-<details class="frase">
-<summary>أنا دكتور</summary>
-<span class="fr">ana doktor</span>
-<span class="en">I'm a doctor (literally just "I doctor")</span>
-</details>
+No passado e no futuro, o verbo aparece: *kan* (era, estava) e *haykun* (vai ser). Veja [ser, estar](Everyday_Verbs.qmd#kan).
 
-<details class="frase">
-<summary>هو مصري</summary>
-<span class="fr">huwwa masri</span>
-<span class="en">he's Egyptian</span>
-</details>
+## Masculino e feminino
 
-<details class="frase">
-<summary>إحنا من البرازيل</summary>
-<span class="fr">e7na men el-Brazil</span>
-<span class="en">we're from Brazil</span>
-</details>
+- **Termina em *-a*, é feminino:** *madrasa* (escola), *sa3a* (relógio), *3arabeyya* (carro).
+- **O adjetivo concorda:** *bet kebir* (casa grande, m), *3arabeyya kebira* (carro grande, f). Veja [Cores e tamanhos](Colors.qmd).
+- **Coisas no plural pedem o adjetivo no feminino:** *kotob gedida* (livros novos).
+- **Cidades e quase todos os países são femininos:** *masr 7elwa* (o Egito é bonito).
+- **Alguns femininos não têm *-a*:** <span dir="rtl">شمس</span> *shams* (sol), <span dir="rtl">إيد</span> *id* (mão), <span dir="rtl">عين</span> *3ein* (olho).
 
-<details class="frase">
-<summary>البيت كبير</summary>
-<span class="fr">el-bet kbeer</span>
-<span class="en">the house is big</span>
-</details>
+## O artigo el-
 
-To say "is **not**", put **مش (mesh)** in front of the second part:
+*El-* é «o, a, os, as», colado na palavra. Não existe «um, uma»: *bet* já é «uma casa».
 
-<details class="frase">
-<summary>أنا مش جاهز</summary>
-<span class="fr">ana mesh gahez</span>
-<span class="en">I'm not ready</span>
-</details>
+O *l* se ouve antes de algumas letras e **some** antes de outras, que ficam dobradas. Na escrita árabe, o artigo não muda.
 
-(This مش is for non-verb sentences. Negating an actual verb uses the wrapped ما...ش — that's its own grammar chapter.)
+| O *l* se ouve | Árabe | Franco | O *l* some | Árabe | Franco |
+|:--|--:|:--|:--|--:|:--|
+| a casa | <span dir="rtl">البيت</span> | elbet | o sol | <span dir="rtl">الشمس</span> | eshshams |
+| a camisa | <span dir="rtl">القميص</span> | el2amis | o médico | <span dir="rtl">الدكتور</span> | eddoktor |
+| o café | <span dir="rtl">القهوة</span> | el2ahwa | o homem | <span dir="rtl">الراجل</span> | erragel |
+| o livro | <span dir="rtl">الكتاب</span> | elketab | o peixe | <span dir="rtl">السمك</span> | essamak |
+| a família | <span dir="rtl">العيلة</span> | el3eila | a mesa | <span dir="rtl">الترابيزة</span> | ettarabeza |
+| a fruta | <span dir="rtl">الفاكهة</span> | elfakha | as pessoas | <span dir="rtl">الناس</span> | ennas |
 
-## Gender
+- **Somem com o *l*:** *t, d, s, z, sh, r, n* e o próprio *l*. No Cairo também o *g*: *eggaw* (o clima), *eggom3a* (a sexta-feira).
+- **Com adjetivo, o artigo se repete:** *elfustan ela7mar* (o vestido vermelho). Sem repetir, vira frase: *elfustan a7mar* (o vestido **é** vermelho). Veja os exemplos em [Cores e tamanhos](Colors.qmd).
 
-Almost everything is either masculine or feminine, and it shows up on adjectives:
+## Meu, seu, dele
 
-- A noun ending in **ة (‑a)** is usually feminine: *madrasa* (school), *sa3a* (watch).
-- Adjectives agree — the feminine adds **ة**: *kbeer / kbeera* (big), *masri / masreyya* (Egyptian).
-- **Countries are feminine:** *masr* (Egypt) takes feminine agreement — *masr 7elwa* "Egypt is beautiful".
+A posse é uma terminação. Palavra feminina em *-a* ganha um *-t-* no meio.
 
-## Possessive endings
+| Dono | casa | Franco | carro | Franco |
+|:--|--:|:--|--:|:--|
+| meu | <span dir="rtl">بيتي</span> | bet**i** | <span dir="rtl">عربيتي</span> | 3arabeyy**eti** |
+| seu (de um homem) | <span dir="rtl">بيتك</span> | bet**ak** | <span dir="rtl">عربيتك</span> | 3arabeyy**etak** |
+| seu (de uma mulher) | <span dir="rtl">بيتك</span> | bet**ek** | <span dir="rtl">عربيتك</span> | 3arabeyy**etek** |
+| dele | <span dir="rtl">بيته</span> | bet**o** | <span dir="rtl">عربيته</span> | 3arabeyy**eto** |
+| dela | <span dir="rtl">بيتها</span> | bet**ha** | <span dir="rtl">عربيتها</span> | 3arabeyy**etha** |
+| nosso | <span dir="rtl">بيتنا</span> | bet**na** | <span dir="rtl">عربيتنا</span> | 3arabeyy**etna** |
+| de vocês | <span dir="rtl">بيتكوا</span> | bet**ko** | <span dir="rtl">عربيتكوا</span> | 3arabeyy**etko** |
+| deles | <span dir="rtl">بيتهم</span> | bet**hom** | <span dir="rtl">عربيتهم</span> | 3arabeyy**et-hom** |
 
-To say "my house", you don't use a separate word — you glue an ending onto the noun. Here they all are on **بيت (bet)** "house":
+**O outro jeito: *beta3*.** Vem depois da coisa com artigo e concorda com ela. É o mais comum com palavras estrangeiras.
 
-| Ending - franco | Meaning | On بيت |
-|---|---|---|
-| ـي - ‑i | my | بيتي - beti |
-| ـك - ‑ak | your (m.) | بيتك - betak |
-| ـك - ‑ek | your (f.) | بيتك - betek |
-| ـه - ‑o | his | بيته - beto |
-| ـها - ‑ha | her | بيتها - betha |
-| ـنا - ‑na | our | بيتنا - betna |
-| ـكو - ‑ko | your (pl.) | بيتكو - betko |
-| ـهم - ‑hom | their | بيتهم - bethom |
+| Português | Árabe | Franco |
+|:--|--:|:--|
+| meu celular (m) | <span dir="rtl">الموبايل بتاعي</span> | elmobayl beta3i |
+| minha bolsa (f) | <span dir="rtl">الشنطة بتاعتي</span> | esshanta beta3ti |
+| os livros dele (plural) | <span dir="rtl">الكتب بتاعته</span> | elkotob beta3to |
+| Este livro é da minha irmã. | <span dir="rtl">الكتاب ده بتاع أختي.</span> | elketab da beta3 o5ti. |
 
-A feminine noun ending in **ة** turns that ة into a **‑t‑** before the ending: **عربية (3arabeyya)** "car" → **عربيتي (3arabeyti)** "my car", **عربيتك (3arabeytak)** "your car".
+## Me, te, o, a
 
-There's also an alternative way to say "mine / yours" with the word **بتاع (betaa3)** — *el-bet da bta3i* "this house is mine" — covered in the *This and That* chapter.
+As mesmas terminações vão no verbo. Só «me» muda: *-ni*.
 
-## Examples
+| Português | Árabe | Franco | Português | Árabe | Franco |
+|:--|--:|:--|:--|--:|:--|
+| ele me viu | <span dir="rtl">شافني</span> | shaf**ni** | ele nos viu | <span dir="rtl">شافنا</span> | shaf**na** |
+| ele te viu (homem) | <span dir="rtl">شافك</span> | shaf**ak** | ele viu vocês | <span dir="rtl">شافكوا</span> | shaf**ko** |
+| ele te viu (mulher) | <span dir="rtl">شافك</span> | shaf**ek** | ele os viu | <span dir="rtl">شافهم</span> | shaf**hom** |
+| ele o viu | <span dir="rtl">شافه</span> | shaf**o** | ele a viu | <span dir="rtl">شافها</span> | shaf**ha** |
 
-<details class="frase">
-<summary>ده بيتي</summary>
-<span class="fr">da beti</span>
-<span class="en">this is my house</span>
-</details>
+| Português | Árabe | Franco |
+|:--|--:|:--|
+| Amo você. (a uma mulher) | <span dir="rtl">بحبك.</span> | ba7ebbek. |
+| Está me ouvindo? (a um homem) | <span dir="rtl">سامعني؟</span> | same3ni? |
+| Ligo para você amanhã. (a um homem) | <span dir="rtl">هكلمك بكرة.</span> | hakallemak bokra. |
+| Este vestido? Eu comprei ontem. | <span dir="rtl">الفستان ده؟ اشتريته امبارح.</span> | elfustan da? eshtareito embare7. |
 
-<details class="frase">
-<summary>عربيتها حمرا</summary>
-<span class="fr">3arabeytha 7amra</span>
-<span class="en">her car is red</span>
-</details>
+## Palavras que ligam
 
-<details class="frase">
-<summary>إنت مصري؟</summary>
-<span class="fr">inta masri?</span>
-<span class="en">are you (m.) Egyptian?</span>
-</details>
+| Português | Árabe | Franco | Português | Árabe | Franco |
+|:--|--:|:--|:--|--:|:--|
+| e | <span dir="rtl">و</span> | w | com (alguém) | <span dir="rtl">مع</span> | ma3a |
+| mas, só, chega | <span dir="rtl">بس</span> | bas | com, de (meio) | <span dir="rtl">بـ</span> | be |
+| ou (em pergunta) | <span dir="rtl">ولا</span> | walla | sem | <span dir="rtl">من غير</span> | men 8eir |
+| ou | <span dir="rtl">أو</span> | aw | exceto, além de | <span dir="rtl">غير</span> | 8eir |
+| porque, para | <span dir="rtl">عشان</span> | 3ashan | também | <span dir="rtl">كمان</span> | kaman |
+| se | <span dir="rtl">لو</span> | law | os dois | <span dir="rtl">الاتنين</span> | eletnein |
+| quando | <span dir="rtl">لما</span> | lamma | sozinho (eu) | <span dir="rtl">لوحدي</span> | lewa7di |
 
-## Exercises
+| Português | Árabe | Franco |
+|:--|--:|:--|
+| Café ou chá? Os dois! | <span dir="rtl">قهوة ولا شاي؟ الاتنين!</span> | 2ahwa walla shay? eletnein! |
+| Moro sozinho. | <span dir="rtl">ساكن لوحدي.</span> | saken lewa7di. |
+| Quando volto para casa, descanso. | <span dir="rtl">لما برجع البيت، برتاح.</span> | lamma barga3 elbet, barta7. |
+| Se você quiser, vamos juntos. (a um homem) | <span dir="rtl">لو عايز، نروح مع بعض.</span> | law 3ayez, neru7 ma3a ba3d. |
 
-Try each one out loud first, then tap **Show answer**.
+## Pratique
 
-### Exercise 1 — The right pronoun
+Diga em árabe antes de abrir as respostas.
 
-Give the Egyptian pronoun.
+1. Somos brasileiros.
+2. O carro dela é vermelho.
+3. O médico não está aqui.
+4. Minha casa é pequena.
+5. Vi você ontem. (a uma mulher)
+6. Este celular é do meu filho.
 
-**1.** we
+<details>
+<summary>Ver respostas</summary>
 
-<details class="ans">
-<summary>Show answer</summary>
-<span class="ar">إحنا</span>
-<span class="fr">e7na</span>
-</details>
+| | Árabe | Franco |
+|:--|--:|:--|
+| 1 | <span dir="rtl">إحنا برازيليين.</span> | e7na brazileyyin. |
+| 2 | <span dir="rtl">عربيتها حمرا.</span> | 3arabeyyetha 7amra. |
+| 3 | <span dir="rtl">الدكتور مش هنا.</span> | eddoktor mesh hena. |
+| 4 | <span dir="rtl">بيتي صغير.</span> | beti so8ayyar. |
+| 5 | <span dir="rtl">شفتك امبارح.</span> | shoftek embare7. |
+| 6 | <span dir="rtl">الموبايل ده بتاع ابني.</span> | elmobayl da beta3 ebni. |
 
-**2.** they
-
-<details class="ans">
-<summary>Show answer</summary>
-<span class="ar">هم</span>
-<span class="fr">humma</span>
-</details>
-
-**3.** you (f.)
-
-<details class="ans">
-<summary>Show answer</summary>
-<span class="ar">إنتِ</span>
-<span class="fr">inti</span>
-</details>
-
-### Exercise 2 — Add the possessive ending
-
-Attach the ending to بيت (*bet*, house).
-
-**1.** his house
-
-<details class="ans">
-<summary>Show answer</summary>
-<span class="ar">بيته</span>
-<span class="fr">beto</span>
-</details>
-
-**2.** our house
-
-<details class="ans">
-<summary>Show answer</summary>
-<span class="ar">بيتنا</span>
-<span class="fr">betna</span>
-</details>
-
-**3.** their house
-
-<details class="ans">
-<summary>Show answer</summary>
-<span class="ar">بيتهم</span>
-<span class="fr">bethom</span>
-</details>
-
-### Exercise 3 — Make the sentence
-
-Translate into Arabic (no "to be"!).
-
-**1.** I'm a doctor.
-
-<details class="ans">
-<summary>Show answer</summary>
-<span class="ar">أنا دكتور</span>
-<span class="fr">ana doktor</span>
-</details>
-
-**2.** He's Egyptian.
-
-<details class="ans">
-<summary>Show answer</summary>
-<span class="ar">هو مصري</span>
-<span class="fr">huwwa masri</span>
-</details>
-
-**3.** I'm not ready.
-
-<details class="ans">
-<summary>Show answer</summary>
-<span class="ar">أنا مش جاهز</span>
-<span class="fr">ana mesh gahez</span>
 </details>

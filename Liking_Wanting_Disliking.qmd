@@ -53,6 +53,7 @@ Dizer do que você gosta, o que quer e o que não suporta, com as comidas e bebi
 | queijo | <span dir="rtl">جبنة</span> | gebna | ovos | <span dir="rtl">بيض</span> | beid |
 | fava | <span dir="rtl">فول</span> | ful | doce, sobremesa | <span dir="rtl">حلو</span> | 7elw |
 | falafel | <span dir="rtl">طعمية</span> | ta3meyya | chocolate | <span dir="rtl">شوكولاتة</span> | shokolata |
+| ghee (manteiga clarificada) | <span dir="rtl">سمنة</span> | samna | azeite, óleo | <span dir="rtl">زيت</span> | zeit |
 
 ## No restaurante
 

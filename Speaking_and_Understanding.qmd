@@ -15,6 +15,8 @@ Dois verbos do primeiro dia: **falar** (*etkallem*) e **entender** (*fehem*). No
 | alemão | <span dir="rtl">ألماني</span> | almani | tudo | <span dir="rtl">كل حاجة</span> | koll 7aga |
 | chinês | <span dir="rtl">صيني</span> | sini | mas | <span dir="rtl">بس / لكن</span> | bas / lakin |
 | língua / línguas | <span dir="rtl">لغة / لغات</span> | lo8a / lo8at | palavra / palavras | <span dir="rtl">كلمة / كلمات</span> | kelma / kelmat |
+| turco | <span dir="rtl">تركي</span> | torki | mais ou menos | <span dir="rtl">نص نص</span> | noss noss |
+| russo | <span dir="rtl">روسي</span> | rusi | ainda | <span dir="rtl">لسه</span> | lessa |
 
 ## Os dois verbos
 
@@ -90,6 +92,8 @@ Para o que se entende **agora**, usa-se *fahem* (m), *fahma* (f), *fahmeen* (plu
 | Não entendi, pode repetir? (homem falando) | <span dir="rtl">مش فاهم، ممكن تاني؟</span> | mesh fahem, momken tani? |
 | O que quer dizer esta palavra? | <span dir="rtl">يعني إيه الكلمة دي؟</span> | ya3ni eih elkelma di? |
 | Posso falar inglês? | <span dir="rtl">ممكن أتكلم إنجليزي؟</span> | momken atkallem engelizi? |
+| Com quem você fala árabe? (a um homem) | <span dir="rtl">بتتكلم عربي مع مين؟</span> | betetkallem 3arabi ma3a min? |
+| Falo árabe com um professor do Egito. | <span dir="rtl">بتكلم عربي مع مدرس من مصر.</span> | batkallem 3arabi ma3a modarres men masr. |
 
 ## Ontem e amanhã
 

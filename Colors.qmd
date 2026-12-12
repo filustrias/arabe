@@ -38,6 +38,8 @@ Como descrever as coisas: cor, tamanho e outros adjetivos. Todos vêm **depois**
 | inteligente (pessoas) | <span dir="rtl">ذكي</span> | zaki | <span dir="rtl">ذكية</span> | zakeyya |
 | caro | <span dir="rtl">غالي</span> | 8ali | <span dir="rtl">غالية</span> | 8alya |
 | barato | <span dir="rtl">رخيص</span> | re5is | <span dir="rtl">رخيصة</span> | re5isa |
+| quente (coisas) | <span dir="rtl">سخن</span> | so5n | <span dir="rtl">سخنة</span> | so5na |
+| frio, gelado (coisas) | <span dir="rtl">ساقع</span> | sa2e3 | <span dir="rtl">ساقعة</span> | sa23a |
 
 ## Mais coisas para descrever
 
@@ -49,6 +51,9 @@ Camisa, vestido, bolsa, sapatos e carro estão em [Isto e aquilo](This_and_That.
 | casaco | <span dir="rtl">جاكيت</span> | gaket | saia | <span dir="rtl">جيبة</span> | giba |
 | lápis | <span dir="rtl">قلم رصاص</span> | 2alam rosas | folha de papel | <span dir="rtl">ورقة</span> | wara2a |
 | caderno | <span dir="rtl">كشكول</span> | kashkool | flor, rosa | <span dir="rtl">وردة</span> | warda |
+| camiseta | <span dir="rtl">تيشيرت</span> | tishert | terno | <span dir="rtl">بدلة</span> | badla |
+| cachecol, lenço | <span dir="rtl">إيشارب</span> | isharb | gravata | <span dir="rtl">كرافتة</span> | karavatta |
+| meias | <span dir="rtl">شراب</span> | sharab | roupa(s) | <span dir="rtl">هدوم</span> | hodum |
 
 ## «O vestido vermelho» ou «o vestido é vermelho»?
 
