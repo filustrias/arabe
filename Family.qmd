@@ -48,6 +48,7 @@ As mesmas terminações servem para dizer **de quem é** (*ebn-*, filho) e **que
 | o marido da Sara | <span dir="rtl">جوز سارة</span> | goz Sara |
 | a esposa do meu irmão | <span dir="rtl">مرات أخويا</span> | merat a5uya |
 | Ela é esposa de quem? | <span dir="rtl">هي مرات مين؟</span> | heyya merat min? |
+| Ele é marido de quem? | <span dir="rtl">هو جوز مين؟</span> | howwa goz min? |
 | Este é filho de quem? | <span dir="rtl">ده ابن مين؟</span> | da ebn min? |
 | Esta é filha de quem? | <span dir="rtl">دي بنت مين؟</span> | di bent min? |
 

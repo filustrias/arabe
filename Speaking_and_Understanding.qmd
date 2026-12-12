@@ -13,7 +13,7 @@ Dois verbos do primeiro dia: **falar** (*etkallem*) e **entender** (*fehem*). No
 | francês | <span dir="rtl">فرنساوي</span> | faransawi | devagar | <span dir="rtl">بالراحة</span> | berra7a |
 | italiano | <span dir="rtl">إيطالي</span> | itali | de novo, outra vez | <span dir="rtl">تاني</span> | tani |
 | alemão | <span dir="rtl">ألماني</span> | almani | tudo | <span dir="rtl">كل حاجة</span> | koll 7aga |
-| chinês | <span dir="rtl">صيني</span> | sini | mas | <span dir="rtl">بس</span> | bas |
+| chinês | <span dir="rtl">صيني</span> | sini | mas | <span dir="rtl">بس / لكن</span> | bas / lakin |
 | língua / línguas | <span dir="rtl">لغة / لغات</span> | lo8a / lo8at | palavra / palavras | <span dir="rtl">كلمة / كلمات</span> | kelma / kelmat |
 
 ## Os dois verbos

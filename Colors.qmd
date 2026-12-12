@@ -35,6 +35,7 @@ Como descrever as coisas: cor, tamanho e outros adjetivos. Todos vêm **depois**
 | novo | <span dir="rtl">جديد</span> | gedid | <span dir="rtl">جديدة</span> | gedida |
 | velho, antigo (coisas) | <span dir="rtl">قديم</span> | 2adim | <span dir="rtl">قديمة</span> | 2adima |
 | bonito, bom | <span dir="rtl">حلو</span> | 7elw | <span dir="rtl">حلوة</span> | 7elwa |
+| inteligente (pessoas) | <span dir="rtl">ذكي</span> | zaki | <span dir="rtl">ذكية</span> | zakeyya |
 | caro | <span dir="rtl">غالي</span> | 8ali | <span dir="rtl">غالية</span> | 8alya |
 | barato | <span dir="rtl">رخيص</span> | re5is | <span dir="rtl">رخيصة</span> | re5isa |
 
@@ -71,6 +72,8 @@ O artigo *el-* decide. Se o nome tem *el-* e a cor também, é «o vestido verme
 | A casa deles é branca e grande. | <span dir="rtl">بيتهم أبيض وكبير.</span> | bethom abyad w kebir. |
 | O carro da minha irmã é vermelho e novo. | <span dir="rtl">عربية أختي حمرا وجديدة.</span> | 3arabeyyet o5ti 7amra w gedida. |
 | A filha dele tem cinco canetas azuis. | <span dir="rtl">بنته عندها خمس أقلام زرقا.</span> | bento 3andaha 5amas a2lam zar2a. |
+| A comida está boa. | <span dir="rtl">الأكل حلو.</span> | elakl 7elw. |
+| Ela é bonita. | <span dir="rtl">هي حلوة.</span> | heyya 7elwa. |
 | Meu pai gosta da cor verde. | <span dir="rtl">أبويا بيحب اللون الأخضر.</span> | abuya bey7ebb ellon ela5dar. |
 | Não gosto da cor amarela. | <span dir="rtl">مبحبش اللون الأصفر.</span> | maba7ebbesh ellon elasfar. |
 | Gosto mais do azul. | <span dir="rtl">بحب الأزرق أكتر.</span> | ba7ebb elazra2 aktar. |
