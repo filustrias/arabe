@@ -4,6 +4,7 @@ project:
   resources:
     - Colors_and_Sizes.html
     - Prepositions_and_Place_Words.html
+    - verbos.js
 book:
   title: ""
   author: ""

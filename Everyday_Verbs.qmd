@@ -1,283 +1,162 @@
-# Everyday Verbs {.unnumbered}
+# 100 verbos {.unnumbered}
+
+Escolha um verbo para ver a raiz, a conjugação, o particípio e frases de exemplo. No franco: *3* = <span dir="rtl">ع</span>, *7* = <span dir="rtl">ح</span>, *5* = <span dir="rtl">خ</span>, *8* = <span dir="rtl">غ</span>, *2* = <span dir="rtl">ء</span> ou <span dir="rtl">ق</span>.
 
 ```{=html}
 <style>
-main { text-align: right; }
-details.frase { margin: 0.3em 0 0.9em 0; }
-details.frase > summary { cursor: pointer; list-style: none; font-size: 1.45em; line-height: 1.7; }
-details.frase > summary::-webkit-details-marker { display: none; }
-details.frase > summary::after { content: " ▾"; font-size: 0.5em; opacity: 0.45; }
-details.frase[open] > summary::after { content: " ▴"; }
-.fr { display: block; font-size: 0.85em; font-style: italic; margin-top: 0.25em; }
-.en { display: block; font-size: 0.85em; font-style: italic; opacity: 0.75; }
-.rotulo { font-weight: 600; display: block; margin-top: 0.6em; }
-details.ans { margin: 0.2em 0 1em 0; }
-details.ans > summary { cursor: pointer; list-style: none; font-size: 0.95em; font-weight: 600; opacity: 0.6; }
-details.ans > summary::-webkit-details-marker { display: none; }
-details.ans > summary::after { content: " ▾"; opacity: 0.45; }
-details.ans[open] > summary::after { content: " ▴"; }
-.ans .ar { display: block; font-size: 1.3em; line-height: 1.6; }
-.ans .fr { display: block; font-size: 0.85em; font-style: italic; }
-.ans .en { display: block; font-size: 0.85em; font-style: italic; opacity: 0.75; }
+.vb-barra { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; margin: 1rem 0 .75rem; }
+.vb-barra input { flex: 1 1 16rem; font: inherit; padding: .5rem .75rem; color: var(--c-text); background: var(--c-bg-elv); border: 1px solid var(--c-text); border-radius: 4px; }
+.vb-bt { font: inherit; font-size: .9rem; line-height: 1.3; padding: .4rem .75rem; color: var(--c-text); background: var(--c-bg-elv); border: 1px solid var(--c-border); border-radius: 4px; cursor: pointer; }
+.vb-bt:hover { border-color: var(--c-text); }
+.vb-bt[aria-pressed="true"] { color: var(--c-bg); background: var(--c-text); border-color: var(--c-text); }
+.vb :focus-visible, .vb-barra :focus-visible { outline: 2px solid var(--c-brand); outline-offset: 2px; }
+.vb { display: grid; grid-template-columns: 19rem minmax(0, 1fr); gap: 1.75rem; align-items: start; margin-top: 1rem; }
+.vb-lista { position: sticky; top: 1rem; max-height: calc(100vh - 2rem); overflow-y: auto; border: 1px solid var(--c-border); background: var(--c-bg-elv); }
+.vb-lista h3 { position: sticky; top: 0; z-index: 1; margin: 0; padding: .4rem .75rem; font-size: .8rem; color: var(--c-bg); background: var(--c-text); border: 0; }
+.vb-item { display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: .75rem; width: 100%; padding: .45rem .75rem; text-align: left; font: inherit; line-height: 1.35; color: var(--c-text); background: none; border: 0; border-bottom: 1px solid var(--c-border); cursor: pointer; }
+.vb-item:hover { background: var(--c-bg-soft); }
+.vb-item[aria-current="true"] { background: var(--c-brand-soft); box-shadow: inset 4px 0 0 var(--c-brand); }
+.vb-item small { color: var(--c-text-3); font-size: .85rem; }
+.vb-item [dir="rtl"] { text-align: right; }
+.vb-vazio { padding: 1rem .75rem; margin: 0; color: var(--c-text-3); }
+.vb-topo { display: flex; justify-content: space-between; align-items: flex-end; gap: 1rem; padding-bottom: .75rem; border-bottom: 2px solid var(--c-text); }
+.vb-topo h2 { margin: 0; padding: 0; border: 0; font-size: 1.75rem; }
+.vb-topo p { margin: .2rem 0 0; color: var(--c-text-2); }
+.vb-topo .vb-ar { font-size: 2.75rem; line-height: 1.4; white-space: nowrap; }
+.vb-raiz { display: flex; align-items: center; gap: .4rem; margin: 1rem 0 .5rem; }
+.vb-raiz b { margin-right: .35rem; }
+.vb-raiz i { font-style: normal; font-size: 1.35rem; line-height: 1.7; min-width: 2.4rem; text-align: center; border: 1px solid var(--c-verde); color: var(--c-verde); border-radius: 4px; }
+.vb-raiz span { display: inline-flex; gap: .4rem; }
+.vb-painel h3 { margin: 1.75rem 0 .5rem; font-size: 1.15rem; }
+.vb-op { display: flex; flex-wrap: wrap; gap: .4rem; margin-bottom: .5rem; }
+.vb-painel table { margin-bottom: .5rem; }
+.vb-painel td em { font-style: normal; color: var(--c-brand); font-weight: 600; }
+.vb-nota { color: var(--c-text-3); font-size: .9rem; margin: 0; }
+@media (max-width: 800px) { .vb { grid-template-columns: minmax(0, 1fr); } .vb-lista { position: static; max-height: 20rem; } }
 </style>
+
+<div class="vb-barra">
+  <input type="search" id="vb-busca" placeholder="Buscar em português, franco ou árabe" aria-label="Buscar verbo">
+  <button type="button" class="vb-bt" id="vb-sorte">Sortear um verbo</button>
+</div>
+<div class="vb-op" id="vb-grupos" role="group" aria-label="Tema"></div>
+
+<div class="vb">
+  <nav class="vb-lista" id="vb-lista" aria-label="Verbos"></nav>
+  <div class="vb-painel" id="vb-painel" aria-live="polite">
+    <h3 style="margin-top:0">Como funciona</h3>
+    <p>Quase todo verbo árabe nasce de <strong>três consoantes</strong>, a raiz. De <span dir="rtl">ك ت ب</span> (k-t-b) vêm <em>katab</em> (escreveu), <em>kateb</em> (que escreveu) e <em>ketab</em> (livro).</p>
+    <p>O verbo aparece na lista na forma «ele fez», como nos dicionários: <em>katab</em>. Ao abrir um verbo, você escolhe o tempo e a forma afirmativa ou negativa:</p>
+    <ul>
+      <li><strong>Presente:</strong> <em>b-</em> na frente: <em>bakteb</em> (escrevo).</li>
+      <li><strong>Passado:</strong> a terminação mostra a pessoa: <em>katabt</em> (escrevi).</li>
+      <li><strong>Futuro:</strong> <em>h-</em> na frente: <em>hakteb</em> (vou escrever).</li>
+      <li><strong>Ter que…:</strong> o verbo sem <em>b-</em>: <em>lazem akteb</em> (tenho que escrever). A mesma forma serve depois de <em>3ayez</em> (quero) e <em>momken</em> (posso).</li>
+      <li><strong>Ordem:</strong> <em>ekteb!</em> (escreva!).</li>
+      <li><strong>Negativa:</strong> <em>ma…sh</em> em volta do verbo no presente, no passado e na ordem; <em>mesh</em> antes do verbo no futuro e com <em>lazem</em>.</li>
+    </ul>
+  </div>
+</div>
+<noscript><p>Esta página precisa de JavaScript para mostrar os verbos.</p></noscript>
+
+<script src="verbos.js"></script>
+<script>
+(function () {
+  var V = window.Verbos, lista = document.getElementById("vb-lista"), painel = document.getElementById("vb-painel");
+  var busca = document.getElementById("vb-busca"), grupos = document.getElementById("vb-grupos");
+  var atual = null, tempo = "presente", neg = false, grupo = "";
+
+  function el(tag, attrs, html) {
+    var e = document.createElement(tag);
+    for (var k in attrs || {}) e.setAttribute(k, attrs[k]);
+    if (html !== undefined) e.innerHTML = html;
+    return e;
+  }
+  function ar(s) { return '<span dir="rtl">' + s + "</span>"; }
+  function ital(s) { return s.replace(/\*([^*]+)\*/g, "<em>$1</em>"); }
+  function simples(s) { return s.toLowerCase().normalize("NFD").replace(/[̀-ًͯ-ٕ]/g, "").replace(/[أإآ]/g, "ا").replace(/ى/g, "ي"); }
+  function tabela(cab, linhas) {
+    return '<table class="table"><thead><tr>' + cab.map(function (c) { return '<th style="text-align:' + (c === "Árabe" ? "right" : "left") + '">' + c + "</th>"; }).join("") + "</tr></thead><tbody>" +
+      linhas.map(function (l) { return "<tr>" + l.map(function (c, i) { return '<td style="text-align:' + (cab[i] === "Árabe" ? "right" : "left") + '">' + c + "</td>"; }).join("") + "</tr>"; }).join("") + "</tbody></table>";
+  }
+
+  function desenharLista() {
+    var q = simples(busca.value.trim()), g = "";
+    lista.innerHTML = "";
+    V.verbos.forEach(function (x) {
+      if (grupo && x.g !== grupo) return;
+      if (q && simples([x.pt, x.fr, x.ar, x.r.replace(/ /g, ""), x.part ? x.part.slice(0, 3).join(" ") : ""].join(" ")).indexOf(q) < 0) return;
+      if (x.g !== g) { g = x.g; lista.appendChild(el("h3", {}, g)); }
+      var b = el("button", { type: "button", "class": "vb-item", "data-v": x.fr }, "<span>" + x.pt + "</span>" + ar(x.ar) + "<small>" + x.fr + "</small><small dir=\"rtl\">" + x.r + "</small>");
+      if (x === atual) b.setAttribute("aria-current", "true");
+      b.onclick = function () { abrir(x); };
+      lista.appendChild(b);
+    });
+    if (!lista.children.length) lista.appendChild(el("p", { "class": "vb-vazio" }, "Nenhum verbo encontrado."));
+  }
+
+  function conjugacao() {
+    if (tempo === "imperativo" && atual.o.semImp) return '<p>Este verbo não se usa como ordem.</p>';
+    return tabela(["Pessoa", "Árabe", "Franco"], V.pessoas.map(function (p, i) { return [p, i]; })
+      .filter(function (p) { return tempo !== "imperativo" || p[1] === 1 || p[1] === 2 || p[1] === 6; })
+      .map(function (p) {
+        var c = V.conjugar(atual, tempo, p[1], neg), m = function (s) { return s ? "<em>" + s + "</em>" : ""; };
+        return [p[0][0], ar(c.ar), m(c.fr[0]) + c.fr[1] + m(c.fr[2])];
+      })) + '<p class="vb-nota">Em vermelho, o que muda com a pessoa, o tempo e a negação.</p>';
+  }
+
+  function preencher() {
+    painel.querySelectorAll("[data-tempo]").forEach(function (b) { b.setAttribute("aria-pressed", b.dataset.tempo === tempo); });
+    painel.querySelectorAll("[data-neg]").forEach(function (b) { b.setAttribute("aria-pressed", (b.dataset.neg === "1") === neg); });
+    painel.querySelector(".vb-conj").innerHTML = conjugacao();
+    var p = V.participio(atual, neg);
+    painel.querySelector(".vb-part").innerHTML = p
+      ? "<p>" + (neg ? "Negativa com <em>mesh</em>. " : "") + "Sentido: <strong>" + atual.part[3] + "</strong>.</p>" + tabela(["Para", "Árabe", "Franco"], p.map(function (l) { return [l[0], ar(l[1]), l[2]]; }))
+      : "<p>Este verbo não tem particípio em uso.</p>";
+  }
+
+  function abrir(x, semHash) {
+    atual = x;
+    painel.innerHTML =
+      '<div class="vb-topo"><div><h2 class="no-anchor">' + x.pt + "</h2><p><strong>" + x.fr + '</strong> (ele, no passado)</p></div><span class="vb-ar" dir="rtl">' + x.ar + "</span></div>" +
+      '<div class="vb-raiz"><b>Raiz</b><span dir="rtl">' + x.r.split(" ").map(function (c) { return "<i>" + c + "</i>"; }).join("") + "</span></div>" +
+      "<p>" + ital(x.nota) + "</p>" +
+      '<h3>Conjugação</h3><div class="vb-op" role="group" aria-label="Tempo">' + V.tempos.map(function (t) { return '<button type="button" class="vb-bt" data-tempo="' + t[0] + '">' + t[1] + "</button>"; }).join("") + "</div>" +
+      '<div class="vb-op" role="group" aria-label="Forma"><button type="button" class="vb-bt" data-neg="0">Afirmativa</button><button type="button" class="vb-bt" data-neg="1">Negativa</button></div>' +
+      '<div class="vb-conj"></div><h3>Particípio</h3><div class="vb-part"></div>' +
+      "<h3>Frases de exemplo</h3>" + tabela(["Português", "Árabe", "Franco"], x.ex.map(function (e) { return [e[0], ar(e[1]), e[2]]; }));
+    painel.querySelectorAll("[data-tempo]").forEach(function (b) { b.onclick = function () { tempo = b.dataset.tempo; preencher(); }; });
+    painel.querySelectorAll("[data-neg]").forEach(function (b) { b.onclick = function () { neg = b.dataset.neg === "1"; preencher(); }; });
+    preencher();
+    lista.querySelectorAll(".vb-item").forEach(function (b) { if (b.dataset.v === x.fr) b.setAttribute("aria-current", "true"); else b.removeAttribute("aria-current"); });
+    if (!semHash) history.replaceState(null, "", "#" + x.fr);
+    var alto = painel.getBoundingClientRect().top;
+    if (alto < 0 || alto > window.innerHeight * .7) painel.scrollIntoView({ block: "start" });
+  }
+
+  [""].concat(V.verbos.map(function (x) { return x.g; }).filter(function (g, i, t) { return t.indexOf(g) === i; })).forEach(function (g) {
+    var b = el("button", { type: "button", "class": "vb-bt", "aria-pressed": g === grupo }, g || "Todos");
+    b.onclick = function () { grupo = g; grupos.querySelectorAll("button").forEach(function (o) { o.setAttribute("aria-pressed", o === b); }); desenharLista(); lista.scrollTop = 0; };
+    grupos.appendChild(b);
+  });
+  busca.oninput = desenharLista;
+  document.getElementById("vb-sorte").onclick = function () {
+    var vis = Array.from(lista.querySelectorAll(".vb-item")).filter(function (b) { return !atual || b.dataset.v !== atual.fr; });
+    if (!vis.length) return;
+    var b = vis[Math.floor(Math.random() * vis.length)];
+    b.click();
+    lista.scrollTop = b.offsetTop - lista.offsetTop - 60;
+  };
+  desenharLista();
+  function doEndereco() {
+    var h = decodeURIComponent(location.hash.slice(1)), x = V.verbos.find(function (v) { return v.fr === h; });
+    if (!x) return;
+    abrir(x, true);
+    var b = lista.querySelector('[data-v="' + h + '"]');
+    if (b) lista.scrollTop = b.offsetTop - lista.offsetTop - 60;
+  }
+  window.addEventListener("hashchange", doEndereco);
+  doEndereco();
+})();
+</script>
 ```
-
-A handful of very common verbs that don't belong to one theme but show up everywhere: **to see / watch** (شوف — shaaf), **to take** (أخد — a5ad), **to ask** (سأل — sa2al), **to need** (احتاج — e7tag) and **to write** (كتب — katab). Tap any sentence to reveal its franco and English.
-
-## How it works
-
-These five between them cover most of the verb types you've already met: **شوف** is hollow (like راح), **كتب** and **سأل** are regular (like فهم), **أخد** is a little irregular, and **احتاج** runs like اشتغل. As always, the future is **ها +** the stem, and the past uses endings.
-
-A few patterns worth noting:
-
-- **احتاج** takes either a thing or another verb: *ba7tag mosa3da* "I need help", *ba7tag aroo7* "I need to go".
-- **سأل** pairs with **عن (3an)** "about": *bas2al 3an el-mudeer* "I ask about the manager".
-- **شوف** covers *see*, *watch* and *look*.
-
-## The five in the present
-
-| Pronoun | شوف (see) | أخد (take) | سأل (ask) | احتاج (need) | كتب (write) |
-|---|---|---|---|---|---|
-| أنا - ana | بشوف - bashoof | باخد - ba5od | بسأل - bas2al | بحتاج - ba7tag | بكتب - baktib |
-| إنت - inta | بتشوف - bitshoof | بتاخد - bita5od | بتسأل - bitis2al | بتحتاج - biti7tag | بتكتب - bitiktib |
-| إنتِ - inti | بتشوفي - bitshoofi | بتاخدي - bita5di | بتسألي - bitis2ali | بتحتاجي - biti7tagi | بتكتبي - bitiktibi |
-| هو - huwwa | بيشوف - biyshoof | بياخد - biya5od | بيسأل - biyis2al | بيحتاج - biyi7tag | بيكتب - biyiktib |
-| هي - hiyya | بتشوف - bitshoof | بتاخد - bita5od | بتسأل - bitis2al | بتحتاج - biti7tag | بتكتب - bitiktib |
-| إحنا - e7na | بنشوف - binshoof | بناخد - bina5od | بنسأل - binis2al | بنحتاج - bini7tag | بنكتب - biniktib |
-| إنتو - intu | بتشوفوا - bitshoofu | بتاخدوا - bita5du | بتسألوا - bitis2alu | بتحتاجوا - biti7tagu | بتكتبوا - bitiktibu |
-| هم - humma | بيشوفوا - biyshoofu | بياخدوا - biya5du | بيسألوا - biyis2alu | بيحتاجوا - biyi7tagu | بيكتبوا - biyiktibu |
-
-**Past (هو):** شاف (shaaf), أخد (a5ad), سأل (sa2al), احتاج (e7tag), كتب (katab).
-
-## Also: to live — عايش — 3ayish
-
-Not an action verb but a participle that just agrees: **عايش (3ayish)** m., **عايشة (3aysha)** f., **عايشين (3ayshin)** pl. — *ana 3aysh fi el-Qahira* "I live in Cairo". It comes back in the introductions chapter.
-
-## Vocabulary
-
-| Arabic - franco | English |
-|---|---|
-| فيلم - film | film |
-| تاكسي - taxi | taxi |
-| سؤال - so2al | question |
-| مساعدة - mosa3da | help |
-| رسالة - resala | letter / message |
-| حاجة - 7aga | thing |
-
-## Examples
-
-<details class="frase">
-<summary>بشوف فيلم</summary>
-<span class="fr">bashoof film</span>
-<span class="en">I'm watching a film</span>
-</details>
-
-<details class="frase">
-<summary>باخد تاكسي</summary>
-<span class="fr">ba5od taxi</span>
-<span class="en">I take a taxi</span>
-</details>
-
-<details class="frase">
-<summary>بحتاج مساعدة</summary>
-<span class="fr">ba7tag mosa3da</span>
-<span class="en">I need help</span>
-</details>
-
-<details class="frase">
-<summary>بكتب رسالة</summary>
-<span class="fr">baktib resala</span>
-<span class="en">I'm writing a letter</span>
-</details>
-
-<details class="frase">
-<summary>بسأل سؤال</summary>
-<span class="fr">bas2al so2al</span>
-<span class="en">I ask a question</span>
-</details>
-
-## Dialogue: "Do you need anything?"
-
-Bassem checks in on Yasmin.
-
-<span class="rotulo">باسم — Bassem</span>
-<details class="frase">
-<summary>بتكتبي إيه؟</summary>
-<span class="fr">bitiktibi eh?</span>
-<span class="en">What are you writing?</span>
-</details>
-
-<span class="rotulo">ياسمين — Yasmin</span>
-<details class="frase">
-<summary>بكتب رسالة لصاحبتي</summary>
-<span class="fr">baktib resala le-sa7bti</span>
-<span class="en">I'm writing a letter to my friend</span>
-</details>
-
-<span class="rotulo">باسم — Bassem</span>
-<details class="frase">
-<summary>محتاجة حاجة؟</summary>
-<span class="fr">me7taga 7aga?</span>
-<span class="en">Do you need anything?</span>
-</details>
-
-<span class="rotulo">ياسمين — Yasmin</span>
-<details class="frase">
-<summary>أيوة، بحتاج أروح المكتب. هاخد تاكسي</summary>
-<span class="fr">aywa, ba7tag aroo7 el-maktab. ha5od taxi</span>
-<span class="en">Yes, I need to go to the office. I'll take a taxi</span>
-</details>
-
-<span class="rotulo">باسم — Bassem</span>
-<details class="frase">
-<summary>هتشوفي حد هناك؟</summary>
-<span class="fr">hatshoofi 7add henak?</span>
-<span class="en">Will you see someone there?</span>
-</details>
-
-<span class="rotulo">ياسمين — Yasmin</span>
-<details class="frase">
-<summary>أيوة، هسأل عن المدير</summary>
-<span class="fr">aywa, has2al 3an el-mudeer</span>
-<span class="en">Yes, I'll ask about the manager</span>
-</details>
-
-## Exercises
-
-Try each one out loud first, then tap **Show answer**.
-
-### Exercise 1 — Conjugate
-
-**1.** أنا + شوف *(present)*
-
-<details class="ans">
-<summary>Show answer</summary>
-<span class="ar">بشوف</span>
-<span class="fr">ana bashoof</span>
-</details>
-
-**2.** هو + كتب *(present)*
-
-<details class="ans">
-<summary>Show answer</summary>
-<span class="ar">بيكتب</span>
-<span class="fr">huwwa biyiktib</span>
-</details>
-
-**3.** إنتِ + سأل *(present)*
-
-<details class="ans">
-<summary>Show answer</summary>
-<span class="ar">بتسألي</span>
-<span class="fr">inti bitis2ali</span>
-</details>
-
-**4.** إحنا + أخد *(present)*
-
-<details class="ans">
-<summary>Show answer</summary>
-<span class="ar">بناخد</span>
-<span class="fr">e7na bina5od</span>
-</details>
-
-**5.** هم + احتاج *(present)*
-
-<details class="ans">
-<summary>Show answer</summary>
-<span class="ar">بيحتاجوا</span>
-<span class="fr">humma biyi7tagu</span>
-</details>
-
-**6.** أنا + أخد *(present)*
-
-<details class="ans">
-<summary>Show answer</summary>
-<span class="ar">باخد</span>
-<span class="fr">ana ba5od</span>
-</details>
-
-### Exercise 2 — Translate into Arabic
-
-**1.** I'm watching a film.
-
-<details class="ans">
-<summary>Show answer</summary>
-<span class="ar">بشوف فيلم</span>
-<span class="fr">bashoof film</span>
-</details>
-
-**2.** I take a taxi.
-
-<details class="ans">
-<summary>Show answer</summary>
-<span class="ar">باخد تاكسي</span>
-<span class="fr">ba5od taxi</span>
-</details>
-
-**3.** I need help.
-
-<details class="ans">
-<summary>Show answer</summary>
-<span class="ar">بحتاج مساعدة</span>
-<span class="fr">ba7tag mosa3da</span>
-</details>
-
-**4.** I write a letter.
-
-<details class="ans">
-<summary>Show answer</summary>
-<span class="ar">بكتب رسالة</span>
-<span class="fr">baktib resala</span>
-</details>
-
-**5.** I ask a question.
-
-<details class="ans">
-<summary>Show answer</summary>
-<span class="ar">بسأل سؤال</span>
-<span class="fr">bas2al so2al</span>
-</details>
-
-### Exercise 3 — Name the verb
-
-Give the Egyptian verb for each meaning.
-
-**1.** to see / watch
-
-<details class="ans">
-<summary>Show answer</summary>
-<span class="ar">شوف</span>
-<span class="fr">shoof</span>
-</details>
-
-**2.** to take
-
-<details class="ans">
-<summary>Show answer</summary>
-<span class="ar">أخد</span>
-<span class="fr">a5od</span>
-</details>
-
-**3.** to ask
-
-<details class="ans">
-<summary>Show answer</summary>
-<span class="ar">سأل</span>
-<span class="fr">sa2al</span>
-</details>
-
-**4.** to need
-
-<details class="ans">
-<summary>Show answer</summary>
-<span class="ar">احتاج</span>
-<span class="fr">e7tag</span>
-</details>
-
-**5.** to write
-
-<details class="ans">
-<summary>Show answer</summary>
-<span class="ar">كتب</span>
-<span class="fr">katab</span>
-</details>
