@@ -79,7 +79,7 @@ Pergunta: **é um verbo conjugado no presente ou no passado?**
 |:--|:--|--:|:--|:--|
 | verbo no presente | *ma…sh* | <span dir="rtl">ما بشربش قهوة.</span> | **ma**bashrab**sh** 2ahwa. | Não bebo café. |
 | verbo no passado | *ma…sh* | <span dir="rtl">ما رحتش.</span> | **ma**ro7t**esh**. | Não fui. |
-| ordem | *ma…sh* | <span dir="rtl">ما تنساش!</span> | **ma**tensa**sh**! | Não esqueças! |
+| imperativo | *ma…sh* | <span dir="rtl">ما تنساش!</span> | **ma**tensa**sh**! | Não esqueças! |
 | ter | *ma…sh* | <span dir="rtl">ما عنديش وقت.</span> | **ma**3andi**sh** wa2t. | Não tenho tempo. |
 | futuro | *mesh* | <span dir="rtl">مش هسافر.</span> | **mesh** hasafer. | Não vou viajar. |
 | particípio | *mesh* | <span dir="rtl">مش عايز.</span> | **mesh** 3ayez. | Não quero. |

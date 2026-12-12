@@ -223,7 +223,7 @@
 
   /* ---------- conjugação ---------- */
   var PESSOAS = [["eu", "أنا", "ana"], ["tu (homem)", "إنتَ", "enta"], ["tu (mulher)", "إنتي", "enti"], ["ele", "هو", "howwa"], ["ela", "هي", "heyya"], ["nós", "إحنا", "e7na"], ["vocês", "إنتو", "ento"], ["eles, elas", "هم", "homma"]];
-  var TEMPOS = [["presente", "Presente"], ["passado", "Passado"], ["futuro", "Futuro"], ["lazem", "Ter que…"], ["imperativo", "Ordem"]];
+  var TEMPOS = [["presente", "Presente"], ["passado", "Passado"], ["futuro", "Futuro"], ["lazem", "Ter que…"], ["imperativo", "Imperativo"]];
   var QUEDA = /e((?:sh|[^aeiou]))$/;
 
   function semFim(s) { return s.replace(/[aiu]$/, ""); }

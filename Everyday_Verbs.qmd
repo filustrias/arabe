@@ -52,8 +52,8 @@ Escolhe um verbo para ver a raiz, a conjugação, o particípio e frases de exem
       <li><strong>Passado:</strong> a terminação mostra a pessoa: <em>katabt</em> (escrevi).</li>
       <li><strong>Futuro:</strong> <em>h-</em> na frente: <em>hakteb</em> (vou escrever).</li>
       <li><strong>Ter que…:</strong> o verbo sem <em>b-</em>: <em>lazem akteb</em> (tenho que escrever). A mesma forma serve depois de <em>3ayez</em> (quero) e <em>momken</em> (posso).</li>
-      <li><strong>Ordem:</strong> <em>ekteb!</em> (escreve!).</li>
-      <li><strong>Negativa:</strong> <em>ma…sh</em> em volta do verbo no presente, no passado e na ordem; <em>mesh</em> antes do verbo no futuro e com <em>lazem</em>.</li>
+      <li><strong>Imperativo:</strong> <em>ekteb!</em> (escreve!).</li>
+      <li><strong>Negativa:</strong> <em>ma…sh</em> em volta do verbo no presente, no passado e no imperativo; <em>mesh</em> antes do verbo no futuro e com <em>lazem</em>.</li>
     </ul>
   </div>
 </div>
@@ -97,7 +97,7 @@ Escolhe um verbo para ver a raiz, a conjugação, o particípio e frases de exem
   }
 
   function conjugacao() {
-    if (tempo === "imperativo" && atual.o.semImp) return '<p>Este verbo não se usa como ordem.</p>';
+    if (tempo === "imperativo" && atual.o.semImp) return '<p>Este verbo não se usa no imperativo.</p>';
     return tabela(["Pessoa", "Pronome", "Franco", "Verbo", "Franco"], V.pessoas.map(function (p, i) { return [p, i]; })
       .filter(function (p) { return tempo !== "imperativo" || p[1] === 1 || p[1] === 2 || p[1] === 6; })
       .map(function (p) {
