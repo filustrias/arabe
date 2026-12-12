@@ -1,326 +1,111 @@
-# Knowing and Being Acquainted {.unnumbered}
-
-```{=html}
-<style>
-main { text-align: right; }
-details.frase { margin: 0.3em 0 0.9em 0; }
-details.frase > summary { cursor: pointer; list-style: none; font-size: 1.45em; line-height: 1.7; }
-details.frase > summary::-webkit-details-marker { display: none; }
-details.frase > summary::after { content: " ▾"; font-size: 0.5em; opacity: 0.45; }
-details.frase[open] > summary::after { content: " ▴"; }
-.fr { display: block; font-size: 0.85em; font-style: italic; margin-top: 0.25em; }
-.en { display: block; font-size: 0.85em; font-style: italic; opacity: 0.75; }
-.rotulo { font-weight: 600; display: block; margin-top: 0.6em; }
-details.ans { margin: 0.2em 0 1em 0; }
-details.ans > summary { cursor: pointer; list-style: none; font-size: 0.95em; font-weight: 600; opacity: 0.6; }
-details.ans > summary::-webkit-details-marker { display: none; }
-details.ans > summary::after { content: " ▾"; opacity: 0.45; }
-details.ans[open] > summary::after { content: " ▴"; }
-.ans .ar { display: block; font-size: 1.3em; line-height: 1.6; }
-.ans .fr { display: block; font-size: 0.85em; font-style: italic; }
-.ans .en { display: block; font-size: 0.85em; font-style: italic; opacity: 0.75; }
-</style>
-```
-
-One verb, **عرف (3eref)**, does a lot of work. This lesson keeps the grammar light and instead widens the vocabulary you can plug into it. Tap any sentence to reveal its franco and English.
-
-## How it works
-
-**One verb for *saber* and *conhecer*.** Portuguese splits "sei a resposta" from "conheço o Ahmed", but Arabic doesn't: عرف covers knowing a fact, knowing a person, and knowing a place. One verb, three jobs.
-
-**It also loves the participle** — exactly like فاهم from the last lesson. The state "I know" is normally **أنا عارف (ana 3aref)**, not the full present. The past verb *3eref* leans toward "found out / came to know"; the participle *3aref* is "I know it now". Its negative **مش عارف (mesh 3aref)** = "I don't know" (you'll also hear the verb form **معرفش, ma3rafsh**).
-
-**عرف + a verb = "to know how to / to be able to".** Follow عرف with a bare present verb (no بـ): **بعرف أسوق (ba3raf asoo2)** = "I know how to drive / I can drive". This is how Egyptian says "can" without a separate verb.
-
-> To *meet* someone for the first time, use اتعرف على — *et3arrafna* = "we got to know each other / we met".
-
-## Examples
-
-<details class="frase">
-<summary>أنا عارف أحمد</summary>
-<span class="fr">ana 3aref Ahmed</span>
-<span class="en">I know Ahmed (a person)</span>
-</details>
-
-<details class="frase">
-<summary>أنا عارف المكان ده</summary>
-<span class="fr">ana 3aref el-makan da</span>
-<span class="en">I know this place</span>
-</details>
-
-<details class="frase">
-<summary>أنا بعرف الجواب</summary>
-<span class="fr">ana ba3raf el-gawab</span>
-<span class="en">I know the answer (a fact)</span>
-</details>
-
-<details class="frase">
-<summary>أنا بعرف أسوق</summary>
-<span class="fr">ana ba3raf asoo2</span>
-<span class="en">I know how to drive / I can drive</span>
-</details>
-
-<details class="frase">
-<summary>أنا مش عارف</summary>
-<span class="fr">ana mesh 3aref</span>
-<span class="en">I don't know</span>
-</details>
-
-## To know — عرف — 3eref
-
-**Root:** ع-ر-ف (3-r-f) — regular verb. Future: ها + stem (*ana ha3raf, huwwa hayi3raf*).
-
-| Present | Past |
-|---|---|
-| أنا بعرف - ana ba3raf | أنا عرفت - ana 3reft |
-| إنت بتعرف - inta biti3raf | إنت عرفت - inta 3reft |
-| إنتِ بتعرفي - inti biti3rafi | إنتِ عرفتي - inti 3refti |
-| هو بيعرف - huwwa biyi3raf | هو عرف - huwwa 3eref |
-| هي بتعرف - hiyya biti3raf | هي عرفت - hiyya 3erfet |
-| إحنا بنعرف - e7na bini3raf | إحنا عرفنا - e7na 3refna |
-| إنتو بتعرفوا - intu biti3rafu | إنتو عرفتوا - intu 3reftu |
-| هم بيعرفوا - humma biyi3rafu | هم عرفوا - humma 3erfu |
-
-**Participle of عرف:** عارف / عارفة / عارفين — 3aref / 3arfa / 3arfeen — "knowing / I know" (m. / f. / pl.)
-
-## Expanded vocabulary
-
-The point of this lesson: feed عرف a bigger world. Try each table with *ana 3aref…* or *biti3raf…?*
-
-### People
-
-| Arabic - franco | English |
-|---|---|
-| المدير - el-mudeer | the manager / boss |
-| الجار - el-gar | the neighbor |
-| الدكتور - el-doktor | the doctor |
-| حد - 7add | someone / anyone |
-| ناس - nas | people |
-
-### Places
-
-| Arabic - franco | English |
-|---|---|
-| المكان - el-makan | the place |
-| الطريق - el-taree2 | the road / way |
-| المطعم - el-mat3am | the restaurant |
-| المدينة - el-madina | the city |
-| المنطقة - el-manti2a | the area / district |
-
-### Facts and things
-
-| Arabic - franco | English |
-|---|---|
-| الجواب - el-gawab | the answer |
-| الحقيقة - el-7a2ee2a | the truth |
-| الخبر - el-5abar | the news |
-| الإسم - el-esm | the name |
-| الرقم - el-ra2am | the number |
-
-### Skills (use after عرف + verb)
-
-| Arabic - franco | English |
-|---|---|
-| يسوق - yesoo2 | to drive |
-| يعوم - ye3oom | to swim |
-| يطبخ - yotbo5 | to cook |
-| يلعب - yel3ab | to play |
-| يكتب - yekteb | to write |
-
-## Dialogue: "Do you know him?"
-
-Tarek asks Salma about the new manager.
-
-<span class="rotulo">طارق — Tarek</span>
-<details class="frase">
-<summary>بتعرفي المدير الجديد؟</summary>
-<span class="fr">biti3rafi el-mudeer el-gedeed?</span>
-<span class="en">Do you know the new manager?</span>
-</details>
-
-<span class="rotulo">سلمى — Salma</span>
-<details class="frase">
-<summary>أيوة، عارفاه. هو جاري</summary>
-<span class="fr">aywa, 3arfaah. huwwa gari</span>
-<span class="en">Yes, I know him. He's my neighbor</span>
-</details>
-
-<span class="rotulo">طارق — Tarek</span>
-<details class="frase">
-<summary>بيتكلم عربي؟</summary>
-<span class="fr">biyitkallim 3araby?</span>
-<span class="en">Does he speak Arabic?</span>
-</details>
-
-<span class="rotulo">سلمى — Salma</span>
-<details class="frase">
-<summary>أيوة، وبيعرف يتكلم إنجليزي كمان</summary>
-<span class="fr">aywa, we biyi3raf yitkallim engelizi kaman</span>
-<span class="en">Yes, and he can speak English too</span>
-</details>
-
-<span class="rotulo">طارق — Tarek</span>
-<details class="frase">
-<summary>بتعرفي مطعم كويس قريب؟</summary>
-<span class="fr">biti3rafi mat3am kwayyes 2orayyeb?</span>
-<span class="en">Do you know a good restaurant nearby?</span>
-</details>
-
-<span class="rotulo">سلمى — Salma</span>
-<details class="frase">
-<summary>لأ، معرفش المنطقة كويس</summary>
-<span class="fr">la2, ma3rafsh el-manti2a kwayyes</span>
-<span class="en">No, I don't know the area well</span>
-</details>
-
-## Putting it all together
-
-All four verbs from both lessons, side by side.
-
-<details class="frase">
-<summary>أنا بفهم عربي</summary>
-<span class="fr">ana bafham 3araby</span>
-<span class="en">I understand Arabic</span>
-</details>
-
-<details class="frase">
-<summary>أنا بتكلم عربي</summary>
-<span class="fr">ana batkallim 3araby</span>
-<span class="en">I speak Arabic</span>
-</details>
-
-<details class="frase">
-<summary>أنا بعرف عربي</summary>
-<span class="fr">ana ba3raf 3araby</span>
-<span class="en">I know Arabic (I can use it)</span>
-</details>
-
-<details class="frase">
-<summary>أنا بعرف أتكلم عربي</summary>
-<span class="fr">ana ba3raf atkallim 3araby</span>
-<span class="en">I know how to speak Arabic</span>
-</details>
-
-## Exercises
-
-Try each one out loud first, then tap **Show answer**.
-
-### Exercise 1 — Conjugate عرف
-
-**1.** أنا *(present)*
-
-<details class="ans">
-<summary>Show answer</summary>
-<span class="ar">بعرف</span>
-<span class="fr">ana ba3raf</span>
-</details>
-
-**2.** هي *(present)*
-
-<details class="ans">
-<summary>Show answer</summary>
-<span class="ar">بتعرف</span>
-<span class="fr">hiyya biti3raf</span>
-</details>
-
-**3.** هم *(past)*
-
-<details class="ans">
-<summary>Show answer</summary>
-<span class="ar">عرفوا</span>
-<span class="fr">humma 3erfu</span>
-</details>
-
-**4.** إنتِ *(present)*
-
-<details class="ans">
-<summary>Show answer</summary>
-<span class="ar">بتعرفي</span>
-<span class="fr">inti biti3rafi</span>
-</details>
-
-**5.** إحنا *(present)*
-
-<details class="ans">
-<summary>Show answer</summary>
-<span class="ar">بنعرف</span>
-<span class="fr">e7na bini3raf</span>
-</details>
-
-**6.** هو *(past)*
-
-<details class="ans">
-<summary>Show answer</summary>
-<span class="ar">عرف</span>
-<span class="fr">huwwa 3eref</span>
-</details>
-
-### Exercise 2 — Translate into Arabic
-
-**1.** I know this place.
-
-<details class="ans">
-<summary>Show answer</summary>
-<span class="ar">أنا عارف المكان ده</span>
-<span class="fr">ana 3aref el-makan da</span>
-</details>
-
-**2.** Do you (m.) know the manager?
-
-<details class="ans">
-<summary>Show answer</summary>
-<span class="ar">بتعرف المدير؟</span>
-<span class="fr">biti3raf el-mudeer?</span>
-</details>
-
-**3.** I don't know the answer.
-
-<details class="ans">
-<summary>Show answer</summary>
-<span class="ar">أنا مش عارف الجواب</span>
-<span class="fr">ana mesh 3aref el-gawab</span>
-</details>
-
-**4.** She can drive.
-
-<details class="ans">
-<summary>Show answer</summary>
-<span class="ar">هي بتعرف تسوق</span>
-<span class="fr">heyya biti3raf tesoo2</span>
-</details>
-
-**5.** I know how to speak a little Arabic.
-
-<details class="ans">
-<summary>Show answer</summary>
-<span class="ar">بعرف أتكلم عربي شوية</span>
-<span class="fr">ba3raf atkallim 3araby shwayya</span>
-</details>
-
-### Exercise 3 — One verb, three meanings
-
-Translate all three with عرف — this is the *saber* = *conhecer* point in action.
-
-**1.** I know your brother.
-
-<details class="ans">
-<summary>Show answer</summary>
-<span class="ar">أنا عارف أخوك</span>
-<span class="fr">ana 3aref a5ook</span>
-</details>
-
-**2.** I know Cairo well.
-
-<details class="ans">
-<summary>Show answer</summary>
-<span class="ar">أنا عارف القاهرة كويس</span>
-<span class="fr">ana 3aref el-2ahira kwayyes</span>
-</details>
-
-**3.** I know the truth.
-
-<details class="ans">
-<summary>Show answer</summary>
-<span class="ar">أنا عارف الحقيقة</span>
-<span class="fr">ana 3aref el-7a2ee2a</span>
+# Saber e conhecer {.unnumbered}
+
+Em árabe, **saber** e **conhecer** são um verbo só: *3eref*. Serve para um fato, uma pessoa, um lugar e também para «saber fazer». No franco: *3* = <span dir="rtl">ع</span>, *7* = <span dir="rtl">ح</span>, *5* = <span dir="rtl">خ</span>, *8* = <span dir="rtl">غ</span>, *2* = <span dir="rtl">ء</span> ou <span dir="rtl">ق</span>.
+
+## Palavras úteis
+
+| Pessoa | Árabe | Franco | Lugar | Árabe | Franco |
+|:--|--:|:--|:--|--:|:--|
+| chefe, gerente | <span dir="rtl">مدير</span> | modir | lugar | <span dir="rtl">مكان</span> | makan |
+| vizinho | <span dir="rtl">جار</span> | gar | caminho, rua | <span dir="rtl">طريق</span> | tari2 |
+| médico | <span dir="rtl">دكتور</span> | doktor | restaurante | <span dir="rtl">مطعم</span> | mat3am |
+| alguém | <span dir="rtl">حد</span> | 7add | cidade | <span dir="rtl">مدينة</span> | madina |
+| gente | <span dir="rtl">ناس</span> | nas | bairro, região | <span dir="rtl">منطقة</span> | mante2a |
+
+| Coisa | Árabe | Franco | Saber… | Árabe (eu) | Franco |
+|:--|--:|:--|:--|--:|:--|
+| resposta | <span dir="rtl">إجابة</span> | egaba | dirigir | <span dir="rtl">أسوق</span> | asu2 |
+| verdade | <span dir="rtl">حقيقة</span> | 7a2i2a | nadar | <span dir="rtl">أعوم</span> | a3um |
+| notícia | <span dir="rtl">خبر</span> | 5abar | cozinhar | <span dir="rtl">أطبخ</span> | atbo5 |
+| nome | <span dir="rtl">اسم</span> | esm | jogar, brincar | <span dir="rtl">ألعب</span> | al3ab |
+| número | <span dir="rtl">رقم</span> | ra2am | escrever | <span dir="rtl">أكتب</span> | akteb |
+
+## O verbo — 3eref
+
+| Pessoa | Presente | Franco | Passado | Franco |
+|:--|--:|:--|--:|:--|
+| eu | <span dir="rtl">بعرف</span> | ba3raf | <span dir="rtl">عرفت</span> | 3ereft |
+| você (m) | <span dir="rtl">بتعرف</span> | bete3raf | <span dir="rtl">عرفت</span> | 3ereft |
+| você (f) | <span dir="rtl">بتعرفي</span> | bete3rafi | <span dir="rtl">عرفتي</span> | 3erefti |
+| ele | <span dir="rtl">بيعرف</span> | beye3raf | <span dir="rtl">عرف</span> | 3eref |
+| ela | <span dir="rtl">بتعرف</span> | bete3raf | <span dir="rtl">عرفت</span> | 3erfet |
+| nós | <span dir="rtl">بنعرف</span> | bene3raf | <span dir="rtl">عرفنا</span> | 3erefna |
+| vocês | <span dir="rtl">بتعرفوا</span> | bete3rafu | <span dir="rtl">عرفتوا</span> | 3ereftu |
+| eles | <span dir="rtl">بيعرفوا</span> | beye3rafu | <span dir="rtl">عرفوا</span> | 3erfu |
+
+- **«Eu sei», «eu conheço»:** o mais comum não é *ba3raf*, e sim *3aref* (m), *3arfa* (f), *3arfeen* (plural).
+- **«Não sei»:** *mesh 3aref* (homem), *mesh 3arfa* (mulher), ou *ma3rafsh*, igual para os dois.
+- **Futuro:** *ha3raf* (vou saber), *haye3raf* (ele vai saber).
+
+## Conhecer pessoas e lugares
+
+| Português | Árabe | Franco |
+|:--|--:|:--|
+| Você conhece este homem? (a um homem) | <span dir="rtl">إنتَ عارف الراجل ده؟</span> | enta 3aref erragel da? |
+| Sim, conheço. Ele é meu vizinho. (homem falando) | <span dir="rtl">أيوه، عارفه. هو جاري.</span> | aywa, 3arfo. howwa gari. |
+| Sim, conheço. Ele é meu vizinho. (mulher falando) | <span dir="rtl">أيوه، عارفاه. هو جاري.</span> | aywa, 3arfah. howwa gari. |
+| Minha esposa conhece o médico. | <span dir="rtl">مراتي عارفة الدكتور.</span> | merati 3arfa eddoktor. |
+| Meu irmão conhece bem o Cairo. | <span dir="rtl">أخويا عارف القاهرة كويس.</span> | a5uya 3aref el2ahera kwayyes. |
+| Não conheço este lugar. (mulher) | <span dir="rtl">مش عارفة المكان ده.</span> | mesh 3arfa elmakan da. |
+| Conhece um bom restaurante perto daqui? (a uma mulher) | <span dir="rtl">تعرفي مطعم كويس قريب من هنا؟</span> | te3rafi mat3am kwayyes 2orayyeb men hena? |
+
+## Saber um fato
+
+| Português | Árabe | Franco |
+|:--|--:|:--|
+| Eu sei a resposta. (homem) | <span dir="rtl">أنا عارف الإجابة.</span> | ana 3aref elegaba. |
+| Você sabe o nome dele? (a uma mulher) | <span dir="rtl">عارفة اسمه؟</span> | 3arfa esmo? |
+| A filha dela sabe a verdade. | <span dir="rtl">بنتها عارفة الحقيقة.</span> | bentaha 3arfa el7a2i2a. |
+| Eles não sabem o número. | <span dir="rtl">هم مش عارفين الرقم.</span> | homma mesh 3arfeen erra2am. |
+| Sabe onde fica o hospital? (a um homem) | <span dir="rtl">عارف المستشفى فين؟</span> | 3aref elmostashfa fein? |
+| Sabe que horas são? (a uma mulher) | <span dir="rtl">تعرفي الساعة كام؟</span> | te3rafi essa3a kam? |
+| Não sei quem ele é. | <span dir="rtl">معرفش هو مين.</span> | ma3rafsh howwa min. |
+
+## Saber fazer
+
+*Ba3raf* + outro verbo sem o *b-*. Os dois verbos mudam com a pessoa: *ba3raf asu2* (eu sei dirigir), *beye3raf yesu2* (ele sabe dirigir).
+
+| Português | Árabe | Franco |
+|:--|--:|:--|
+| Eu sei falar um pouco de árabe. | <span dir="rtl">بعرف أتكلم عربي شوية.</span> | ba3raf atkallem 3arabi shwayya. |
+| Minha irmã sabe dirigir. | <span dir="rtl">أختي بتعرف تسوق.</span> | o5ti bete3raf tesu2. |
+| Nosso filho sabe nadar. | <span dir="rtl">ابننا بيعرف يعوم.</span> | ebnena beye3raf ye3um. |
+| Meus filhos sabem escrever em árabe. | <span dir="rtl">أولادي بيعرفوا يكتبوا عربي.</span> | awladi beye3rafu yektebu 3arabi. |
+| Meu marido não sabe cozinhar. | <span dir="rtl">جوزي ما بيعرفش يطبخ.</span> | gozi mabye3rafsh yotbo5. |
+| Você sabe falar inglês? (a uma mulher) | <span dir="rtl">بتعرفي تتكلمي إنجليزي؟</span> | bete3rafi tetkallemi engelizi? |
+
+## Ficar sabendo e conhecer alguém
+
+No passado, *3ereft* quer dizer «fiquei sabendo». Para conhecer alguém pela primeira vez, usa-se *et3arraf 3ala*.
+
+| Português | Árabe | Franco |
+|:--|--:|:--|
+| Fiquei sabendo da notícia ontem. | <span dir="rtl">عرفت الخبر امبارح.</span> | 3ereft el5abar embare7. |
+| Conheci a esposa dele ontem. | <span dir="rtl">اتعرفت على مراته امبارح.</span> | et3arraft 3ala merato embare7. |
+| Nós nos conhecemos no Cairo. | <span dir="rtl">اتعرفنا في القاهرة.</span> | et3arrafna fel 2ahera. |
+| Amanhã vou saber a resposta. | <span dir="rtl">بكره هعرف الإجابة.</span> | bokra ha3raf elegaba. |
+
+## Pratique
+
+Diga em árabe antes de abrir as respostas.
+
+1. Minha mãe sabe cozinhar.
+2. Não sei o nome dela. (homem)
+3. Você conhece o meu irmão? (a um homem)
+4. O filho deles não sabe dirigir.
+5. Nós conhecemos este restaurante.
+6. Eu sei falar português.
+
+<details>
+<summary>Ver respostas</summary>
+
+| | Árabe | Franco |
+|:--|--:|:--|
+| 1 | <span dir="rtl">أمي بتعرف تطبخ.</span> | ommi bete3raf totbo5. |
+| 2 | <span dir="rtl">مش عارف اسمها.</span> | mesh 3aref esmaha. |
+| 3 | <span dir="rtl">عارف أخويا؟</span> | 3aref a5uya? |
+| 4 | <span dir="rtl">ابنهم ما بيعرفش يسوق.</span> | ebnohom mabye3rafsh yesu2. |
+| 5 | <span dir="rtl">إحنا عارفين المطعم ده.</span> | e7na 3arfeen elmat3am da. |
+| 6 | <span dir="rtl">أنا بعرف أتكلم برتغالي.</span> | ana ba3raf atkallem borto8ali. |
+
 </details>

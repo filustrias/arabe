@@ -1,448 +1,126 @@
-# This and That {.unnumbered}
-
-```{=html}
-<style>
-main { text-align: right; }
-details.frase { margin: 0.3em 0 0.9em 0; }
-details.frase > summary { cursor: pointer; list-style: none; font-size: 1.45em; line-height: 1.7; }
-details.frase > summary::-webkit-details-marker { display: none; }
-details.frase > summary::after { content: " ▾"; font-size: 0.5em; opacity: 0.45; }
-details.frase[open] > summary::after { content: " ▴"; }
-.fr { display: block; font-size: 0.85em; font-style: italic; margin-top: 0.25em; }
-.en { display: block; font-size: 0.85em; font-style: italic; opacity: 0.75; }
-.rotulo { font-weight: 600; display: block; margin-top: 0.6em; }
-details.ans { margin: 0.2em 0 1em 0; }
-details.ans > summary { cursor: pointer; list-style: none; font-size: 0.95em; font-weight: 600; opacity: 0.6; }
-details.ans > summary::-webkit-details-marker { display: none; }
-details.ans > summary::after { content: " ▾"; opacity: 0.45; }
-details.ans[open] > summary::after { content: " ▴"; }
-.ans .ar { display: block; font-size: 1.3em; line-height: 1.6; }
-.ans .fr { display: block; font-size: 0.85em; font-style: italic; }
-.ans .en { display: block; font-size: 0.85em; font-style: italic; opacity: 0.75; }
-</style>
-```
-
-This chapter teaches the words for pointing at things: **this / that** — ده (da), دي (di) and دول (dol) — and how to name the objects around you. Tap any sentence to reveal its franco and English.
-
-## How it works
-
-**One set covers both "this" and "that".** Egyptian doesn't split them: **ده (da)** for a masculine thing, **دي (di)** for a feminine thing, **دول (dol)** for plural — used for near *and* far alike. A gesture or the word **هناك (henak)** "there" marks distance when you need it.
-
-**Two structures, and the contrast matters:**
-
-- **After a noun** (the noun takes ال): **الكتاب ده (el-ketab da)** = "this book". Here the demonstrative is just describing.
-- **At the front, as the subject:** **ده كتاب (da ketab)** = "this **is** a book". Egyptian has no verb "to be", so the bare demonstrative + noun already means "this is…".
-
-So *el-ketab da* (this book) and *da ketab* (this is a book) are different sentences — watch the word order.
-
-**Asking:** **ده إيه؟ (da eh?)** / **دي إيه؟ (di eh?)** = "what's this?".
-
-**Whose is it — بتاع (betaa3).** To say "mine / yours", use بتاع, which agrees with the thing owned and then takes an ending: **الكتاب ده بتاعي (el-ketab da bta3i)** "this book is mine"; for a feminine thing, بتاعتي (bta3ti).
-
-## Demonstratives
-
-| Arabic - franco | English             |
-|-----------------|---------------------|
-| ده - da         | this / that (m.)    |
-| دي - di         | this / that (f.)    |
-| دول - dol       | these / those (pl.) |
-| هنا - hena      | here                |
-| هناك - henak    | there               |
-
-## The two structures
-
-<details class="frase">
-
-<summary>الكتاب ده</summary>
-
-[el-ketab da]{.fr} [this book (noun + demonstrative)]{.en}
-
-</details>
-
-<details class="frase">
-
-<summary>ده كتاب</summary>
-
-[da ketab]{.fr} [this is a book (demonstrative as subject)]{.en}
-
-</details>
-
-<details class="frase">
-
-<summary>دي شنطة</summary>
-
-[di shanta]{.fr} [this is a bag]{.en}
-
-</details>
-
-<details class="frase">
-
-<summary>دول كتب</summary>
-
-[dol kutob]{.fr} [these are books]{.en}
-
-</details>
-
-## Objects around you
-
-**Clothes**
-
-| English | Arabic | franco | Gender |
-|---------|--------|--------|--------|
-| shirt   | قميص   | 2amis  | m.     |
-| dress   | فستان  | fustan | m.     |
-| shoes   | جزمة   | gazma  | f.     |
-
-**Furniture**
-
-| English | Arabic  | franco   | Gender |
-|---------|---------|----------|--------|
-| table   | ترابيزة | tarabeza | f.     |
-| chair   | كرسي    | korsi    | m.     |
-| bed     | سرير    | sereer   | m.     |
-
-**Animals**
-
-| English | Arabic | franco | Gender |
-|---------|--------|--------|--------|
-| dog     | كلب    | kalb   | m.     |
-| cat     | قطة    | 2otta  | f.     |
-| horse   | حصان   | 7osan  | m.     |
-
-**Everyday things**
-
-| English       | Arabic | franco | Gender |
-|---------------|--------|--------|--------|
-| book          | كتاب   | ketab  | m.     |
-| pen           | قلم    | 2alam  | m.     |
-| bag           | شنطة   | shanta | f.     |
-| phone         | موبايل | mobail | m.     |
-| watch / clock | ساعة   | sa3a   | f.     |
-
-## What is this?
-
-<details class="frase">
-
-<summary>ده إيه؟</summary>
-
-[da eh?]{.fr} [what's this? (m.)]{.en}
-
-</details>
-
-<details class="frase">
-
-<summary>دي إيه؟</summary>
-
-[di eh?]{.fr} [what's this? (f.)]{.en}
-
-</details>
-
-<details class="frase">
-
-<summary>ده كلب</summary>
-
-[da kalb]{.fr} [this is a dog]{.en}
-
-</details>
-
-<details class="frase">
-
-<summary>دي ترابيزة</summary>
-
-[di tarabeza]{.fr} [this is a table]{.en}
-
-</details>
-
-## Using demonstratives in a sentence
-
-For "I want / I see / it's mine" you can use a couple of words that just agree
-in gender (the full verbs come in their own chapters). Negate them with
-**مش (mesh)**.
-
-| English | Masculine | franco | Feminine | franco |
-|---------|-----------|--------|----------|--------|
-| wanting | عايز      | 3ayez  | عايزة    | 3ayza  |
-| seeing  | شايف      | shayef | شايفة    | shayfa |
-
-**Negative forms with مش:**
-
-| English     | Masculine | franco     | Feminine  | franco     |
-|-------------|-----------|------------|-----------|------------|
-| not wanting | مش عايز   | mesh 3ayez | مش عايزة  | mesh 3ayza |
-| not seeing  | مش شايف   | mesh shayef| مش شايفة  | mesh shayfa|
-
-**Examples:**
-
-<details class="frase">
-<summary>أنا مش عايز عربية، أنا عايز عجلة.</summary>
-<span class="fr">ana mesh 3ayez 3arabiyya, ana 3ayez 3agala.</span>
-<span class="en">I don't want a car, I want a bicycle. (m.)</span>
-</details>
-
-<details class="frase">
-<summary>هي عايزة فستان، مش عايزة قميص.</summary>
-<span class="fr">heyya 3ayza fustan, mesh 3ayza 2amis.</span>
-<span class="en">She wants a dress, not a shirt.</span>
-</details>
-
-<details class="frase">
-<summary>أنا مش شايف الموبايل.</summary>
-<span class="fr">ana mesh shayef el-mobail.</span>
-<span class="en">I don't see the phone. (m.)</span>
-</details>
-
-<details class="frase">
-<summary>إنتي شايفة القطة؟ لا، أنا مش شايفة القطة.</summary>
-<span class="fr">enti shayfa el-2otta? la2, ana mesh shayfa el-2otta.</span>
-<span class="en">Do you see the cat? No, I don't see the cat. (f.)</span>
-</details>
-
-<details class="frase">
-
-<summary>عايز الكرسي ده</summary>
-
-[3ayez el-korsi da]{.fr} [I want this chair]{.en}
-
-</details>
-
-<details class="frase">
-
-<summary>شايف الحصان هناك</summary>
-
-[shayef el-7osan henak]{.fr} [I see that horse (over there)]{.en}
-
-</details>
-
-<details class="frase">
-
-<summary>الشنطة دي بتاعتي</summary>
-
-[el-shanta di bta3ti]{.fr} [this bag is mine]{.en}
-
-</details>
-
-<details class="frase">
-
-<summary>مش عايز القميص ده</summary>
-
-[mesh 3ayez el-2amis da]{.fr} [I don't want this shirt]{.en}
-
-</details>
-
-## Dialogue: "What's this?"
-
-Sherif is looking around Nadia's place.
-
-[شريف — Sherif]{.rotulo}
-
-<details class="frase">
-
-<summary>ده إيه؟</summary>
-
-[da eh?]{.fr} [What's this?]{.en}
-
-</details>
-
-[نادية — Nadia]{.rotulo}
-
-<details class="frase">
-
-<summary>ده موبايل</summary>
-
-[da mobile]{.fr} [It's a phone]{.en}
-
-</details>
-
-[شريف — Sherif]{.rotulo}
-
-<details class="frase">
-
-<summary>الموبايل ده بتاعك؟</summary>
-
-[el-mobile da bta3ek?]{.fr} [Is this phone yours?]{.en}
-
-</details>
-
-[نادية — Nadia]{.rotulo}
-
-<details class="frase">
-
-<summary>لأ، ده مش بتاعي. ده بتاع أختي</summary>
-
-[la2, da mesh bta3i. da bta3 o5ti]{.fr} [No, it's not mine. It's my sister's]{.en}
-
-</details>
-
-[شريف — Sherif]{.rotulo}
-
-<details class="frase">
-
-<summary>والقطة دي؟</summary>
-
-[wel-2otta di?]{.fr} [And this cat?]{.en}
-
-</details>
-
-[نادية — Nadia]{.rotulo}
-
-<details class="frase">
-
-<summary>أيوة، دي بتاعتي</summary>
-
-[aywa, di bta3ti]{.fr} [Yes, she's mine]{.en}
-
-</details>
-
-## Exercises
-
-Try each one out loud first, then tap **Show answer**.
-
-### Exercise 1 — ده، دي or دول؟
-
-Choose the demonstrative that agrees with the noun.
-
-**1.** الكتاب \_\_\_ *(book, m.)*
-
-<details class="ans">
-
-<summary>Show answer</summary>
-
-[ده]{.ar} [el-ketab da]{.fr}
-
-</details>
-
-**2.** الترابيزة \_\_\_ *(table, f.)*
-
-<details class="ans">
-
-<summary>Show answer</summary>
-
-[دي]{.ar} [el-tarabeza di]{.fr}
-
-</details>
-
-**3.** الكلاب \_\_\_ *(dogs, pl.)*
-
-<details class="ans">
-
-<summary>Show answer</summary>
-
-[دول]{.ar} [el-kilab dol]{.fr}
-
-</details>
-
-**4.** القطة \_\_\_ *(cat, f.)*
-
-<details class="ans">
-
-<summary>Show answer</summary>
-
-[دي]{.ar} [el-2otta di]{.fr}
-
-</details>
-
-**5.** الكرسي \_\_\_ *(chair, m.)*
-
-<details class="ans">
-
-<summary>Show answer</summary>
-
-[ده]{.ar} [el-korsi da]{.fr}
-
-</details>
-
-### Exercise 2 — Translate into Arabic
-
-**1.** What is this? (m.)
-
-<details class="ans">
-
-<summary>Show answer</summary>
-
-[ده إيه؟]{.ar} [da eh?]{.fr}
-
-</details>
-
-**2.** This is a dog.
-
-<details class="ans">
-
-<summary>Show answer</summary>
-
-[ده كلب]{.ar} [da kalb]{.fr}
-
-</details>
-
-**3.** This bag is mine.
-
-<details class="ans">
-
-<summary>Show answer</summary>
-
-[الشنطة دي بتاعتي]{.ar} [el-shanta di bta3ti]{.fr}
-
-</details>
-
-**4.** I want this chair.
-
-<details class="ans">
-
-<summary>Show answer</summary>
-
-[عايز الكرسي ده]{.ar} [3ayez el-korsi da]{.fr}
-
-</details>
-
-**5.** I see that horse (over there).
-
-<details class="ans">
-
-<summary>Show answer</summary>
-
-[شايف الحصان هناك]{.ar} [shayef el-7osan henak]{.fr}
-
-</details>
-
-### Exercise 3 — The two structures
-
-Watch the word order: "this is a ***" vs "this*** ".
-
-**1.** this is a table
-
-<details class="ans">
-
-<summary>Show answer</summary>
-
-[دي ترابيزة]{.ar} [di tarabeza]{.fr}
-
-</details>
-
-**2.** this table
-
-<details class="ans">
-
-<summary>Show answer</summary>
-
-[الترابيزة دي]{.ar} [el-tarabeza di]{.fr}
-
-</details>
-
-**3.** this is a cat
-
-<details class="ans">
-
-<summary>Show answer</summary>
-
-[دي قطة]{.ar} [di 2otta]{.fr}
-
-</details>
-
-**4.** this cat
-
-<details class="ans">
-
-<summary>Show answer</summary>
-
-[القطة دي]{.ar} [el-2otta di]{.fr}
+# Isto e aquilo {.unnumbered}
+
+Como apontar para as coisas e perguntar sobre elas: o que é, como se chama, quanto custa, de quem é. No franco: *3* = <span dir="rtl">ع</span>, *7* = <span dir="rtl">ح</span>, *5* = <span dir="rtl">خ</span>, *8* = <span dir="rtl">غ</span>, *2* = <span dir="rtl">ء</span> ou <span dir="rtl">ق</span>.
+
+## As palavras
+
+O árabe egípcio usa as mesmas palavras para **isto** e **aquilo**. Para deixar claro que está longe, acrescenta-se *elli henak* (que está lá).
+
+| Português | Árabe | Franco |
+|:--|--:|:--|
+| isto, este, aquele (m) | <span dir="rtl">ده</span> | da |
+| isto, esta, aquela (f) | <span dir="rtl">دي</span> | di |
+| estes, aqueles (pessoas) | <span dir="rtl">دول</span> | dol |
+| aquilo lá, aquele lá (m) | <span dir="rtl">اللي هناك ده</span> | elli henak da |
+| aquela lá (f) | <span dir="rtl">اللي هناك دي</span> | elli henak di |
+| aqui | <span dir="rtl">هنا</span> | hena |
+| lá, ali | <span dir="rtl">هناك</span> | henak |
+
+Para **coisas** no plural, o mais comum é *di*: *elkotob di* (estes livros).
+
+## A ordem muda o sentido
+
+*Da* na frente = «isto é…». *Da* depois do nome com *el-* = «este…».
+
+| Português | Árabe | Franco |
+|:--|--:|:--|
+| Isto é um livro. | <span dir="rtl">ده كتاب.</span> | da ketab. |
+| este livro | <span dir="rtl">الكتاب ده</span> | elketab da |
+| Este livro é novo. | <span dir="rtl">الكتاب ده جديد.</span> | elketab da gedid. |
+| Isto é uma bolsa. | <span dir="rtl">دي شنطة.</span> | di shanta. |
+| esta bolsa | <span dir="rtl">الشنطة دي</span> | esshanta di |
+| Esta bolsa é cara. | <span dir="rtl">الشنطة دي غالية.</span> | esshanta di 8alya. |
+| Isto não é meu. | <span dir="rtl">ده مش بتاعي.</span> | da mesh beta3i. |
+
+## Coisas para apontar
+
+| Com *da* (m) | Árabe | Franco | Com *di* (f) | Árabe | Franco |
+|:--|--:|:--|:--|--:|:--|
+| livro | <span dir="rtl">كتاب</span> | ketab | bolsa | <span dir="rtl">شنطة</span> | shanta |
+| caneta | <span dir="rtl">قلم</span> | 2alam | relógio | <span dir="rtl">ساعة</span> | sa3a |
+| celular | <span dir="rtl">موبايل</span> | mobayl | óculos | <span dir="rtl">نضارة</span> | naddara |
+| camisa | <span dir="rtl">قميص</span> | 2amis | sapatos | <span dir="rtl">جزمة</span> | gazma |
+| vestido | <span dir="rtl">فستان</span> | fustan | carro | <span dir="rtl">عربية</span> | 3arabeyya |
+| cadeira | <span dir="rtl">كرسي</span> | korsi | mesa | <span dir="rtl">ترابيزة</span> | tarabeza |
+| cama | <span dir="rtl">سرير</span> | serir | bicicleta | <span dir="rtl">عجلة</span> | 3agala |
+| cachorro | <span dir="rtl">كلب</span> | kalb | gato | <span dir="rtl">قطة</span> | 2otta |
+
+## O que é? Como se chama?
+
+| Português | Árabe | Franco |
+|:--|--:|:--|
+| O que é isto? | <span dir="rtl">ده إيه؟</span> | da eih? |
+| O que é isto? (f) | <span dir="rtl">دي إيه؟</span> | di eih? |
+| O que é aquilo lá? | <span dir="rtl">إيه اللي هناك ده؟</span> | eih elli henak da? |
+| O que são estas coisas? | <span dir="rtl">إيه الحاجات دي؟</span> | eih el7agat di? |
+| Como se chama isto? | <span dir="rtl">ده اسمه إيه؟</span> | da esmo eih? |
+| Como se chama isto? (f) | <span dir="rtl">دي اسمها إيه؟</span> | di esmaha eih? |
+| Como se chama aquilo lá? | <span dir="rtl">اللي هناك ده اسمه إيه؟</span> | elli henak da esmo eih? |
+| Como se diz isto em árabe? | <span dir="rtl">ده اسمه إيه بالعربي؟</span> | da esmo eih bel 3arabi? |
+| Para que serve isto? | <span dir="rtl">ده عشان إيه؟</span> | da 3ashan eih? |
+
+**Respostas**
+
+| Português | Árabe | Franco |
+|:--|--:|:--|
+| Isto é um celular. | <span dir="rtl">ده موبايل.</span> | da mobayl. |
+| Isto se chama koshari. | <span dir="rtl">ده اسمه كشري.</span> | da esmo koshari. |
+| Não é um cachorro, é um gato. | <span dir="rtl">ده مش كلب، دي قطة.</span> | da mesh kalb, di 2otta. |
+| Não sei o que é isto. | <span dir="rtl">معرفش ده إيه.</span> | ma3rafsh da eih. |
+
+## Quanto custa? Na loja
+
+| Português | Árabe | Franco |
+|:--|--:|:--|
+| Quanto custa isto? | <span dir="rtl">ده بكام؟</span> | da bekam? |
+| Quanto custa esta bolsa? | <span dir="rtl">الشنطة دي بكام؟</span> | esshanta di bekam? |
+| Quanto custa aquilo lá? | <span dir="rtl">اللي هناك ده بكام؟</span> | elli henak da bekam? |
+| Isto custa cinquenta libras. | <span dir="rtl">ده بخمسين جنيه.</span> | da be5amsin geneih. |
+| Isto é muito caro. | <span dir="rtl">ده غالي أوي.</span> | da 8ali awi. |
+| Tem alguma coisa mais barata? | <span dir="rtl">فيه حاجة أرخص؟</span> | fih 7aga ar5as? |
+| Posso ver esta bolsa? | <span dir="rtl">ممكن أشوف الشنطة دي؟</span> | momken ashuf esshanta di? |
+| Qual? Este ou este? | <span dir="rtl">أنهي؟ ده ولا ده؟</span> | anhi? da walla da? |
+| Quero esta camisa azul. (homem) | <span dir="rtl">عايز القميص الأزرق ده.</span> | 3ayez el2amis elazra2 da. |
+| Não quero este vestido. (mulher) | <span dir="rtl">مش عايزة الفستان ده.</span> | mesh 3ayza elfustan da. |
+| Vou levar este. | <span dir="rtl">هاخد ده.</span> | ha5od da. |
+
+## Quem é? De quem é?
+
+*Beta3* (de) concorda com a coisa: *beta3i* (meu, para coisa masculina), *beta3ti* (minha, para coisa feminina).
+
+| Português | Árabe | Franco |
+|:--|--:|:--|
+| Quem é este? | <span dir="rtl">ده مين؟</span> | da min? |
+| Quem é esta? — É minha irmã. | <span dir="rtl">دي مين؟ — دي أختي.</span> | di min? — di o5ti. |
+| Quem são estes? — São meus filhos. | <span dir="rtl">دول مين؟ — دول أولادي.</span> | dol min? — dol awladi. |
+| Quem é aquele homem lá? | <span dir="rtl">مين الراجل اللي هناك ده؟</span> | min erragel elli henak da? |
+| De quem é isto? | <span dir="rtl">ده بتاع مين؟</span> | da beta3 min? |
+| Este celular é seu? (a um homem) | <span dir="rtl">الموبايل ده بتاعك؟</span> | elmobayl da beta3ak? |
+| Não, é da minha irmã. | <span dir="rtl">لأ، ده بتاع أختي.</span> | la2, da beta3 o5ti. |
+| Esta bolsa é minha. | <span dir="rtl">الشنطة دي بتاعتي.</span> | esshanta di beta3ti. |
+| Este carro é do marido dela. | <span dir="rtl">العربية دي بتاعة جوزها.</span> | el3arabeyya di beta3et gozha. |
+
+## Pratique
+
+Diga em árabe antes de abrir as respostas.
+
+1. O que é aquilo lá?
+2. Quanto custa esta camisa?
+3. Como se diz isto em árabe?
+4. Esta casa é grande.
+5. Este carro é meu.
+6. Quem são estes?
+
+<details>
+<summary>Ver respostas</summary>
+
+| | Árabe | Franco |
+|:--|--:|:--|
+| 1 | <span dir="rtl">إيه اللي هناك ده؟</span> | eih elli henak da? |
+| 2 | <span dir="rtl">القميص ده بكام؟</span> | el2amis da bekam? |
+| 3 | <span dir="rtl">ده اسمه إيه بالعربي؟</span> | da esmo eih bel 3arabi? |
+| 4 | <span dir="rtl">البيت ده كبير.</span> | elbet da kebir. |
+| 5 | <span dir="rtl">العربية دي بتاعتي.</span> | el3arabeyya di beta3ti. |
+| 6 | <span dir="rtl">دول مين؟</span> | dol min? |
 
 </details>
