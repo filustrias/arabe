@@ -40,6 +40,17 @@ As mesmas terminações servem para dizer **de quem é** (*ebn-*, filho) e **que
 
 *Ab* e *a5* ganham um *u* antes da terminação: *abuya* (meu pai), *abuk* (seu, m), *abuki* (seu, f), *abuh* (dele), *abuha* (dela), *abuna* (nosso).
 
+**Esposa de quem? Filho de quem?** Com um nome, basta pôr as duas palavras juntas: *merat Peter* (a esposa do Peter).
+
+| Português | Árabe | Franco |
+|:--|--:|:--|
+| a esposa do Peter | <span dir="rtl">مرات بيتر</span> | merat Peter |
+| o marido da Sara | <span dir="rtl">جوز سارة</span> | goz Sara |
+| a esposa do meu irmão | <span dir="rtl">مرات أخويا</span> | merat a5uya |
+| Ela é esposa de quem? | <span dir="rtl">هي مرات مين؟</span> | heyya merat min? |
+| Este é filho de quem? | <span dir="rtl">ده ابن مين؟</span> | da ebn min? |
+| Esta é filha de quem? | <span dir="rtl">دي بنت مين؟</span> | di bent min? |
+
 ## Ter — 3and-
 
 Primeiro a pessoa, depois *3and-* com a terminação dela: «minha esposa, ela tem…».
@@ -53,6 +64,7 @@ Primeiro a pessoa, depois *3and-* com a terminação dela: «minha esposa, ela t
 | Meu irmão tem duas canetas e um caderno verde. | <span dir="rtl">أخويا عنده قلمين وكشكول أخضر.</span> | a5uya 3ando 2alamein w kashkool a5dar. |
 | A filha deles tem cinco livros novos. | <span dir="rtl">بنتهم عندها خمس كتب جديدة.</span> | bentohom 3andaha 5amas kotob gedida. |
 | Minha filha tem vinte canetas. | <span dir="rtl">بنتي عندها عشرين قلم.</span> | benti 3andaha 3eshrin 2alam. |
+| Tenho um filho e uma filha. | <span dir="rtl">عندي ابن وبنت.</span> | 3andi ebn w bent. |
 | Meu avô não tem carro. | <span dir="rtl">جدي ما عندوش عربية.</span> | geddi ma3andush 3arabeyya. |
 
 - **Cor e tamanho** vêm depois do objeto e concordam com ele: *bet kebir* (m), *3arabeyya zar2a* (f). Plural de coisas pede o adjetivo no feminino: *2omsan beda*, *kotob gedida*.
@@ -91,6 +103,12 @@ Sem verbo «ser»: pessoa + adjetivo. Para negar, *mesh*.
 | A filha dele é alta. | <span dir="rtl">بنته طويلة.</span> | bento tawila. |
 | O marido dela é alto e o filho dela é baixo. | <span dir="rtl">جوزها طويل وابنها قصير.</span> | gozha tawil w ebnaha 2osayyar. |
 | Nossa filha é pequena. | <span dir="rtl">بنتنا صغيرة.</span> | bentena so8ayyara. |
+| Meu filho é inteligente. | <span dir="rtl">ابني ذكي.</span> | ebni zaki. |
+| A filha dela é inteligente. | <span dir="rtl">بنتها ذكية.</span> | bentaha zakeyya. |
+| Seu filho é grande? (a um homem) | <span dir="rtl">ابنك كبير؟</span> | ebnak kebir? |
+| Minha esposa é egípcia. | <span dir="rtl">مراتي مصرية.</span> | merati masreyya. |
+| Você é casado? (a um homem) | <span dir="rtl">إنتَ متجوز؟</span> | enta metgawwez? |
+| Você é casado desde quando? (a um homem) | <span dir="rtl">متجوز من إمتى؟</span> | metgawwez men emta? |
 | Minha irmã é casada. | <span dir="rtl">أختي متجوزة.</span> | o5ti metgawweza. |
 | Meu irmão não é casado. | <span dir="rtl">أخويا مش متجوز.</span> | a5uya mesh metgawwez. |
 

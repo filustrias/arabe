@@ -1,6 +1,8 @@
 project:
   type: book
   output-dir: docs
+  resources:
+    - Colors_and_Sizes.html
 book:
   title: ""
   author: ""
@@ -32,7 +34,6 @@ book:
         - Verbs_of_Movement_2.qmd
         - Liking_Wanting_Disliking.qmd
         - Colors.qmd
-        - Colors_and_Sizes.qmd
         - Definite_Article_and_Agreement.qmd
         - Work.qmd
         - Daily_Routine.qmd

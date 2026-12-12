@@ -68,6 +68,15 @@ Para **coisas** no plural, o mais comum é *di*: *elkotob di* (estes livros).
 | Não é um cachorro, é um gato. | <span dir="rtl">ده مش كلب، دي قطة.</span> | da mesh kalb, di 2otta. |
 | Não sei o que é isto. | <span dir="rtl">معرفش ده إيه.</span> | ma3rafsh da eih. |
 
+**Nome de animais**
+
+| Português | Árabe | Franco |
+|:--|--:|:--|
+| Como se chama o gato? | <span dir="rtl">القط اسمه إيه؟</span> | el2ott esmo eih? |
+| Como se chama a gata? | <span dir="rtl">القطة اسمها إيه؟</span> | el2otta esmaha eih? |
+| Como se chama o cachorro? | <span dir="rtl">الكلب اسمه إيه؟</span> | elkalb esmo eih? |
+| Estes cachorros são grandes. | <span dir="rtl">الكلاب دي كبيرة.</span> | elkelab di kebira. |
+
 ## Quanto custa? Na loja
 
 | Português | Árabe | Franco |

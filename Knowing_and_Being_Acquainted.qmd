@@ -37,6 +37,15 @@ Em árabe, **saber** e **conhecer** são um verbo só: *3eref*. Serve para um fa
 - **«Não sei»:** *mesh 3aref* (homem), *mesh 3arfa* (mulher), ou *ma3rafsh*, igual para os dois.
 - **Futuro:** *ha3raf* (vou saber), *haye3raf* (ele vai saber).
 
+**Não saber, em todas as pessoas**
+
+| Pessoa | Árabe | Franco | Pessoa | Árabe | Franco |
+|:--|--:|:--|:--|--:|:--|
+| eu | <span dir="rtl">معرفش</span> | ma3rafsh | nós | <span dir="rtl">منعرفش</span> | mane3rafsh |
+| você (m) | <span dir="rtl">متعرفش</span> | mate3rafsh | vocês | <span dir="rtl">متعرفوش</span> | mate3rafush |
+| você (f) | <span dir="rtl">متعرفيش</span> | mate3rafish | eles | <span dir="rtl">ميعرفوش</span> | maye3rafush |
+| ele | <span dir="rtl">ميعرفش</span> | maye3rafsh | ela | <span dir="rtl">متعرفش</span> | mate3rafsh |
+
 ## Conhecer pessoas e lugares
 
 | Português | Árabe | Franco |
@@ -59,6 +68,7 @@ Em árabe, **saber** e **conhecer** são um verbo só: *3eref*. Serve para um fa
 | Eles não sabem o número. | <span dir="rtl">هم مش عارفين الرقم.</span> | homma mesh 3arfeen erra2am. |
 | Sabe onde fica o hospital? (a um homem) | <span dir="rtl">عارف المستشفى فين؟</span> | 3aref elmostashfa fein? |
 | Sabe que horas são? (a uma mulher) | <span dir="rtl">تعرفي الساعة كام؟</span> | te3rafi essa3a kam? |
+| Ele não sabe árabe. | <span dir="rtl">هو ميعرفش عربي.</span> | howwa maye3rafsh 3arabi. |
 | Não sei quem ele é. | <span dir="rtl">معرفش هو مين.</span> | ma3rafsh howwa min. |
 
 ## Saber fazer

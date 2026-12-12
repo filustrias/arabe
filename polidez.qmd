@@ -97,6 +97,19 @@ A um grupo: *ezzayyoko?* <span dir="rtl">إزيكوا؟</span>
 
 *El7amdu lellah* se usa o tempo todo, por pessoas de qualquer religião.
 
+### Novidades e reações
+
+| Português | Árabe | Franco |
+|:--|--:|:--|
+| Quais são as novidades? | <span dir="rtl">إيه الجديد؟</span> | eih elgedid? |
+| O que conta de novo? (a um homem / a uma mulher) | <span dir="rtl">إيه الجديد معاك؟ / معاكي؟</span> | eih elgedid ma3ak? / ma3aki? |
+| Nada de novo. | <span dir="rtl">مفيش جديد.</span> | mafish gedid. |
+| Sério? / Sério! | <span dir="rtl">بجد؟ / بجد!</span> | begad? / begad! |
+| Não acredito! (homem fala / mulher fala) | <span dir="rtl">مش مصدق! / مش مصدقة!</span> | mesh mesadda2! / mesh mesadda2a! |
+| Estou cansado, mas bem. (homem fala) | <span dir="rtl">أنا تعبان، بس كويس.</span> | ana ta3ban, bas kwayyes. |
+| Estou cansada, mas bem. (mulher fala) | <span dir="rtl">أنا تعبانة، بس كويسة.</span> | ana ta3bana, bas kwayyesa. |
+| Hoje não há tempo. | <span dir="rtl">مفيش وقت النهارده.</span> | mafish wa2t ennaharda. |
+
 ### Por favor, obrigado
 
 | Português | A um homem | Franco | A uma mulher | Franco |

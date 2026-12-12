@@ -59,6 +59,22 @@ A mesma pergunta serve para «a que horas?» e «que horas são?».
 
 *Ba3d* vem antes de uma palavra (*ba3d essa3a sab3a*); *ba3dein* fica sozinho (*hakol ba3dein*).
 
+## Semana, mês, ano
+
+*Da* = este; *elgay* = que vem; *elli fat* = que passou. *Sana* (ano) é feminino: *elgayya*, *elli fatet*.
+
+| Português | Árabe | Franco |
+|:--|--:|:--|
+| esta semana | <span dir="rtl">الأسبوع ده</span> | elosbo3 da |
+| a próxima semana | <span dir="rtl">الأسبوع الجاي</span> | elosbo3 elgay |
+| a semana passada | <span dir="rtl">الأسبوع اللي فات</span> | elosbo3 elli fat |
+| o próximo mês | <span dir="rtl">الشهر الجاي</span> | esshahr elgay |
+| o mês passado | <span dir="rtl">الشهر اللي فات</span> | esshahr elli fat |
+| o próximo ano | <span dir="rtl">السنة الجاية</span> | essana elgayya |
+| o ano passado | <span dir="rtl">السنة اللي فاتت</span> | essana elli fatet |
+| Vou viajar na próxima semana. | <span dir="rtl">هسافر الأسبوع الجاي.</span> | hasafer elosbo3 elgay. |
+| Eu o vi na semana passada. | <span dir="rtl">شفته الأسبوع اللي فات.</span> | shofto elosbo3 elli fat. |
+
 ## Como foi a tua semana?
 
 O final muda conforme a pessoa: *-ak* (homem), *-ek* (mulher).

@@ -1,269 +1,116 @@
-# Colors {.unnumbered}
+# Cores e tamanhos {.unnumbered}
 
-```{=html}
-<style>
-main { text-align: right; }
-details.frase { margin: 0.3em 0 0.9em 0; }
-details.frase > summary { cursor: pointer; list-style: none; font-size: 1.45em; line-height: 1.7; }
-details.frase > summary::-webkit-details-marker { display: none; }
-details.frase > summary::after { content: " ▾"; font-size: 0.5em; opacity: 0.45; }
-details.frase[open] > summary::after { content: " ▴"; }
-.fr { display: block; font-size: 0.85em; font-style: italic; margin-top: 0.25em; }
-.en { display: block; font-size: 0.85em; font-style: italic; opacity: 0.75; }
-.rotulo { font-weight: 600; display: block; margin-top: 0.6em; }
-details.ans { margin: 0.2em 0 1em 0; }
-details.ans > summary { cursor: pointer; list-style: none; font-size: 0.95em; font-weight: 600; opacity: 0.6; }
-details.ans > summary::-webkit-details-marker { display: none; }
-details.ans > summary::after { content: " ▾"; opacity: 0.45; }
-details.ans[open] > summary::after { content: " ▴"; }
-.ans .ar { display: block; font-size: 1.3em; line-height: 1.6; }
-.ans .fr { display: block; font-size: 0.85em; font-style: italic; }
-.ans .en { display: block; font-size: 0.85em; font-style: italic; opacity: 0.75; }
-</style>
-```
+Como descrever as coisas: cor, tamanho e outros adjetivos. Todos vêm **depois** do nome e concordam com ele. No franco: *3* = <span dir="rtl">ع</span>, *7* = <span dir="rtl">ح</span>, *5* = <span dir="rtl">خ</span>, *8* = <span dir="rtl">غ</span>, *2* = <span dir="rtl">ء</span> ou <span dir="rtl">ق</span>.
 
-Now we add color, reusing **حب (like)** and **عايز (want)** from the last lesson. The one new idea: in Arabic a color is an **adjective that agrees** with its noun. Tap any sentence to reveal its franco and English.
+## As cores
 
-## How it works
+| Cor | Masculino | Franco | Feminino | Franco |
+|:--|--:|:--|--:|:--|
+| vermelho | <span dir="rtl">أحمر</span> | a7mar | <span dir="rtl">حمرا</span> | 7amra |
+| azul | <span dir="rtl">أزرق</span> | azra2 | <span dir="rtl">زرقا</span> | zar2a |
+| verde | <span dir="rtl">أخضر</span> | a5dar | <span dir="rtl">خضرا</span> | 5adra |
+| amarelo | <span dir="rtl">أصفر</span> | asfar | <span dir="rtl">صفرا</span> | safra |
+| branco | <span dir="rtl">أبيض</span> | abyad | <span dir="rtl">بيضا</span> | beda |
+| preto | <span dir="rtl">إسود</span> | eswed | <span dir="rtl">سودا</span> | soda |
+| marrom | <span dir="rtl">بني</span> | bonni | <span dir="rtl">بنية</span> | bonneyya |
+| cinza | <span dir="rtl">رمادي</span> | ramadi | <span dir="rtl">رمادية</span> | ramadeyya |
+| laranja | <span dir="rtl">برتقاني</span> | borto2ani | <span dir="rtl">برتقانية</span> | borto2aneyya |
+| roxo | <span dir="rtl">بنفسجي</span> | banafsegi | <span dir="rtl">بنفسجية</span> | banafsegeyya |
+| rosa | <span dir="rtl">بمبي</span> | bambi | <span dir="rtl">بمبي</span> | bambi |
 
-**The basic colors have a masculine and a feminine form.** A masculine noun takes the *a‑* form, a feminine noun takes the *‑a* form: **القلم الأحمر (el-2alam el-a7mar)** = "the red pen", but **العربية الحمرا (el-3arabeyya el-7amra)** = "the red car". As with any adjective, the noun *and* the color both carry the article: *el-2alam el-azra2*.
+- As cores que terminam em *-i* (*bonni*, *ramadi*…) muitas vezes ficam iguais no feminino na fala do dia a dia.
+- Com **coisas no plural**, usa-se o feminino: *2omsan beda* (camisas brancas).
+- «Cor» é *lon* <span dir="rtl">لون</span>, e «cores», *alwan* <span dir="rtl">ألوان</span>. Para «rosa» também se ouve *wardi* <span dir="rtl">وردي</span>.
 
-**The "derived" colors don't change.** Colors that end in **‑i** — *bonny* (brown), *ramadi* (grey), *borto2ani* (orange), *bambi* (pink) — stay the same for masculine and feminine.
+## Tamanhos e outros adjetivos
 
-## The colors
+| Português | Masculino | Franco | Feminino | Franco |
+|:--|--:|:--|--:|:--|
+| grande | <span dir="rtl">كبير</span> | kebir | <span dir="rtl">كبيرة</span> | kebira |
+| pequeno | <span dir="rtl">صغير</span> | so8ayyar | <span dir="rtl">صغيرة</span> | so8ayyara |
+| comprido, alto | <span dir="rtl">طويل</span> | tawil | <span dir="rtl">طويلة</span> | tawila |
+| curto, baixo | <span dir="rtl">قصير</span> | 2osayyar | <span dir="rtl">قصيرة</span> | 2osayyara |
+| largo, folgado | <span dir="rtl">واسع</span> | wase3 | <span dir="rtl">واسعة</span> | was3a |
+| apertado, estreito | <span dir="rtl">ضيق</span> | dayya2 | <span dir="rtl">ضيقة</span> | dayya2a |
+| novo | <span dir="rtl">جديد</span> | gedid | <span dir="rtl">جديدة</span> | gedida |
+| velho, antigo (coisas) | <span dir="rtl">قديم</span> | 2adim | <span dir="rtl">قديمة</span> | 2adima |
+| bonito, bom | <span dir="rtl">حلو</span> | 7elw | <span dir="rtl">حلوة</span> | 7elwa |
+| caro | <span dir="rtl">غالي</span> | 8ali | <span dir="rtl">غالية</span> | 8alya |
+| barato | <span dir="rtl">رخيص</span> | re5is | <span dir="rtl">رخيصة</span> | re5isa |
 
-| Masculine - franco | Feminine - franco | English |
-|---|---|---|
-| أحمر - a7mar | حمرا - 7amra | red |
-| أزرق - azra2 | زرقا - zar2a | blue |
-| أخضر - a5dar | خضرا - 5adra | green |
-| أصفر - asfar | صفرا - safra | yellow |
-| أبيض - abyad | بيضا - beda | white |
-| إسود - eswed | سودا - soda | black |
-| بني - bonny | بني - bonny | brown |
-| رمادي - ramadi | رمادي - ramadi | grey |
-| برتقاني - borto2ani | برتقاني - borto2ani | orange |
-| بمبي - bambi | بمبي - bambi | pink |
+## Mais coisas para descrever
 
-## Things to color
+Camisa, vestido, bolsa, sapatos e carro estão em [Isto e aquilo](This_and_That.qmd).
 
-| Arabic - franco | English |
-|---|---|
-| لون / ألوان - loon / alwan | color / colors |
-| قلم - 2alam (m.) | pen |
-| قلم رصاص - 2alam rosas (m.) | pencil |
-| كشكول - kashkool (m.) | notebook |
-| ورقة - wara2a (f.) | sheet of paper |
-| عربية - 3arabeyya (f.) | car |
+| Masculino | Árabe | Franco | Feminino | Árabe | Franco |
+|:--|--:|:--|:--|--:|:--|
+| calça | <span dir="rtl">بنطلون</span> | bantalon | blusa | <span dir="rtl">بلوزة</span> | bluza |
+| casaco | <span dir="rtl">جاكيت</span> | gaket | saia | <span dir="rtl">جيبة</span> | giba |
+| lápis | <span dir="rtl">قلم رصاص</span> | 2alam rosas | folha de papel | <span dir="rtl">ورقة</span> | wara2a |
+| caderno | <span dir="rtl">كشكول</span> | kashkool | flor, rosa | <span dir="rtl">وردة</span> | warda |
 
-## Examples
+## «O vestido vermelho» ou «o vestido é vermelho»?
 
-<details class="frase">
-<summary>أنا بحب القلم الأزرق ده</summary>
-<span class="fr">ana ba7ebb el-2alam el-azra2 da</span>
-<span class="en">I like this blue pen</span>
-</details>
+O artigo *el-* decide. Se o nome tem *el-* e a cor também, é «o vestido vermelho». Se só o nome tem, é uma frase: «o vestido **é** vermelho».
 
-<details class="frase">
-<summary>أنا عايز القلم الرصاص الإسود ده</summary>
-<span class="fr">ana 3ayez el-2alam el-rosas el-eswed da</span>
-<span class="en">I want that black pencil</span>
-</details>
+| Português | Árabe | Franco |
+|:--|--:|:--|
+| um vestido vermelho | <span dir="rtl">فستان أحمر</span> | fustan a7mar |
+| o vestido vermelho | <span dir="rtl">الفستان الأحمر</span> | elfustan ela7mar |
+| O vestido é vermelho. | <span dir="rtl">الفستان أحمر.</span> | elfustan a7mar. |
+| este vestido vermelho | <span dir="rtl">الفستان الأحمر ده</span> | elfustan ela7mar da |
+| o vestido vermelho comprido | <span dir="rtl">الفستان الأحمر الطويل</span> | elfustan ela7mar ettawil |
+| a saia preta curta | <span dir="rtl">الجيبة السودا القصيرة</span> | elgiba essoda el2osayyara |
 
-<details class="frase">
-<summary>أنا بحب القلم الأخضر ده</summary>
-<span class="fr">ana ba7ebb el-2alam el-a5dar da</span>
-<span class="en">I like this green pen</span>
-</details>
+## Frases
 
-<details class="frase">
-<summary>أنا عايز القلم البني ده</summary>
-<span class="fr">ana 3ayez el-2alam el-bonny da</span>
-<span class="en">I want that brown pencil</span>
-</details>
+| Português | Árabe | Franco |
+|:--|--:|:--|
+| Minha esposa quer uma blusa branca. | <span dir="rtl">مراتي عايزة بلوزة بيضا.</span> | merati 3ayza bluza beda. |
+| Nosso filho tem uma calça preta. | <span dir="rtl">ابننا عنده بنطلون إسود.</span> | ebnena 3ando bantalon eswed. |
+| A casa deles é branca e grande. | <span dir="rtl">بيتهم أبيض وكبير.</span> | bethom abyad w kebir. |
+| O carro da minha irmã é vermelho e novo. | <span dir="rtl">عربية أختي حمرا وجديدة.</span> | 3arabeyyet o5ti 7amra w gedida. |
+| A filha dele tem cinco canetas azuis. | <span dir="rtl">بنته عندها خمس أقلام زرقا.</span> | bento 3andaha 5amas a2lam zar2a. |
+| Meu pai gosta da cor verde. | <span dir="rtl">أبويا بيحب اللون الأخضر.</span> | abuya bey7ebb ellon ela5dar. |
+| Não gosto da cor amarela. | <span dir="rtl">مبحبش اللون الأصفر.</span> | maba7ebbesh ellon elasfar. |
+| Gosto mais do azul. | <span dir="rtl">بحب الأزرق أكتر.</span> | ba7ebb elazra2 aktar. |
 
-<details class="frase">
-<summary>العربية الحمرا حلوة</summary>
-<span class="fr">el-3arabeyya el-7amra 7elwa</span>
-<span class="en">the red car is nice (feminine agreement)</span>
-</details>
+## Na loja
 
-## Dialogue: choosing a color
+| Português | Árabe | Franco |
+|:--|--:|:--|
+| Que cor é esta? | <span dir="rtl">ده لون إيه؟</span> | da lon eih? |
+| Que cor você quer? (a uma mulher) | <span dir="rtl">عايزة لون إيه؟</span> | 3ayza lon eih? |
+| De que cor é o seu carro? (a um homem) | <span dir="rtl">لون عربيتك إيه؟</span> | lon 3arabeyyetak eih? |
+| Tem deste em preto? | <span dir="rtl">فيه منه إسود؟</span> | fih menno eswed? |
+| Tem um tamanho maior? | <span dir="rtl">فيه مقاس أكبر؟</span> | fih ma2as akbar? |
+| Esta calça está apertada. | <span dir="rtl">البنطلون ده ضيق.</span> | elbantalon da dayya2. |
+| Esta blusa está larga. | <span dir="rtl">البلوزة دي واسعة.</span> | elbluza di was3a. |
+| A camisa azul é mais bonita. | <span dir="rtl">القميص الأزرق أحلى.</span> | el2amis elazra2 a7la. |
 
-Sami helps Mariam pick out pens.
+Para preços e «vou levar este», veja [Isto e aquilo](This_and_That.qmd). Para «maior» e «mais bonito», veja [Comparar e medir](Comparatives.qmd).
 
-<span class="rotulo">سامي — Sami</span>
-<details class="frase">
-<summary>عايزة قلم بأي لون؟</summary>
-<span class="fr">3ayza 2alam be-ayy loon?</span>
-<span class="en">What color pen do you want?</span>
-</details>
+## Pratique
 
-<span class="rotulo">مريم — Mariam</span>
-<details class="frase">
-<summary>عايزة قلم أزرق</summary>
-<span class="fr">3ayza 2alam azra2</span>
-<span class="en">I want a blue pen</span>
-</details>
+Diga em árabe antes de abrir as respostas.
 
-<span class="rotulo">سامي — Sami</span>
-<details class="frase">
-<summary>وبتحبي القلم الرصاص ده؟</summary>
-<span class="fr">we bit7ebbi el-2alam el-rosas da?</span>
-<span class="en">And do you like this pencil?</span>
-</details>
+1. o carro vermelho
+2. O carro é vermelho.
+3. Quero uma caneta azul. (homem)
+4. a bolsa preta pequena
+5. O vestido dela é verde.
+6. Esta saia é comprida.
 
-<span class="rotulo">مريم — Mariam</span>
-<details class="frase">
-<summary>لأ، بحب الأخضر أكتر</summary>
-<span class="fr">la2, ba7ebb el-a5dar aktar</span>
-<span class="en">No, I like green more</span>
-</details>
+<details>
+<summary>Ver respostas</summary>
 
-<span class="rotulo">سامي — Sami</span>
-<details class="frase">
-<summary>والعربية دي؟ حمرا حلوة</summary>
-<span class="fr">wel-3arabeyya di? 7amra 7elwa</span>
-<span class="en">And this car? Nice red</span>
-</details>
+| | Árabe | Franco |
+|:--|--:|:--|
+| 1 | <span dir="rtl">العربية الحمرا</span> | el3arabeyya el7amra |
+| 2 | <span dir="rtl">العربية حمرا.</span> | el3arabeyya 7amra. |
+| 3 | <span dir="rtl">عايز قلم أزرق.</span> | 3ayez 2alam azra2. |
+| 4 | <span dir="rtl">الشنطة السودا الصغيرة</span> | esshanta essoda esso8ayyara |
+| 5 | <span dir="rtl">فستانها أخضر.</span> | fustanha a5dar. |
+| 6 | <span dir="rtl">الجيبة دي طويلة.</span> | elgiba di tawila. |
 
-<span class="rotulo">مريم — Mariam</span>
-<details class="frase">
-<summary>أيوة، بحب اللون الأحمر</summary>
-<span class="fr">aywa, ba7ebb el-loon el-a7mar</span>
-<span class="en">Yes, I like the color red</span>
-</details>
-
-## Exercises
-
-Try each one out loud first, then tap **Show answer**.
-
-### Exercise 1 — Make the color agree
-
-Give the right color form for the noun's gender.
-
-**1.** القلم (m.) + blue
-
-<details class="ans">
-<summary>Show answer</summary>
-<span class="ar">القلم الأزرق</span>
-<span class="fr">el-2alam el-azra2</span>
-</details>
-
-**2.** العربية (f.) + red
-
-<details class="ans">
-<summary>Show answer</summary>
-<span class="ar">العربية الحمرا</span>
-<span class="fr">el-3arabeyya el-7amra</span>
-</details>
-
-**3.** الفستان (m.) + green
-
-<details class="ans">
-<summary>Show answer</summary>
-<span class="ar">الفستان الأخضر</span>
-<span class="fr">el-fustan el-a5dar</span>
-</details>
-
-**4.** الجيبة (f.) + black
-
-<details class="ans">
-<summary>Show answer</summary>
-<span class="ar">الجيبة السودا</span>
-<span class="fr">el-geeba el-soda</span>
-</details>
-
-**5.** البلوزة (f.) + white
-
-<details class="ans">
-<summary>Show answer</summary>
-<span class="ar">البلوزة البيضا</span>
-<span class="fr">el-boloza el-beda</span>
-</details>
-
-### Exercise 2 — Translate into Arabic
-
-**1.** I want a blue pen.
-
-<details class="ans">
-<summary>Show answer</summary>
-<span class="ar">عايز قلم أزرق</span>
-<span class="fr">3ayez 2alam azra2</span>
-</details>
-
-**2.** I like the green pencil.
-
-<details class="ans">
-<summary>Show answer</summary>
-<span class="ar">بحب القلم الرصاص الأخضر</span>
-<span class="fr">ba7ebb el-2alam el-rosas el-a5dar</span>
-</details>
-
-**3.** I don't like the color yellow.
-
-<details class="ans">
-<summary>Show answer</summary>
-<span class="ar">مبحبش اللون الأصفر</span>
-<span class="fr">maba7ebbesh el-loon el-asfar</span>
-</details>
-
-**4.** She wants a brown dress.
-
-<details class="ans">
-<summary>Show answer</summary>
-<span class="ar">عايزة فستان بني</span>
-<span class="fr">3ayza fustan bonny</span>
-</details>
-
-### Exercise 3 — Name the color
-
-Give the masculine form.
-
-**1.** red
-
-<details class="ans">
-<summary>Show answer</summary>
-<span class="ar">أحمر</span>
-<span class="fr">a7mar</span>
-</details>
-
-**2.** blue
-
-<details class="ans">
-<summary>Show answer</summary>
-<span class="ar">أزرق</span>
-<span class="fr">azra2</span>
-</details>
-
-**3.** green
-
-<details class="ans">
-<summary>Show answer</summary>
-<span class="ar">أخضر</span>
-<span class="fr">a5dar</span>
-</details>
-
-**4.** black
-
-<details class="ans">
-<summary>Show answer</summary>
-<span class="ar">إسود</span>
-<span class="fr">eswed</span>
-</details>
-
-**5.** white
-
-<details class="ans">
-<summary>Show answer</summary>
-<span class="ar">أبيض</span>
-<span class="fr">abyad</span>
-</details>
-
-**6.** yellow
-
-<details class="ans">
-<summary>Show answer</summary>
-<span class="ar">أصفر</span>
-<span class="fr">asfar</span>
 </details>
