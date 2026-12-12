@@ -1,6 +1,6 @@
 # Presente, passado e negação {.unnumbered}
 
-A lógica dos verbos: o que muda na frente, o que muda no fim e como se diz «não». Para conjugar qualquer verbo, usa [100 verbos](Everyday_Verbs.qmd); para os planos, [O futuro](O_Futuro.qmd). No franco: *3* = <span dir="rtl">ع</span>, *7* = <span dir="rtl">ح</span>, *5* = <span dir="rtl">خ</span>, *8* = <span dir="rtl">غ</span>, *2* = <span dir="rtl">ء</span> ou <span dir="rtl">ق</span>.
+A lógica dos verbos: o que muda na frente, o que muda no fim e como se diz «não». Para conjugar qualquer verbo, usa [170 verbos](Everyday_Verbs.qmd); para os planos, [O futuro](O_Futuro.qmd). No franco: *3* = <span dir="rtl">ع</span>, *7* = <span dir="rtl">ح</span>, *5* = <span dir="rtl">خ</span>, *8* = <span dir="rtl">غ</span>, *2* = <span dir="rtl">ء</span> ou <span dir="rtl">ق</span>.
 
 ## A ideia em uma tabela
 

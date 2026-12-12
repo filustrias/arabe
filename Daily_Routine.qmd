@@ -1,6 +1,6 @@
 # Rotina diária {.unnumbered}
 
-Contar o teu dia, do acordar ao dormir. Para todas as pessoas e tempos, vê [100 verbos](Everyday_Verbs.qmd); para as horas, [Horas e tempo](horas_e_tempo.qmd). No franco: *3* = <span dir="rtl">ع</span>, *7* = <span dir="rtl">ح</span>, *5* = <span dir="rtl">خ</span>, *8* = <span dir="rtl">غ</span>, *2* = <span dir="rtl">ء</span> ou <span dir="rtl">ق</span>.
+Contar o teu dia, do acordar ao dormir. Para todas as pessoas e tempos, vê [170 verbos](Everyday_Verbs.qmd); para as horas, [Horas e tempo](horas_e_tempo.qmd). No franco: *3* = <span dir="rtl">ع</span>, *7* = <span dir="rtl">ح</span>, *5* = <span dir="rtl">خ</span>, *8* = <span dir="rtl">غ</span>, *2* = <span dir="rtl">ء</span> ou <span dir="rtl">ق</span>.
 
 ## O meu dia
 

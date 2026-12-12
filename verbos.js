@@ -1,4 +1,4 @@
-/* Os 100 verbos da página Everyday_Verbs e o motor que os conjuga.
+/* Os verbos da página Everyday_Verbs e o motor que os conjuga.
    v(português, raiz, árabe "ele fez", franco, opções, [particípio m, franco m, franco f, sentido], explicação, exemplos)
    opções: pres [árabe, franco] = radical do presente; v = vogal do prefixo (e, o, a ou nada);
            p1 = radical do passado com -t/-na; s2 = radical do presente antes de -i/-u;
@@ -42,6 +42,22 @@
     [["Pego o metrô todo dia.", "بركب المترو كل يوم.", "barkab elmetro kol yom."], ["Ela nunca andou de avião.", "ما ركبتش طيارة قبل كده.", "marekbetsh tayyara 2abl keda."]]);
   v("dirigir", "س و ق", "ساق", "sa2", { p1: ["سق", "so2"], pres: ["سوق", "su2"], v: "" }, ["سايق", "saye2", "say2a", "dirigindo"], "Da mesma raiz: *sawwa2* (motorista).",
     [["Minha irmã sabe dirigir.", "أختي بتعرف تسوق.", "o5ti bete3raf tesu2."], ["Não dirijo no Cairo.", "ما بسوقش في القاهرة.", "mabasu2sh fel 2ahera."]]);
+  v("mexer-se, partir (transporte)", "ح ر ك", "اتحرك", "et7arrak", { pres: ["تحرك", "t7arrak"] }, ["متحرك", "met7arrak", "met7arraka", "em movimento"], "Mexer o corpo, ou sair: o trem, o ônibus, o grupo.",
+    [["O trem parte às oito.", "القطر بيتحرك الساعة تمانية.", "el2atr beyet7arrak essa3a tamanya."], ["Não te mexas! (a um homem)", "ما تتحركش!", "matet7arraksh!"]]);
+  v("apressar-se", "ع ج ل", "استعجل", "esta3gel", { pres: ["ستعجل", "sta3gel"] }, ["مستعجل", "mesta3gel", "mesta3gela", "com pressa"], "O mais comum é o particípio: *ana mesta3gel* (estou com pressa).",
+    [["Desculpa, estou com pressa. (mulher)", "آسفة، أنا مستعجلة.", "asfa, ana mesta3gela."], ["Não te apresses. (a uma mulher)", "ما تستعجليش.", "matesta3gelish."]]);
+  v("atrasar-se", "ء خ ر", "اتأخر", "et2a5ar", { pres: ["تأخر", "t2a5ar"] }, ["متأخر", "met2a5ar", "met2a5ara", "atrasado"], "O motivo da demora vem com *3ashan* (porque).",
+    [["Eu me atrasei por causa do trânsito.", "اتأخرت عشان الزحمة.", "et2a5art 3ashan ezza7ma."], ["Minha irmã sempre se atrasa.", "أختي بتتأخر على طول.", "o5ti betet2a5ar 3ala tul."]]);
+  v("cair", "و ق ع", "وقع", "we2e3", { pres: ["وقع", "w2a3"] }, ["واقع", "wa2e3", "wa23a", "caído"], "Cair no chão é *we2e3 3al ard*. Algo que te cai da mão: *we2e3 menni*.",
+    [["O livro caiu.", "الكتاب وقع.", "elketab we2e3."], ["Meu filho caiu na escola ontem.", "ابني وقع في المدرسة امبارح.", "ebni we2e3 fel madrasa embare7."]]);
+  v("mudar-se, transferir", "ن ق ل", "نقل", "na2al", { pres: ["نقل", "n2el"] }, ["ناقل", "na2el", "na2la", "que se mudou"], "Mudar de casa ou de trabalho, e também mudar uma coisa de lugar ou copiar.",
+    [["Nos mudamos para uma casa nova.", "نقلنا لبيت جديد.", "na2alna le bet gedid."], ["Vou me mudar para o Cairo.", "هنقل القاهرة.", "han2el el2ahera."]]);
+  v("perder-se (no caminho)", "ت و ه", "تاه", "tah", { p1: ["ته", "toh"], pres: ["توه", "tuh"], v: "", semImp: 1 }, ["تايه", "tayeh", "tayha", "perdido"], "Para pedir ajuda: *ana tayeh* (homem), *ana tayha* (mulher). Perder um objeto é *dayya3*.",
+    [["Estou perdida. Onde fica o hotel?", "أنا تايهة. فين الفندق؟", "ana tayha. fein elfondo2?"], ["Sempre me perco nesta cidade.", "بتوه في المدينة دي على طول.", "batuh fel madina di 3ala tul."]]);
+  v("fugir", "ه ر ب", "هرب", "hereb", { pres: ["هرب", "hrab"] }, ["هربان", "harban", "harbana", "fugindo, foragido"], "De que se foge pede *men*.",
+    [["O gato fugiu.", "القط هرب.", "el2ott hereb."], ["Ele foge do trabalho.", "هو بيهرب من الشغل.", "howwa beyehrab men eshsho8l."]]);
+  v("levar (alguém), entregar", "و ص ل", "وصل", "wassal", { pres: ["وصل", "wassal"], v: "" }, ["موصل", "mewassal", "mewassala", "que levou"], "Levar uma pessoa até um lugar ou entregar uma encomenda. Escreve-se como *wesel* (chegar), que tem a mesma raiz.",
+    [["Levo minha filha à escola todo dia.", "بوصل بنتي المدرسة كل يوم.", "bawassal benti elmadrasa kol yom."], ["Podes me levar à estação? (a um homem)", "ممكن توصلني المحطة؟", "momken tewassalni elma7atta?"]]);
 
   G = "Dia a dia";
   v("morar", "س ك ن", "سكن", "seken", { pres: ["سكن", "skon"], v: "o" }, ["ساكن", "saken", "sakna", "morando, que mora"], "No presente quase só se usa o particípio: *ana saken fel 2ahera*.",
@@ -73,7 +89,7 @@
   v("limpar", "ن ض ف", "نضف", "naddaf", { pres: ["نضف", "naddaf"], v: "" }, ["منضف", "menaddaf", "menaddafa", "que limpou"], "Da mesma raiz: *nedif* (limpo).",
     [["Limpo a casa na sexta-feira.", "بنضف البيت يوم الجمعة.", "banaddaf elbet yom eggom3a."], ["Ele não limpou a cozinha.", "هو ما نضفش المطبخ.", "howwa manaddafsh elmatba5."]]);
   v("descansar", "ر و ح", "ارتاح", "erta7", { p1: ["ارتح", "erta7"], pres: ["رتاح", "rta7"] }, ["مرتاح", "merta7", "merta7a", "descansado, à vontade"], "O particípio *merta7* também é «confortável, tranquilo».",
-    [["Quero descansar um pouco. (mulher)", "عايزة أرتاح شوية.", "3ayza arta7 shwayya."], ["Descanse hoje. (a um homem)", "ارتاح النهارده.", "erta7 ennaharda."]]);
+    [["Quero descansar um pouco. (mulher)", "عايزة أرتاح شوية.", "3ayza arta7 shwayya."], ["Descansa hoje. (a um homem)", "ارتاح النهارده.", "erta7 ennaharda."]]);
   v("abrir", "ف ت ح", "فتح", "fata7", { pres: ["فتح", "fta7"] }, ["فاتح", "fate7", "fat7a", "aberto, que abriu"], "Da mesma raiz: *mofta7* (chave) e *maftu7* (aberto).",
     [["Abre a porta, por favor. (a uma mulher)", "افتحي الباب من فضلك.", "efta7i elbab men fadlek."], ["A farmácia abre às nove.", "الصيدلية بتفتح الساعة تسعة.", "essaydaleyya betefta7 essa3a tes3a."]]);
   v("fechar", "ق ف ل", "قفل", "2afal", { pres: ["قفل", "2fel"] }, ["قافل", "2afel", "2afla", "fechado, que fechou"], "Porta, loja, celular. «Fechado» também é *ma2ful*.",
@@ -82,6 +98,30 @@
     [["Liga o computador. (a um homem)", "شغّل الكمبيوتر.", "sha88al elkombyuter."], ["Não liguei o ar-condicionado.", "ما شغّلتش التكييف.", "masha88altesh ettakyif."]]);
   v("usar", "خ د م", "استخدم", "esta5dem", { pres: ["ستخدم", "sta5dem"] }, ["مستخدم", "mesta5dem", "mesta5dema", "que usa (pouco usado)"], "Usar um objeto, um programa, uma palavra. Para roupa, usa *lebes*.",
     [["Uso o celular o dia todo.", "بستخدم الموبايل طول اليوم.", "basta5dem elmobayl tul elyom."], ["Posso usar o teu computador? (a um homem)", "ممكن أستخدم الكمبيوتر بتاعك؟", "momken asta5dem elkombyuter beta3ak?"]]);
+  v("acordar (alguém)", "ص ح و", "صحى", "sa77a", { pres: ["صحي", "sa77i"], v: "" }, ["مصحي", "mesa77i", "mesa77eyya", "que acordou alguém"], "Acordar outra pessoa. Acordar sozinho é *se7i*.",
+    [["Acordo as crianças às seis e meia.", "بصحي الأولاد الساعة ستة ونص.", "basa77i elawlad essa3a setta w noss."], ["Me acorda às sete. (a uma mulher)", "صحيني الساعة سبعة.", "sa77ini essa3a sab3a."]]);
+  v("preparar", "ح ض ر", "حضر", "7addar", { pres: ["حضر", "7addar"], v: "" }, ["محضر", "me7addar", "me7addara", "que preparou"], "Comida, mala, aula.",
+    [["Minha esposa preparou a mala.", "مراتي حضرت الشنطة.", "merati 7addaret esshanta."], ["Estou preparando o café da manhã.", "بحضر الفطار.", "ba7addar elfetar."]]);
+  v("provar (comida)", "ذ و ق", "داق", "da2", { p1: ["دق", "do2"], pres: ["دوق", "du2"], v: "" }, ["دايق", "daye2", "day2a", "que provou (pouco usado)"], "Só para sabores. Experimentar em geral é *garrab*.",
+    [["Prova o peixe! (a um homem)", "دوق السمك!", "du2 essamak!"], ["Nunca provei falafel.", "عمري ما دقت طعمية.", "3omri ma do2t ta3meyya."]]);
+  v("arrumar", "ر ت ب", "رتب", "rattab", { pres: ["رتب", "rattab"], v: "" }, ["مرتب", "merattab", "merattaba", "que arrumou, arrumado"], "Pôr em ordem: o quarto, os papéis, a agenda.",
+    [["Arruma o teu quarto. (a uma mulher)", "رتبي أوضتك.", "rattabi odtek."], ["Arrumei os livros.", "رتبت الكتب.", "rattabt elkotob."]]);
+  v("tirar (roupa)", "ق ل ع", "قلع", "2ala3", { pres: ["قلع", "2la3"] }, ["قالع", "2ale3", "2al3a", "sem (roupa, sapato)"], "O contrário de *lebes* (vestir).",
+    [["Tira o sapato aqui. (a um homem)", "اقلع الجزمة هنا.", "e2la3 eggazma hena."], ["Tirei o casaco porque está quente.", "قلعت الجاكيت عشان الجو حر.", "2ala3t eggaket 3ashan eggaw 7arr."]]);
+  v("apagar, desligar", "ط ف ي", "طفى", "taffa", { pres: ["طفي", "taffi"], v: "" }, ["مطفي", "metaffi", "metaffeyya", "que apagou"], "Luz, fogo, televisão. O contrário de *sha88al* (ligar).",
+    [["Apaga a luz, por favor. (a uma mulher)", "طفي النور من فضلك.", "taffi ennur men fadlek."], ["Não desliguei o computador.", "ما طفيتش الكمبيوتر.", "mataffeitsh elkombyuter."]]);
+  v("cortar", "ق ط ع", "قطع", "2ata3", { pres: ["قطع", "2ta3"] }, ["قاطع", "2ate3", "2at3a", "que cortou"], "Papel, corda, dedo; também cortar a luz ou a ligação. Cortar o cabelo é outro verbo: *7ala2* ou *2ass*.",
+    [["Cortei o papel.", "قطعت الورقة.", "2ata3t elwara2a."], ["Corta o pão. (a um homem)", "اقطع العيش.", "e2ta3 el3eish."]]);
+  v("barbear-se, cortar o cabelo", "ح ل ق", "حلق", "7ala2", { pres: ["حلق", "7la2"] }, ["حالق", "7ale2", "7al2a", "de barba feita"], "Quase sempre dito de homens. Da mesma raiz: *7alla2* (barbeiro).",
+    [["Meu pai faz a barba todo dia.", "أبويا بيحلق كل يوم.", "abuya beye7la2 kol yom."], ["Vou cortar o cabelo amanhã.", "هحلق شعري بكرة.", "ha7la2 sha3ri bokra."]]);
+  v("quebrar", "ك س ر", "كسر", "kasar", { pres: ["كسر", "ksar"] }, ["كاسر", "kaser", "kasra", "que quebrou"], "Alguém quebra algo. Para «quebrou-se», usa *etkasar*.",
+    [["Quem quebrou a janela?", "مين كسر الشباك؟", "min kasar eshshebbak?"], ["Meu filho quebrou o celular.", "ابني كسر الموبايل.", "ebni kasar elmobayl."]]);
+  v("consertar", "ص ل ح", "صلح", "salla7", { pres: ["صلح", "salla7"], v: "" }, ["مصلح", "mesalla7", "mesalla7a", "que consertou"], "Carro, computador, encanamento.",
+    [["Ele conserta carros.", "هو بيصلح عربيات.", "howwa beysalla7 3arabeyyat."], ["Vou consertar o computador amanhã.", "هصلح الكمبيوتر بكرة.", "hasalla7 elkombyuter bokra."]]);
+  v("fumar", "د خ ن", "دخن", "da55an", { pres: ["دخن", "da55an"], v: "" }, ["مدخن", "meda55an", "meda55ana", "que fumou"], "Na conversa também se diz *beyeshrab sagayer* (ao pé da letra, «bebe cigarros»).",
+    [["Não fumo.", "أنا ما بدخنش.", "ana mabada55ansh."], ["Meu avô fumava muito.", "جدي كان بيدخن كتير.", "geddi kan beyda55an ketir."]]);
+  v("sonhar", "ح ل م", "حلم", "7elem", { pres: ["حلم", "7lam"] }, ["حالم", "7alem", "7alma", "sonhador (pouco usado)"], "Com que se sonha pede *be*. Da mesma raiz: *7elm* (sonho).",
+    [["Sonhei com a minha avó.", "حلمت بجدتي.", "7elemt be geddeti."], ["Sonho em viajar para o Egito.", "بحلم أسافر مصر.", "ba7lam asafer masr."]]);
 
   G = "Falar e entender";
   v("falar", "ك ل م", "اتكلم", "etkallem", { pres: ["تكلم", "tkallem"] }, ["متكلم", "metkallem", "metkallema", "que fala (pouco usado)"], "A língua vem direto: *batkallem 3arabi*. Falar com alguém pede *ma3a*.",
@@ -108,6 +148,24 @@
     [["Leio um livro todo mês.", "بقرا كتاب كل شهر.", "ba2ra ketab kol shahr."], ["Tu leste a mensagem? (a uma mulher)", "قريتي الرسالة؟", "2areiti erresala?"]]);
   v("escrever", "ك ت ب", "كتب", "katab", { pres: ["كتب", "kteb"] }, ["كاتب", "kateb", "katba", "que escreveu"], "A raiz mais famosa: *ketab* (livro), *maktab* (escritório), *maktaba* (biblioteca).",
     [["O que tu estás escrevendo? (a uma mulher)", "بتكتبي إيه؟", "betektebi eih?"], ["Estou escrevendo uma mensagem para a minha amiga.", "بكتب رسالة لصاحبتي.", "bakteb resala le sa7beti."]]);
+  v("pedir", "ط ل ب", "طلب", "talab", { pres: ["طلب", "tlob"], v: "o" }, ["طالب", "taleb", "talba", "pedindo, que pediu"], "Pedir algo a alguém usa *men*: *talab menni felus* (me pediu dinheiro). No restaurante, é «fazer o pedido».",
+    [["Pedimos peixe e arroz.", "طلبنا سمك ورز.", "talabna samak w roz."], ["Vou pedir um táxi.", "هطلب تاكسي.", "hatlob taksi."]]);
+  v("agradecer", "ش ك ر", "شكر", "shakar", { pres: ["شكر", "shkor"], v: "o" }, ["شاكر", "shaker", "shakra", "agradecido (pouco usado)"], "A pessoa vem direto. Da mesma raiz: *shokran* (obrigado).",
+    [["Agradeci à professora.", "شكرت المدرسة.", "shakart elmodarresa."], ["Agradece ao teu tio. (a um homem)", "اشكر عمك.", "oshkor 3ammak."]]);
+  v("cumprimentar", "س ل م", "سلم", "sallem", { pres: ["سلم", "sallem"], v: "" }, ["مسلم", "mesallem", "mesallema", "que cumprimentou"], "Pede *3ala*. *Sallemli 3ala…* é «manda um abraço a…».",
+    [["Cumprimentei os colegas.", "سلمت على زمايلي.", "sallemt 3ala zamayli."], ["Manda um abraço à tua mãe. (a um homem)", "سلملي على مامتك.", "sallemli 3ala mamtak."]]);
+  v("convidar", "ع ز م", "عزم", "3azam", { pres: ["عزم", "3zem"] }, ["عازم", "3azem", "3azma", "convidando"], "Pede *3ala* para a comida ou a festa. Quem convida costuma pagar.",
+    [["Meu amigo me convidou para o almoço.", "صاحبي عزمني على الغدا.", "sa7bi 3azamni 3al 8ada."], ["Vamos convidar a família toda.", "هنعزم العيلة كلها.", "hane3zem el3eila kollaha."]]);
+  v("avisar, informar", "ب ل غ", "بلغ", "balla8", { pres: ["بلغ", "balla8"], v: "" }, ["مبلغ", "meballa8", "meballa8a", "que avisou"], "Levar um recado ou dar uma notícia oficial.",
+    [["Avisei o chefe.", "بلغت المدير.", "balla8t elmodir."], ["Vou avisar que a reunião é amanhã.", "هبلغهم إن الاجتماع بكرة.", "haballa8hom enn elegtema3 bokra."]]);
+  v("prometer", "و ع د", "وعد", "wa3ad", { pres: ["وعد", "w3ed"] }, ["واعد", "wa3ed", "wa3da", "que prometeu"], "*Aw3edak* (te prometo, a um homem), *aw3edek* (a uma mulher).",
+    [["Prometi um livro à minha filha.", "وعدت بنتي بكتاب.", "wa3adt benti be ketab."], ["Ele não prometeu nada.", "هو ما وعدش بحاجة.", "howwa mawa3adsh be 7aga."]]);
+  v("traduzir", "ت ر ج م", "ترجم", "targem", { pres: ["ترجم", "targem"], v: "" }, ["مترجم", "metargem", "metargema", "que traduziu"], "Uma das raízes de quatro letras. Da mesma raiz: *targama* (tradução).",
+    [["Podes traduzir esta frase? (a uma mulher)", "ممكن تترجمي الجملة دي؟", "momken tetargemi eggomla di?"], ["Traduzo do árabe para o português.", "بترجم من عربي لبرتغالي.", "batargem men 3arabi le borto8ali."]]);
+  v("mentir", "ك ذ ب", "كدب", "kedeb", { pres: ["كدب", "kdeb"] }, null, "Mentir a alguém pede *3ala*. Mentiroso é *kaddab*.",
+    [["Ele mentiu para mim.", "هو كدب عليا.", "howwa kedeb 3alayya."], ["Não minto.", "أنا ما بكدبش.", "ana mabakdebsh."]]);
+  v("gritar", "ز ع ق", "زعق", "za3a2", { pres: ["زعق", "z3a2"] }, null, "Gritar com alguém pede *le* ou *fi*: *za3a2li* (gritou comigo).",
+    [["Não grites! (a um homem)", "ما تزعقش!", "matez3a2sh!"], ["Os vizinhos gritam à noite.", "الجيران بيزعقوا بالليل.", "eggiran beyez3a2u belleil."]]);
 
   G = "Aprender e pensar";
   v("saber, conhecer", "ع ر ف", "عرف", "3eref", { pres: ["عرف", "3raf"] }, ["عارف", "3aref", "3arfa", "sabendo, que sabe"], "Para pessoas, lugares e informações. Com outro verbo é «saber fazer». «Não sei»: *ma3rafsh*.",
@@ -132,6 +190,24 @@
     [["Escolhe uma cor. (a um homem)", "اختار لون.", "e5tar lon."], ["Ela escolheu a bolsa verde.", "هي اختارت الشنطة الخضرا.", "heyya e5taret esshanta el5adra."]]);
   v("decidir", "ق ر ر", "قرر", "2arrar", { pres: ["قرر", "2arrar"], v: "" }, ["مقرر", "me2arrar", "me2arrara", "decidido, que decidiu"], "O segundo verbo vem sem *b-*: *2arrart asafer* (decidi viajar).",
     [["Decidi aprender árabe.", "قررت أتعلم عربي.", "2arrart at3allem 3arabi."], ["Ainda não decidimos.", "لسه ما قررناش.", "lessa ma2arrarnash."]]);
+  v("poder, conseguir", "ق د ر", "قدر", "2eder", { pres: ["قدر", "2dar"], semImp: 1 }, ["قادر", "2ader", "2adra", "capaz, que consegue"], "Ser capaz. O verbo seguinte vem sem *b-*: *a2dar agi* (consigo vir). Muito usado também sem *b-*: *a2dar*, *te2dar*. Para pedir licença, usa *momken*.",
+    [["Não consegui dormir.", "ما قدرتش أنام.", "ma2dertesh anam."], ["Consegues vir amanhã? (a uma mulher)", "تقدري تيجي بكرة؟", "te2dari tigi bokra?"]]);
+  v("tentar", "ح و ل", "حاول", "7awel", { tres: 1, pres: ["حاول", "7awel"], v: "" }, ["محاول", "me7awel", "me7awla", "que tentou (pouco usado)"], "O verbo seguinte vem sem *b-*.",
+    [["Tento falar árabe todo dia.", "بحاول أتكلم عربي كل يوم.", "ba7awel atkallem 3arabi kol yom."], ["Tenta outra vez. (a uma mulher)", "حاولي تاني.", "7awli tani."]]);
+  v("memorizar", "ح ف ظ", "حفظ", "7efez", { pres: ["حفظ", "7faz"] }, ["حافظ", "7afez", "7afza", "que sabe de cor"], "*Ana 7afez* = sei de cor.",
+    [["Memorizei dez palavras novas.", "حفظت عشر كلمات جديدة.", "7efezt 3ashar kelmat gedida."], ["Sei essa música de cor. (mulher)", "أنا حافظة الأغنية دي.", "ana 7afza elo8neyya di."]]);
+  v("praticar, treinar", "م ر ن", "اتمرن", "etmarran", { pres: ["تمرن", "tmarran"] }, ["متمرن", "metmarran", "metmarrana", "treinado"], "Esporte, música, língua. O que se pratica pede *3ala*.",
+    [["Treino três vezes por semana.", "بتمرن تلات مرات في الأسبوع.", "batmarran talat marrat fel osbo3."], ["Tenho que praticar violão.", "لازم أتمرن على الجيتار.", "lazem atmarran 3al gitar."]]);
+  v("corrigir", "ص ح ح", "صحح", "sa77a7", { pres: ["صحح", "sa77a7"], v: "" }, ["مصحح", "mesa77a7", "mesa77a7a", "que corrigiu"], "Da mesma raiz: *sa77* (certo).",
+    [["O professor corrigiu a prova.", "المدرس صحح الامتحان.", "elmodarres sa77a7 elemte7an."], ["Me corrige, por favor. (a uma mulher)", "صححيلي من فضلك.", "sa77a7ili men fadlek."]]);
+  v("passar (em prova), ter sucesso", "ن ج ح", "نجح", "nege7", { pres: ["نجح", "nga7"] }, ["ناجح", "nage7", "nag7a", "aprovado, bem-sucedido"], "Em que se passou pede *fi*.",
+    [["Passei na prova!", "نجحت في الامتحان!", "nege7t fel emte7an!"], ["Minha filha vai ter sucesso.", "بنتي هتنجح.", "benti hatenga7."]]);
+  v("acreditar", "ص د ق", "صدق", "sadda2", { pres: ["صدق", "sadda2"], v: "" }, ["مصدق", "mesadda2", "mesadda2a", "que acredita"], "«Não acredito!»: *mesh mesadda2!* (homem), *mesh mesadda2a!* (mulher).",
+    [["Não acreditei na notícia.", "ما صدقتش الخبر.", "masadda2tesh el5abar."], ["Tu me acreditas? (a um homem)", "إنتَ مصدقني؟", "enta mesadda2ni?"]]);
+  v("concordar", "و ف ق", "وافق", "wafe2", { tres: 1, pres: ["وافق", "wafe2"], v: "" }, ["موافق", "mewafe2", "mewaf2a", "de acordo"], "Com que se concorda pede *3ala*. «De acordo!» é só *mewafe2!*",
+    [["O chefe concordou com as férias.", "المدير وافق على الأجازة.", "elmodir wafe2 3al agaza."], ["Estou de acordo. (mulher)", "أنا موافقة.", "ana mewaf2a."]]);
+  v("notar, perceber", "ل ح ظ", "لاحظ", "la7ez", { tres: 1, pres: ["لاحظ", "la7ez"], v: "" }, ["ملاحظ", "mela7ez", "mela7za", "percebendo"], "«Perceber que…» é *la7ez enn…*",
+    [["Percebi que ela está cansada.", "لاحظت إنها تعبانة.", "la7ezt ennaha ta3bana."], ["Ele não notou nada.", "هو ما لاحظش حاجة.", "howwa mala7ezsh 7aga."]]);
 
   G = "Querer e sentir";
   v("querer", "ع و ز", "عاز", "3az", { p1: ["عز", "3oz"], pres: ["عوز", "3uz"], v: "", semImp: 1 }, ["عايز", "3ayez", "3ayza", "querendo, que quer"], "No presente usa o particípio: *ana 3ayez* (homem), *ana 3ayza* (mulher). «Eu queria»: *kont 3ayez*.",
@@ -156,6 +232,18 @@
     [["Estou cansado hoje. (homem)", "أنا تعبان النهارده.", "ana ta3ban ennaharda."], ["Meu pai se cansa rápido.", "أبويا بيتعب بسرعة.", "abuya beyet3ab besor3a."]]);
   v("sentir", "ح س س", "حس", "7ass", { pres: ["حس", "7ess"], v: "", semImp: 1 }, ["حاسس", "7ases", "7assa", "sentindo"], "Sentir algo pede *be*. Sentindo agora: *7ases*.",
     [["Estou sentindo frio. (homem)", "حاسس ببرد.", "7ases be bard."], ["Senti que tu estavas chateado. (a um homem)", "حسيت إنك زعلان.", "7asseit ennak za3lan."]]);
+  v("preferir", "ف ض ل", "فضل", "faddal", { pres: ["فضل", "faddal"], v: "" }, ["مفضل", "mefaddal", "mefaddala", "que prefere (pouco usado)"], "«Prefiro A a B»: *bafaddal A 3an B*.",
+    [["Prefiro o chá ao café.", "بفضل الشاي عن القهوة.", "bafaddal eshshay 3an el2ahwa."], ["Que cor tu preferes? (a uma mulher)", "بتفضلي لون إيه؟", "betfaddali lon eih?"]]);
+  v("agradar", "ع ج ب", "عجب", "3agab", { pres: ["عجب", "3geb"], semImp: 1 }, ["عاجب", "3ageb", "3agba", "que está agradando"], "O sujeito é a coisa: *elfilm 3agabni* (gostei do filme, «o filme me agradou»). É o jeito mais natural de dizer «gostei».",
+    [["Gostei muito do restaurante.", "المطعم عجبني أوي.", "elmat3am 3agabni awi."], ["Gostaste da bolsa? (a uma mulher)", "الشنطة عجبتك؟", "esshanta 3agabetek?"]]);
+  v("desejar, esperar que", "م ن ي", "اتمنى", "etmanna", { pres: ["تمنى", "tmanna"] }, ["متمني", "metmanni", "metmanneyya", "que deseja (pouco usado)"], "Muito usado sem *b-*: *atmanna*… (espero que…).",
+    [["Espero te ver em breve. (a um homem)", "أتمنى أشوفك قريب.", "atmanna ashufak 2orayyeb."], ["Desejo uma casa no mar.", "بتمنى بيت على البحر.", "batmanna bet 3al ba7r."]]);
+  v("interessar-se, cuidar", "ه م م", "اهتم", "ehtamm", { pres: ["هتم", "htamm"] }, ["مهتم", "mohtamm", "mohtamma", "interessado"], "O assunto ou a pessoa pede *be*.",
+    [["Tenho interesse por história. (homem)", "أنا مهتم بالتاريخ.", "ana mohtamm bettari5."], ["Ela cuida muito da família.", "هي بتهتم بالعيلة أوي.", "heyya betehtamm bel 3eila awi."]]);
+  v("ter fome", "ج و ع", "جاع", "ga3", { p1: ["جع", "go3"], pres: ["جوع", "gu3"], v: "", semImp: 1 }, ["جعان", "ga3an", "ga3ana", "com fome"], "Agora mesmo: *ana ga3an* (homem), *ana ga3ana* (mulher).",
+    [["Estou com muita fome. (mulher)", "أنا جعانة أوي.", "ana ga3ana awi."], ["Fico com fome às dez da manhã.", "بجوع الساعة عشرة الصبح.", "bagu3 essa3a 3ashara essob7."]]);
+  v("doer", "و ج ع", "وجع", "waga3", { pres: ["وجع", "wga3"], semImp: 1 }, ["واجع", "wage3", "wag3a", "doendo"], "O sujeito é a parte do corpo, e a pessoa vem colada: *rasi betewga3ni* (minha cabeça dói).",
+    [["Minha cabeça está doendo.", "راسي بتوجعني.", "rasi betewga3ni."], ["O que te dói? (a um homem)", "إيه اللي بيوجعك؟", "eih elli beyewga3ak?"]]);
 
   G = "Trabalho e compras";
   v("trabalhar", "ش غ ل", "اشتغل", "eshta8al", { pres: ["شتغل", "shta8al"] }, ["شغال", "sha88al", "sha88ala", "trabalhando; funcionando"], "A profissão vem direto: *bashta8al doktor*. Para máquinas, é «funcionar».",
@@ -192,6 +280,32 @@
     [["Terminei o trabalho.", "خلصت الشغل.", "5allast eshsho8l."], ["Quando tu terminas? (a uma mulher)", "هتخلصي إمتى؟", "hat5allasi emta?"]]);
   v("acontecer", "ح ص ل", "حصل", "7asal", { pres: ["حصل", "7sal"], semImp: 1 }, ["حاصل", "7asel", "7asla", "acontecendo"], "Na prática só se usa nas formas «ele» e «ela».",
     [["O que aconteceu?", "إيه اللي حصل؟", "eih elli 7asal?"], ["Não aconteceu nada.", "ما حصلش حاجة.", "ma7asalsh 7aga."]]);
+  v("mandar, enviar", "ب ع ت", "بعت", "ba3at", { pres: ["بعت", "b3at"] }, ["باعت", "ba3et", "ba3ta", "que mandou"], "Mandar a alguém pede *le*: *eb3atli* (me manda).",
+    [["Me manda a foto. (a uma mulher)", "ابعتيلي الصورة.", "eb3atili essura."], ["Ele mandou uma mensagem para mim.", "هو بعتلي رسالة.", "howwa ba3atli resala."]]);
+  v("receber", "س ل م", "استلم", "estalam", { pres: ["ستلم", "stelem"], s2: "stelm" }, ["مستلم", "mestelem", "mestelma", "que recebeu"], "Encomenda, salário, documento.",
+    [["Recebi o salário hoje.", "استلمت المرتب النهارده.", "estalamt elmorattab ennaharda."], ["Quando vais receber a bolsa? (a um homem)", "هتستلم الشنطة إمتى؟", "hatestelem esshanta emta?"]]);
+  v("mudar, trocar", "غ ي ر", "غير", "8ayyar", { pres: ["غير", "8ayyar"], v: "" }, ["مغير", "me8ayyar", "me8ayyara", "que trocou"], "Mudar alguma coisa: roupa, dinheiro, ideia, horário.",
+    [["Posso trocar esta camisa?", "ممكن أغير القميص ده؟", "momken a8ayyar el2amis da?"], ["Mudei de ideia.", "غيرت رأيي.", "8ayyart ra2yi."]]);
+  v("carregar, levantar", "ش ي ل", "شال", "shal", { p1: ["شل", "shel"], pres: ["شيل", "shil"], v: "" }, ["شايل", "shayel", "shayla", "carregando"], "Carregar peso ou criança; também tirar algo do lugar.",
+    [["Carrega esta bolsa, por favor. (a um homem)", "شيل الشنطة دي من فضلك.", "shil esshanta di men fadlak."], ["Ela está carregando o bebê.", "هي شايلة البيبي.", "heyya shayla elbebi."]]);
+  v("ganhar", "ك س ب", "كسب", "keseb", { pres: ["كسب", "ksab"] }, ["كسبان", "kasban", "kasbana", "ganhando, vencedor"], "Ganhar dinheiro ou um jogo.",
+    [["Ganhamos o jogo!", "كسبنا الماتش!", "kesebna elmatch!"], ["Ele ganha bem.", "هو بيكسب كويس.", "howwa beyeksab kwayyes."]]);
+  v("perder (jogo, dinheiro)", "خ س ر", "خسر", "5eser", { pres: ["خسر", "5sar"] }, ["خسران", "5asran", "5asrana", "perdendo"], "O contrário de *keseb*. Perder um objeto é *dayya3*.",
+    [["Perdemos ontem.", "خسرنا امبارح.", "5eserna embare7."], ["A empresa perdeu muito dinheiro.", "الشركة خسرت فلوس كتير.", "eshsherka 5esret felus ketir."]]);
+  v("gastar", "ص ر ف", "صرف", "saraf", { pres: ["صرف", "sref"] }, ["صارف", "saref", "sarfa", "que gastou"], "Gastar dinheiro. Em que se gasta pede *3ala*.",
+    [["Gastei cem libras hoje.", "صرفت ميت جنيه النهارده.", "saraft meet geneih ennaharda."], ["Meu filho gasta muito com livros.", "ابني بيصرف كتير على الكتب.", "ebni beyesref ketir 3al kotob."]]);
+  v("economizar", "و ف ر", "وفر", "waffar", { pres: ["وفر", "waffar"], v: "" }, ["موفر", "mewaffar", "mewaffara", "que economizou"], "Tempo ou dinheiro. Também se usa *7awwesh* (juntar dinheiro).",
+    [["Estou economizando para viajar.", "بوفر عشان أسافر.", "bawaffar 3ashan asafer."], ["O metrô economiza tempo.", "المترو بيوفر وقت.", "elmetro beywaffar wa2t."]]);
+  v("emprestar", "س ل ف", "سلف", "sallef", { pres: ["سلف", "sallef"], v: "" }, ["مسلف", "mesallef", "mesallefa", "que emprestou"], "A pessoa vem colada: *sallefni* (me empresta).",
+    [["Me empresta cinquenta libras? (a um homem)", "ممكن تسلفني خمسين جنيه؟", "momken tesallefni 5amsin geneih?"], ["Emprestei o carro ao meu irmão.", "سلفت أخويا العربية.", "salleft a5uya el3arabeyya."]]);
+  v("alugar", "ء ج ر", "أجر", "2aggar", { pres: ["أجر", "2aggar"], v: "" }, ["مأجر", "me2aggar", "me2aggara", "que alugou"], "Da mesma raiz: *egar* (aluguel).",
+    [["Alugamos um apartamento pequeno.", "أجرنا شقة صغيرة.", "2aggarna sha22a so8ayyara."], ["Quero alugar um carro. (homem)", "عايز أأجر عربية.", "3ayez a2aggar 3arabeyya."]]);
+  v("construir", "ب ن ي", "بنى", "bana", { pres: ["بني", "bni"] }, ["باني", "bani", "banya", "que construiu"], "Da mesma raiz: *mabna* (prédio).",
+    [["Meu avô construiu esta casa.", "جدي بنى البيت ده.", "geddi bana elbet da."], ["Vão construir um hospital novo.", "هيبنوا مستشفى جديد.", "hayebnu mostashfa gedid."]]);
+  v("continuar, completar", "ك م ل", "كمل", "kammel", { pres: ["كمل", "kammel"], v: "" }, ["مكمل", "mekammel", "mekammela", "continuando"], "Seguir com o que já começou.",
+    [["Continua, por favor. (a uma mulher)", "كملي من فضلك.", "kammeli men fadlek."], ["Vou continuar amanhã.", "هكمل بكرة.", "hakammel bokra."]]);
+  v("parar de, largar (hábito)", "ب ط ل", "بطل", "battal", { pres: ["بطل", "battal"], v: "" }, ["مبطل", "mebattal", "mebattala", "que largou"], "Vem direto com o hábito ou com um verbo sem *b-*. Parar no lugar é *we2ef*.",
+    [["Parei de fumar.", "بطلت تدخين.", "battalt tad5in."], ["Para de chorar! (a um homem)", "بطل عياط!", "battal 3eyat!"]]);
 
   G = "Pessoas e lazer";
   v("ver", "ش و ف", "شاف", "shaf", { p1: ["شف", "shof"], pres: ["شوف", "shuf"], v: "" }, ["شايف", "shayef", "shayfa", "vendo"], "Vendo agora: *shayef*. Serve também para filmes e para encontrar alguém.",
@@ -220,6 +334,32 @@
     [["Meu avô reza na mesquita.", "جدي بيصلي في الجامع.", "geddi beysalli fel game3."], ["Vamos rezar ao meio-dia.", "هنصلي الضهر.", "hansalli eddohr."]]);
   v("ser, estar (passado e futuro)", "ك و ن", "كان", "kan", { p1: ["كن", "kon"], pres: ["كون", "kun"], v: "", semImp: 1 }, null, "Hoje não se diz o verbo: *ana ta3ban* (estou cansado). *Beykun* é só para costume. Com *3and-*, o passado faz «tinha»: *kan 3andi*.",
     [["Eu estava em casa ontem.", "كنت في البيت امبارح.", "kont fel bet embare7."], ["Ela vai estar aqui amanhã.", "هي هتكون هنا بكرة.", "heyya hatkun hena bokra."], ["O filme não foi bom.", "الفيلم ما كانش كويس.", "elfilm makansh kwayyes."]]);
+  v("visitar", "ز و ر", "زار", "zar", { p1: ["زر", "zor"], pres: ["زور", "zur"], v: "" }, ["زاير", "zayer", "zayra", "que visitou (pouco usado)"], "Pessoa ou lugar, direto. Da mesma raiz: *zeyara* (visita).",
+    [["Visito meus avós na sexta-feira.", "بزور جدي وجدتي يوم الجمعة.", "bazur geddi w geddeti yom eggom3a."], ["Visitamos as pirâmides.", "زرنا الهرم.", "zorna elharam."]]);
+  v("conhecer (pela primeira vez)", "ع ر ف", "اتعرف", "et3arraf", { pres: ["تعرف", "t3arraf"] }, ["متعرف", "met3arraf", "met3arrafa", "que conheceu (pouco usado)"], "Ser apresentado a alguém. Pede *3ala*. Já conhecer é *3aref*.",
+    [["Conheci a minha esposa no trabalho.", "اتعرفت على مراتي في الشغل.", "et3arraft 3ala merati fesh sho8l."], ["Quero conhecer gente nova. (mulher)", "عايزة أتعرف على ناس جديدة.", "3ayza at3arraf 3ala nas gedida."]]);
+  v("encontrar-se", "ق ب ل", "اتقابل", "et2abel", { tres: 1, pres: ["تقابل", "t2abel"] }, null, "Uns com os outros, por isso quase sempre no plural. Encontrar alguém é *2abel*.",
+    [["Onde nos encontramos?", "هنتقابل فين؟", "hanet2abel fein?"], ["Eles se encontraram no café.", "هم اتقابلوا في القهوة.", "homma et2ablu fel 2ahwa."]]);
+  v("passear", "ف س ح", "اتفسح", "etfassa7", { pres: ["تفسح", "tfassa7"] }, ["متفسح", "metfassa7", "metfassa7a", "que passeou (pouco usado)"], "Sair por prazer. Da mesma raiz: *fos7a* (passeio).",
+    [["Passeamos no centro ontem.", "اتفسحنا في وسط البلد امبارح.", "etfassa7na fi west elbalad embare7."], ["As crianças querem passear.", "الأولاد عايزين يتفسحوا.", "elawlad 3ayzin yetfassa7u."]]);
+  v("fotografar", "ص و ر", "صور", "sawwar", { pres: ["صور", "sawwar"], v: "" }, ["مصور", "mesawwar", "mesawwara", "que fotografou"], "Da mesma raiz: *sura* (foto).",
+    [["Podes tirar uma foto nossa? (a um homem)", "ممكن تصورنا؟", "momken tesawwarna?"], ["Fotografei o mercado.", "صورت السوق.", "sawwart essu2."]]);
+  v("festejar", "ح ف ل", "احتفل", "e7tafal", { pres: ["حتفل", "7tefel"], s2: "7tefl" }, ["محتفل", "me7tefel", "me7tefla", "festejando (pouco usado)"], "O motivo da festa pede *be*. Da mesma raiz: *7afla* (festa).",
+    [["Vamos festejar o aniversário da minha filha.", "هنحتفل بعيد ميلاد بنتي.", "hane7tefel be 3id milad benti."], ["Eles festejaram até as duas.", "احتفلوا لحد الساعة اتنين.", "e7tafalu le7add essa3a etnein."]]);
+  v("abraçar", "ح ض ن", "حضن", "7adan", { pres: ["حضن", "7don"], v: "o" }, ["حاضن", "7aden", "7adna", "abraçando"], "A pessoa vem direto. Da mesma raiz: *7odn* (abraço).",
+    [["Ela abraçou o filho.", "هي حضنت ابنها.", "heyya 7adanet ebnaha."], ["Abraça a tua avó. (a um homem)", "احضن جدتك.", "o7don geddetak."]]);
+  v("beijar", "ب و س", "باس", "bas", { p1: ["بس", "bos"], pres: ["بوس", "bus"], v: "" }, ["بايس", "bayes", "baysa", "que beijou (pouco usado)"], "A pessoa vem direto. Da mesma raiz: *bosa* (beijo).",
+    [["O menino beijou a mãe.", "الولد باس مامته.", "elwalad bas mamto."], ["Beijo os meus filhos antes de dormir.", "ببوس ولادي قبل النوم.", "babus weladi 2abl ennom."]]);
+  v("brigar", "خ ن ق", "اتخانق", "et5ane2", { tres: 1, pres: ["تخانق", "t5ane2"] }, ["متخانق", "met5ane2", "met5an2a", "brigado"], "Com quem se briga pede *ma3a*.",
+    [["Briguei com o meu irmão.", "اتخانقت مع أخويا.", "et5ane2t ma3a a5uya."], ["Eles brigam todo dia.", "بيتخانقوا كل يوم.", "beyet5an2u kol yom."]]);
+  v("nascer", "و ل د", "اتولد", "etwalad", { pres: ["تولد", "tweled"], s2: "tweld", semImp: 1 }, ["مولود", "mawlud", "mawluda", "nascido"], "Para dizer onde ou quando nasceste, usa o passado ou *mawlud*.",
+    [["Nasci no Brasil.", "اتولدت في البرازيل.", "etwaladt fel barazil."], ["Minha filha nasceu em março.", "بنتي اتولدت في مارس.", "benti etwaladet fi mares."]]);
+  v("crescer, envelhecer", "ك ب ر", "كبر", "keber", { pres: ["كبر", "kbar"], semImp: 1 }, null, "Da mesma raiz: *kebir* (grande, velho).",
+    [["Meu filho cresceu muito.", "ابني كبر أوي.", "ebni keber awi."], ["As crianças crescem rápido.", "الأولاد بيكبروا بسرعة.", "elawlad beyekbaru besor3a."]]);
+  v("tornar-se, ficar", "ب ق ي", "بقى", "ba2a", { pres: ["بقى", "b2a"], semImp: 1 }, null, "Mudança de estado. No futuro, *hayeb2a* faz o papel de «vai ser». *Ba2a* solto na frase é só ênfase: *yalla ba2a!*",
+    [["Minha irmã virou médica.", "أختي بقت دكتورة.", "o5ti ba2et doktora."], ["O tempo vai ficar frio.", "الجو هيبقى برد.", "eggaw hayeb2a bard."]]);
+  v("morrer", "م و ت", "مات", "mat", { p1: ["مت", "mot"], pres: ["موت", "mut"], v: "", semImp: 1 }, ["ميت", "mayyet", "mayyeta", "morto"], "Em sentido figurado: *hamut men eddo7k* (vou morrer de rir).",
+    [["O avô dele morreu no ano passado.", "جده مات السنة اللي فاتت.", "geddo mat essana elli fatet."], ["Adoro chocolate! (ao pé da letra, «morro por»)", "بموت في الشوكولاتة!", "bamut fesh shokolata!"]]);
 
   /* ---------- conjugação ---------- */
   var PESSOAS = [["eu", "أنا", "ana"], ["tu (homem)", "إنتَ", "enta"], ["tu (mulher)", "إنتي", "enti"], ["ele", "هو", "howwa"], ["ela", "هي", "heyya"], ["nós", "إحنا", "e7na"], ["vocês", "إنتو", "ento"], ["eles, elas", "هم", "homma"]];

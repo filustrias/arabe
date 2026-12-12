@@ -1,4 +1,4 @@
-# 100 verbos {.unnumbered}
+# 170 verbos {.unnumbered}
 
 Escolhe um verbo para ver a raiz, a conjugação, o particípio e frases de exemplo. No franco: *3* = <span dir="rtl">ع</span>, *7* = <span dir="rtl">ح</span>, *5* = <span dir="rtl">خ</span>, *8* = <span dir="rtl">غ</span>, *2* = <span dir="rtl">ء</span> ou <span dir="rtl">ق</span>.
 
@@ -60,7 +60,7 @@ Escolhe um verbo para ver a raiz, a conjugação, o particípio e frases de exem
 </div>
 <noscript><p>Esta página precisa de JavaScript para mostrar os verbos.</p></noscript>
 
-<script src="verbos.js?v=29fa9fc7"></script>
+<script src="verbos.js?v=b58e1801"></script>
 <script>
 (function () {
   var V = window.Verbos, lista = document.getElementById("vb-lista"), painel = document.getElementById("vb-painel");
