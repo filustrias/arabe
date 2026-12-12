@@ -1,286 +1,105 @@
-# The Daily Routine {.unnumbered}
+# Rotina diária {.unnumbered}
 
-```{=html}
-<style>
-main { text-align: right; }
-details.frase { margin: 0.3em 0 0.9em 0; }
-details.frase > summary { cursor: pointer; list-style: none; font-size: 1.45em; line-height: 1.7; }
-details.frase > summary::-webkit-details-marker { display: none; }
-details.frase > summary::after { content: " ▾"; font-size: 0.5em; opacity: 0.45; }
-details.frase[open] > summary::after { content: " ▴"; }
-.fr { display: block; font-size: 0.85em; font-style: italic; margin-top: 0.25em; }
-.en { display: block; font-size: 0.85em; font-style: italic; opacity: 0.75; }
-.rotulo { font-weight: 600; display: block; margin-top: 0.6em; }
-details.ans { margin: 0.2em 0 1em 0; }
-details.ans > summary { cursor: pointer; list-style: none; font-size: 0.95em; font-weight: 600; opacity: 0.6; }
-details.ans > summary::-webkit-details-marker { display: none; }
-details.ans > summary::after { content: " ▾"; opacity: 0.45; }
-details.ans[open] > summary::after { content: " ▴"; }
-.ans .ar { display: block; font-size: 1.3em; line-height: 1.6; }
-.ans .fr { display: block; font-size: 0.85em; font-style: italic; }
-.ans .en { display: block; font-size: 0.85em; font-style: italic; opacity: 0.75; }
-</style>
-```
+Contar o seu dia, do acordar ao dormir. Para todas as pessoas e tempos, veja [100 verbos](Everyday_Verbs.qmd); para as horas, [Horas e tempo](horas_e_tempo.qmd). No franco: *3* = <span dir="rtl">ع</span>, *7* = <span dir="rtl">ح</span>, *5* = <span dir="rtl">خ</span>, *8* = <span dir="rtl">غ</span>, *2* = <span dir="rtl">ء</span> ou <span dir="rtl">ق</span>.
 
-This chapter walks through a day: **to wake up** (صحى — se7i), **to sleep** (نام — nam), the meals in between, and how to put a time on all of it. Tap any sentence to reveal its franco and English.
+## O meu dia
 
-## To wake up — صحى — se7i
+| Português | Árabe | Franco |
+|:--|--:|:--|
+| Acordo às seis. | <span dir="rtl">بصحى الساعة ستة.</span> | bas7a essa3a setta. |
+| Tomo banho e me visto. | <span dir="rtl">بستحمى وبلبس.</span> | basta7amma w balbes. |
+| Tomo café da manhã às sete. | <span dir="rtl">بفطر الساعة سبعة.</span> | baftar essa3a sab3a. |
+| Saio de casa às sete e meia. | <span dir="rtl">بخرج من البيت الساعة سبعة ونص.</span> | ba5rog men elbet essa3a sab3a w noss. |
+| Vou para o trabalho de metrô. | <span dir="rtl">بروح الشغل بالمترو.</span> | baru7 eshsho8l bel metro. |
+| Almoço às três. | <span dir="rtl">بتغدى الساعة تلاتة.</span> | bat8adda essa3a talata. |
+| Volto para casa às seis. | <span dir="rtl">برجع البيت الساعة ستة.</span> | barga3 elbet essa3a setta. |
+| Janto com a minha família. | <span dir="rtl">بتعشى مع عيلتي.</span> | bat3ashsha ma3a 3elti. |
+| Estudo árabe meia hora. | <span dir="rtl">بذاكر عربي نص ساعة.</span> | bazaker 3arabi noss sa3a. |
+| Durmo às dez e meia. | <span dir="rtl">بنام الساعة عشرة ونص.</span> | banam essa3a 3ashara w noss. |
 
-Final-weak verb. Future: ها + stem (*ana has7a*); past: *ana se7eet, huwwa se7i*.
+## As refeições
 
-| Pronoun | Present |
-|---|---|
-| أنا - ana | بصحى - bas7a |
-| إنت - inta | بتصحى - bits7a |
-| إنتِ - inti | بتصحي - bits7i |
-| هو - huwwa | بيصحى - biys7a |
-| هي - hiyya | بتصحى - bits7a |
-| إحنا - e7na | بنصحى - bins7a |
-| إنتو - intu | بتصحوا - bits7u |
-| هم - humma | بيصحوا - biys7u |
+| Refeição | Árabe | Franco | Verbo (eu) | Árabe | Franco |
+|:--|--:|:--|:--|--:|:--|
+| café da manhã | <span dir="rtl">فطار</span> | fetar | tomo café | <span dir="rtl">بفطر</span> | baftar |
+| almoço | <span dir="rtl">غدا</span> | 8ada | almoço | <span dir="rtl">بتغدى</span> | bat8adda |
+| jantar | <span dir="rtl">عشا</span> | 3asha | janto | <span dir="rtl">بتعشى</span> | bat3ashsha |
 
-## To sleep — نام — nam
+No Egito o almoço costuma ser a refeição principal e sai tarde, entre três e cinco da tarde.
 
-Hollow verb (like راح). Future: ها + stem (*ana hanam*); past: *ana nemt, huwwa nam*.
+## Perguntar pelo dia do outro
 
-| Pronoun | Present |
-|---|---|
-| أنا - ana | بنام - banam |
-| إنت - inta | بتنام - bitnam |
-| إنتِ - inti | بتنامي - bitnami |
-| هو - huwwa | بينام - biynam |
-| هي - hiyya | بتنام - bitnam |
-| إحنا - e7na | بننام - binnam |
-| إنتو - intu | بتناموا - bitnamu |
-| هم - humma | بيناموا - biynamu |
+| Português | A um homem | Franco | A uma mulher | Franco |
+|:--|--:|:--|--:|:--|
+| **A que horas você acorda?** | <span dir="rtl">بتصحى الساعة كام؟</span> | betes7a essa3a kam? | <span dir="rtl">بتصحي الساعة كام؟</span> | betes7i essa3a kam? |
+| **Quando você toma café?** | <span dir="rtl">بتفطر إمتى؟</span> | beteftar emta? | <span dir="rtl">بتفطري إمتى؟</span> | beteftari emta? |
+| **O que você come de manhã?** | <span dir="rtl">بتاكل إيه الصبح؟</span> | betakol eih essob7? | <span dir="rtl">بتاكلي إيه الصبح؟</span> | betakli eih essob7? |
+| **Quando você volta para casa?** | <span dir="rtl">بترجع البيت إمتى؟</span> | beterga3 elbet emta? | <span dir="rtl">بترجعي البيت إمتى؟</span> | beterga3i elbet emta? |
+| **Você dorme cedo?** | <span dir="rtl">بتنام بدري؟</span> | betnam badri? | <span dir="rtl">بتنامي بدري؟</span> | betnami badri? |
+| **O que você faz à noite?** | <span dir="rtl">بتعمل إيه بالليل؟</span> | bete3mel eih belleil? | <span dir="rtl">بتعملي إيه بالليل؟</span> | bete3meli eih belleil? |
 
-## The meals
+## Primeiro, depois, antes
 
-Each meal has its own verb. Here are the everyday "I" forms.
+| Português | Árabe | Franco |
+|:--|--:|:--|
+| primeiro | <span dir="rtl">الأول</span> | elawwel |
+| depois disso | <span dir="rtl">بعد كده</span> | ba3d keda |
+| no fim | <span dir="rtl">في الآخر</span> | fel a5er |
+| antes de dormir | <span dir="rtl">قبل ما أنام</span> | 2abl ma anam |
+| depois de comer | <span dir="rtl">بعد ما آكل</span> | ba3d ma akol |
 
-| Verb | I (أنا) - franco | English |
-|---|---|---|
-| فطر | بفطر - baftar | to have breakfast |
-| اتغدى | بتغدى - bat8adda | to have lunch |
-| اتعشى | بتعشى - bat3ashsha | to have dinner |
+Com verbo, use *2abl **ma*** e *ba3d **ma***, e o verbo vem **sem o *b-***.
 
-And the nouns:
+| Português | Árabe | Franco |
+|:--|--:|:--|
+| Primeiro tomo um café, depois tomo banho. | <span dir="rtl">الأول بشرب قهوة، وبعد كده بستحمى.</span> | elawwel bashrab 2ahwa, w ba3d keda basta7amma. |
+| Leio um pouco antes de dormir. | <span dir="rtl">بقرا شوية قبل ما أنام.</span> | ba2ra shwayya 2abl ma anam. |
+| Depois de voltar para casa, eu descanso. | <span dir="rtl">بعد ما أرجع البيت، برتاح.</span> | ba3d ma arga3 elbet, barta7. |
 
-| Arabic - franco | English |
-|---|---|
-| فطار - fetar | breakfast |
-| غدا - 8ada | lunch |
-| عشا - 3asha | dinner |
+## O dia da família
 
-## Telling the time
+| Português | Árabe | Franco |
+|:--|--:|:--|
+| Minha esposa acorda antes de mim. | <span dir="rtl">مراتي بتصحى قبلي.</span> | merati betes7a 2abli. |
+| Nosso filho vai para a escola às oito. | <span dir="rtl">ابننا بيروح المدرسة الساعة تمانية.</span> | ebnena beyru7 elmadrasa essa3a tamanya. |
+| Minha filha dorme às nove. | <span dir="rtl">بنتي بتنام الساعة تسعة.</span> | benti betnam essa3a tes3a. |
+| Meu pai bebe dois cafés de manhã. | <span dir="rtl">أبويا بيشرب اتنين قهوة الصبح.</span> | abuya beyeshrab etnein 2ahwa essob7. |
+| Na sexta, acordamos tarde. | <span dir="rtl">يوم الجمعة بنصحى متأخر.</span> | yom eggom3a benes7a met2a5ar. |
+| No fim de semana, visitamos a minha avó. | <span dir="rtl">في الويك إند بنزور جدتي.</span> | fel weekend benzur geddeti. |
+| Hoje acordei tarde. | <span dir="rtl">النهارده صحيت متأخر.</span> | ennaharda se7it met2a5ar. |
 
-Ask **الساعة كام؟ (el-sa3a kam?)** "what time is it?". Answer with **الساعة (el-sa3a)** + the hour. To say "at six", it's the same: *el-sa3a setta*.
+## Conversa: o dia da Hind
 
-| Arabic - franco | Hour |
-|---|---|
-| واحدة - wa7da | 1 |
-| اتنين - etneen | 2 |
-| تلاتة - talata | 3 |
-| أربعة - arba3a | 4 |
-| خمسة - 5amsa | 5 |
-| ستة - setta | 6 |
-| سبعة - sab3a | 7 |
-| تمانية - tamanya | 8 |
-| تسعة - tes3a | 9 |
-| عشرة - 3ashara | 10 |
-| حداشر - 7edashar | 11 |
-| اتناشر - etnashar | 12 |
+| Português | Árabe | Franco |
+|:--|--:|:--|
+| **Mostafa:** A que horas você acorda? | <span dir="rtl">بتصحي الساعة كام؟</span> | betes7i essa3a kam? |
+| **Hind:** Acordo às seis. | <span dir="rtl">بصحى الساعة ستة.</span> | bas7a essa3a setta. |
+| **Mostafa:** E quando toma café da manhã? | <span dir="rtl">وبتفطري إمتى؟</span> | w beteftari emta? |
+| **Hind:** Tomo café às sete e vou para o trabalho. | <span dir="rtl">بفطر الساعة سبعة، وبروح الشغل.</span> | baftar essa3a sab3a, w baru7 eshsho8l. |
+| **Mostafa:** E dorme cedo? | <span dir="rtl">وبتنامي بدري؟</span> | w betnami badri? |
+| **Hind:** Não, durmo à meia-noite. | <span dir="rtl">لأ، بنام الساعة اتناشر.</span> | la2, banam essa3a etnashar. |
 
-For the parts of the hour: **و نص (w noss)** "half past", **و ربع (w rob3)** "quarter past", **إلا ربع (ella rob3)** "quarter to". So *el-sa3a setta w noss* = "half past six".
+## Pratique
 
-## Examples
+Diga em árabe antes de abrir as respostas.
 
-<details class="frase">
-<summary>بصحى الساعة ستة</summary>
-<span class="fr">bas7a el-sa3a setta</span>
-<span class="en">I wake up at six</span>
-</details>
+1. Acordo cedo todo dia.
+2. A que horas você almoça? (a uma mulher)
+3. Meu marido volta às sete.
+4. Bebo chá depois do jantar.
+5. Estudo antes de dormir.
+6. Meus filhos não dormem cedo.
 
-<details class="frase">
-<summary>بفطر الساعة سبعة</summary>
-<span class="fr">baftar el-sa3a sab3a</span>
-<span class="en">I have breakfast at seven</span>
-</details>
+<details>
+<summary>Ver respostas</summary>
 
-<details class="frase">
-<summary>بتغدى الساعة تلاتة</summary>
-<span class="fr">bat8adda el-sa3a talata</span>
-<span class="en">I have lunch at three</span>
-</details>
+| | Árabe | Franco |
+|:--|--:|:--|
+| 1 | <span dir="rtl">بصحى بدري كل يوم.</span> | bas7a badri kol yom. |
+| 2 | <span dir="rtl">بتتغدي الساعة كام؟</span> | betet8addi essa3a kam? |
+| 3 | <span dir="rtl">جوزي بيرجع الساعة سبعة.</span> | gozi beyerga3 essa3a sab3a. |
+| 4 | <span dir="rtl">بشرب شاي بعد العشا.</span> | bashrab shay ba3d el3asha. |
+| 5 | <span dir="rtl">بذاكر قبل ما أنام.</span> | bazaker 2abl ma anam. |
+| 6 | <span dir="rtl">أولادي ما بيناموش بدري.</span> | awladi mabeynamush badri. |
 
-<details class="frase">
-<summary>بنام الساعة عشرة ونص</summary>
-<span class="fr">banam el-sa3a 3ashara w noss</span>
-<span class="en">I go to sleep at half past ten</span>
-</details>
-
-<details class="frase">
-<summary>بصحى بدري كل يوم</summary>
-<span class="fr">bas7a badri kol yom</span>
-<span class="en">I wake up early every day</span>
-</details>
-
-## Dialogue: a day's schedule
-
-Mostafa asks Hind about her routine.
-
-<span class="rotulo">مصطفى — Mostafa</span>
-<details class="frase">
-<summary>بتصحى الساعة كام؟</summary>
-<span class="fr">bits7a el-sa3a kam?</span>
-<span class="en">What time do you wake up?</span>
-</details>
-
-<span class="rotulo">هند — Hind</span>
-<details class="frase">
-<summary>بصحى الساعة ستة</summary>
-<span class="fr">bas7a el-sa3a setta</span>
-<span class="en">I wake up at six</span>
-</details>
-
-<span class="rotulo">مصطفى — Mostafa</span>
-<details class="frase">
-<summary>وبتفطري إمتى؟</summary>
-<span class="fr">we bitiftari emta?</span>
-<span class="en">And when do you have breakfast?</span>
-</details>
-
-<span class="rotulo">هند — Hind</span>
-<details class="frase">
-<summary>بفطر الساعة سبعة، وبروح الشغل</summary>
-<span class="fr">baftar el-sa3a sab3a, we baroo7 el-sho8l</span>
-<span class="en">I have breakfast at seven and go to work</span>
-</details>
-
-<span class="rotulo">مصطفى — Mostafa</span>
-<details class="frase">
-<summary>وبتنامي بدري؟</summary>
-<span class="fr">we bitnami badri?</span>
-<span class="en">And do you sleep early?</span>
-</details>
-
-<span class="rotulo">هند — Hind</span>
-<details class="frase">
-<summary>لأ، بنام الساعة اتناشر</summary>
-<span class="fr">la2, banam el-sa3a etnashar</span>
-<span class="en">No, I sleep at twelve</span>
-</details>
-
-## Exercises
-
-Try each one out loud first, then tap **Show answer**.
-
-### Exercise 1 — Conjugate
-
-**1.** أنا + صحى *(present)*
-
-<details class="ans">
-<summary>Show answer</summary>
-<span class="ar">بصحى</span>
-<span class="fr">ana bas7a</span>
-</details>
-
-**2.** هو + نام *(present)*
-
-<details class="ans">
-<summary>Show answer</summary>
-<span class="ar">بينام</span>
-<span class="fr">huwwa biynam</span>
-</details>
-
-**3.** إنتِ + صحى *(present)*
-
-<details class="ans">
-<summary>Show answer</summary>
-<span class="ar">بتصحي</span>
-<span class="fr">inti bits7i</span>
-</details>
-
-**4.** إحنا + نام *(present)*
-
-<details class="ans">
-<summary>Show answer</summary>
-<span class="ar">بننام</span>
-<span class="fr">e7na binnam</span>
-</details>
-
-**5.** هم + صحى *(present)*
-
-<details class="ans">
-<summary>Show answer</summary>
-<span class="ar">بيصحوا</span>
-<span class="fr">humma biys7u</span>
-</details>
-
-**6.** أنا + نام *(present)*
-
-<details class="ans">
-<summary>Show answer</summary>
-<span class="ar">بنام</span>
-<span class="fr">ana banam</span>
-</details>
-
-### Exercise 2 — Translate into Arabic
-
-**1.** I wake up at six.
-
-<details class="ans">
-<summary>Show answer</summary>
-<span class="ar">بصحى الساعة ستة</span>
-<span class="fr">bas7a el-sa3a setta</span>
-</details>
-
-**2.** I have breakfast at seven.
-
-<details class="ans">
-<summary>Show answer</summary>
-<span class="ar">بفطر الساعة سبعة</span>
-<span class="fr">baftar el-sa3a sab3a</span>
-</details>
-
-**3.** What time do you (m.) wake up?
-
-<details class="ans">
-<summary>Show answer</summary>
-<span class="ar">بتصحى الساعة كام؟</span>
-<span class="fr">bits7a el-sa3a kam?</span>
-</details>
-
-**4.** I go to sleep at half past ten.
-
-<details class="ans">
-<summary>Show answer</summary>
-<span class="ar">بنام الساعة عشرة ونص</span>
-<span class="fr">banam el-sa3a 3ashara w noss</span>
-</details>
-
-### Exercise 3 — Match the meal verb
-
-**1.** to have breakfast
-
-<details class="ans">
-<summary>Show answer</summary>
-<span class="ar">بفطر</span>
-<span class="fr">baftar</span>
-</details>
-
-**2.** to have lunch
-
-<details class="ans">
-<summary>Show answer</summary>
-<span class="ar">بتغدى</span>
-<span class="fr">bat8adda</span>
-</details>
-
-**3.** to have dinner
-
-<details class="ans">
-<summary>Show answer</summary>
-<span class="ar">بتعشى</span>
-<span class="fr">bat3ashsha</span>
 </details>
