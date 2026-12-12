@@ -732,15 +732,16 @@ try { var d = document.documentElement, f = localStorage.getItem("leitura-fonte"
       <li><strong>Presente:</strong> <em>b-</em> na frente: <em>bakteb</em> (escrevo).</li>
       <li><strong>Passado:</strong> a terminação mostra a pessoa: <em>katabt</em> (escrevi).</li>
       <li><strong>Futuro:</strong> <em>h-</em> na frente: <em>hakteb</em> (vou escrever).</li>
-      <li><strong>Ter que…:</strong> o verbo sem <em>b-</em>: <em>lazem akteb</em> (tenho que escrever). A mesma forma serve depois de <em>3ayez</em> (quero) e <em>momken</em> (posso).</li>
+      <li><strong>Ter que:</strong> <em>lazem</em> e o verbo sem <em>b-</em>: <em>lazem akteb</em> (tenho que escrever).</li>
+      <li><strong>Poder:</strong> <em>momken</em> e o verbo sem <em>b-</em>: <em>momken akteb?</em> (posso escrever?). A mesma forma serve depois de <em>3ayez</em> (quero): <em>3ayez akteb</em>.</li>
       <li><strong>Imperativo:</strong> <em>ekteb!</em> (escreve!).</li>
-      <li><strong>Negativa:</strong> <em>ma…sh</em> em volta do verbo no presente, no passado e no imperativo; <em>mesh</em> antes do verbo no futuro e com <em>lazem</em>.</li>
+      <li><strong>Negativa:</strong> <em>ma…sh</em> em volta do verbo no presente, no passado e no imperativo; <em>mesh</em> antes do verbo no futuro, e antes de <em>lazem</em> e <em>momken</em>.</li>
     </ul>
   </div>
 </div>
 <noscript><p>Esta página precisa de JavaScript para mostrar os verbos.</p></noscript>
 
-<script src="verbos.js?v=97ac514d"></script>
+<script src="verbos.js?v=29fa9fc7"></script>
 <script>
 (function () {
   var V = window.Verbos, lista = document.getElementById("vb-lista"), painel = document.getElementById("vb-painel");
@@ -777,6 +778,10 @@ try { var d = document.documentElement, f = localStorage.getItem("leitura-fonte"
     if (!lista.children.length) lista.appendChild(el("p", { "class": "vb-vazio" }, "Nenhum verbo encontrado."));
   }
 
+  var NOTAS = {
+    lazem: "*Lazem* não muda; só o verbo muda com a pessoa. *Mesh lazem* quer dizer «não é preciso».",
+    momken: "*Momken* não muda. Serve para pedir licença, pedir um favor ou dizer que algo é possível. *Mesh momken* é «não é possível». Para «conseguir, ser capaz», usa-se *a2dar* (consigo) e *ma2darsh* (não consigo), também com o verbo sem *b-*."
+  };
   function conjugacao() {
     if (tempo === "imperativo" && atual.o.semImp) return '<p>Este verbo não se usa no imperativo.</p>';
     return tabela(["Pessoa", "Pronome", "Franco", "Verbo", "Franco"], V.pessoas.map(function (p, i) { return [p, i]; })
@@ -784,7 +789,7 @@ try { var d = document.documentElement, f = localStorage.getItem("leitura-fonte"
       .map(function (p) {
         var c = V.conjugar(atual, tempo, p[1], neg), m = function (s) { return s ? "<em>" + s + "</em>" : ""; };
         return [p[0][0], ar(p[0][1]), p[0][2], ar(c.ar), m(c.fr[0]) + c.fr[1] + m(c.fr[2])];
-      })) + '<p class="vb-nota">Em vermelho, o que muda com a pessoa, o tempo e a negação.</p>';
+      })) + '<p class="vb-nota">Em vermelho, o que muda com a pessoa, o tempo e a negação.</p>' + (NOTAS[tempo] ? '<p class="vb-nota">' + ital(NOTAS[tempo]) + "</p>" : "");
   }
 
   function preencher() {

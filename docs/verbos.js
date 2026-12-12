@@ -223,7 +223,7 @@
 
   /* ---------- conjugação ---------- */
   var PESSOAS = [["eu", "أنا", "ana"], ["tu (homem)", "إنتَ", "enta"], ["tu (mulher)", "إنتي", "enti"], ["ele", "هو", "howwa"], ["ela", "هي", "heyya"], ["nós", "إحنا", "e7na"], ["vocês", "إنتو", "ento"], ["eles, elas", "هم", "homma"]];
-  var TEMPOS = [["presente", "Presente"], ["passado", "Passado"], ["futuro", "Futuro"], ["lazem", "Ter que…"], ["imperativo", "Imperativo"]];
+  var TEMPOS = [["presente", "Presente"], ["passado", "Passado"], ["futuro", "Futuro"], ["lazem", "Ter que (lazem)"], ["momken", "Poder (momken)"], ["imperativo", "Imperativo"]];
   var QUEDA = /e((?:sh|[^aeiou]))$/;
 
   function semFim(s) { return s.replace(/[aiu]$/, ""); }
@@ -272,9 +272,9 @@
       if (o.imp) return { ar: o.imp[0] + sufAr, fr: ["", o.imp[1], suf] };
       return { ar: (p.v ? "ا" : "") + corpoAr, fr: [p.v, rad, suf] };
     }
-    if (tempo === "lazem") {
+    if (tempo === "lazem" || tempo === "momken") {
       var nu = i > 0 ? pessAr + corpoAr : /^ا/.test(corpoAr) ? "آ" + corpoAr.slice(1) : "أ" + corpoAr;
-      return { ar: (neg ? "مش " : "") + "لازم " + nu, fr: [(neg ? "mesh " : "") + "lazem " + (i === 0 ? "a" : pess + (p.v || "e")), rad, suf] };
+      return { ar: (neg ? "مش " : "") + (tempo === "lazem" ? "لازم " : "ممكن ") + nu, fr: [(neg ? "mesh " : "") + tempo + " " + (i === 0 ? "a" : pess + (p.v || "e")), rad, suf] };
     }
     if (tempo === "futuro") return { ar: (neg ? "مش " : "") + "ه" + pessAr + corpoAr, fr: [(neg ? "mesh " : "") + "ha" + pess + vog, rad, suf] };
     if (!neg) return { ar: "ب" + pessAr + corpoAr, fr: [i === 0 ? "ba" : "be" + pess + vog, rad, suf] };
