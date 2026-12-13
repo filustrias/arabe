@@ -1,4 +1,6 @@
-/.quarto/
-**/*.quarto_ipynb
-.Rproj.user
-.positai
+node_modules/
+site/.vitepress/cache/
+.quarto/
+.Rproj.user/
+.Rhistory
+_book/
