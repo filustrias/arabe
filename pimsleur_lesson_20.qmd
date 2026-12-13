@@ -2,17 +2,15 @@
 
 ## Comandos da aula
 
-O narrador repete estes comandos em todas as aulas.
+O que o narrador manda o aluno fazer, em árabe, nesta lição.
 
 | Árabe | Franco | Português |
 |--:|:--|:--|
-| <span dir="rtl">اسمع المحادثة التليفونية دي</span> | esma3 elmo7adsa ettelefoneyya di | Ouve esta conversa telefônica. |
-| <span dir="rtl">اسمع وعيد</span> | esma3 w 3id | Ouve e repete. |
+| <span dir="rtl">اسمع المحادثة دي</span> | esma3 elmo7adsa di | Ouve esta conversa. |
 | <span dir="rtl">اسمع مرة تانية</span> | esma3 marra tanya | Ouve mais uma vez. |
-| <span dir="rtl">اسمع دلوقتي</span> | esma3 delwa2ti | Ouve agora. |
-| <span dir="rtl">قوليلي</span> | 2olili | Diz-me (a uma mulher). |
+| <span dir="rtl">اسمع وعيد</span> | esma3 w 3id | Ouve e repete. |
 
-*3id* (عيد) = «repete, faz de novo»; o *3* é o ع. Em *2olili*, o *2* é a hamza que no Cairo substitui o ق.
+*3id* (<span dir="rtl">عيد</span>) = «repete, faz de novo»; o *3* é o <span dir="rtl">ع</span>.
 
 ## Diálogo
 
@@ -23,13 +21,13 @@ O Sr. Jones visita a casa do casal Ramzi.
 | Jones | <span dir="rtl">مدام رمزي؟</span> | madam ramzi? | Sra. Ramzi? |
 | Sra. Ramzi | <span dir="rtl">آه، أستاذ جونز! أهلًا وسهلًا. إزيك؟</span> | ah, ostaz jones! ahlan w sahlan. ezzayyak? | Ah, Sr. Jones! Seja bem-vindo. Como está? |
 | Jones | <span dir="rtl">كويس أوي، شكرًا. وإنتي؟</span> | kwayyes awi, shokran. w enti? | Muito bem, obrigado. E a senhora? |
-| Sra. Ramzi | <span dir="rtl">أنا كويسة أوي.</span> | ana kwayyesa awi. | Estou muito bem. |
-| Jones | <span dir="rtl">يا مدام، أحب أتكلم مع الأستاذ رمزي. هو هنا؟</span> | ya madam, a7ebb atkallem ma3a el ostaz ramzi. howwa hena? | Senhora, gostaria de falar com o Sr. Ramzi. Ele está? |
+| Sra. Ramzi | <span dir="rtl">أنا كويسة أوي يا أستاذ.</span> | ana kwayyesa awi ya ostaz. | Estou muito bem, senhor. |
+| Jones | <span dir="rtl">أحب أتكلم مع الأستاذ رمزي. هو هنا؟</span> | a7ebb atkallem ma3a el ostaz ramzi. howwa hena? | Gostaria de falar com o Sr. Ramzi. Ele está? |
 | Sra. Ramzi | <span dir="rtl">جوزي؟ أيوه، هو هنا. سمير! الأستاذ جونز هنا.</span> | gozi? aywa, howwa hena. samir! el ostaz jones hena. | Meu marido? Sim, está aqui. Samir! O Sr. Jones está aqui. |
 | Jones | <span dir="rtl">اتشرفت يا أستاذ رمزي.</span> | etsharraft ya ostaz ramzi. | Muito prazer, Sr. Ramzi. |
 | Sra. Ramzi | <span dir="rtl">تحب تشرب إيه يا أستاذ جونز؟ قهوة؟ شاي؟</span> | te7ebb teshrab eih ya ostaz jones? 2ahwa? shay? | O que queres beber, Sr. Jones? Café? Chá? |
 | Jones | <span dir="rtl">لأ، شكرًا يا مدام. أحب أشرب شوية مية من فضلك.</span> | la2, shokran ya madam. a7ebb ashrab shwayyet mayya men fadlek. | Não, obrigado, senhora. Queria beber um pouco de água, por favor. |
-| Sr. Ramzi | <span dir="rtl">قولّي يا أستاذ جونز، المدام جونز فين؟ هي معاك؟</span> | 2olli ya ostaz jones, el madam jones fein? heyya ma3ak? | Diz, Sr. Jones, onde está a Sra. Jones? Ela está com o senhor? |
+| Sra. Ramzi | <span dir="rtl">قولّي يا أستاذ جونز، المدام جونز فين؟ هي معاك؟</span> | 2olli ya ostaz jones, el madam jones fein? heyya ma3ak? | Diz, Sr. Jones, onde está a Sra. Jones? Ela está com o senhor? |
 | Jones | <span dir="rtl">لأ، مراتي مش معايا. هي في أمريكا.</span> | la2, merati mesh ma3aya. heyya fi amrika. | Não, minha esposa não está comigo. Ela está nos Estados Unidos. |
 
 ## Do que trata
@@ -110,7 +108,7 @@ Uma visita à casa dos Ramzi: receber alguém, apresentar-se, oferecer bebida, p
 | Árabe | Franco | Português |
 |--:|:--|:--|
 | <span dir="rtl">عندكم أطفال؟</span> | 3andoko atfal? | vocês têm filhos? |
-| <span dir="rtl">كام طفل؟</span> | kam tefl? | quantas crianças? |
+| <span dir="rtl">عندكم كام طفل؟</span> | 3andoko kam tefl? | quantos filhos vocês têm? |
 | <span dir="rtl">عندنا أربع أطفال.</span> | 3andena arba3 atfal. | temos quatro filhos. |
 | <span dir="rtl">عندنا تلات أطفال.</span> | 3andena talat atfal. | temos três filhos. |
 
@@ -130,8 +128,16 @@ Uma visita à casa dos Ramzi: receber alguém, apresentar-se, oferecer bebida, p
 | <span dir="rtl">الولد كبير.</span> | elwalad kebir. | o menino é grande. |
 | <span dir="rtl">البنت كبيرة.</span> | elbent kebira. | a menina é grande. |
 | <span dir="rtl">هما كبار.</span> | homma kobar. | eles já são grandes. |
+| <span dir="rtl">هما مش هناك.</span> | homma mesh henak. | eles não estão lá. |
 
-**10. Conversando sobre os filhos.** A Sra. Ramzi pergunta pelos filhos do Sr. Jones.
+**10. Querer no plural — 3ayzin.** *3ayez* (m), *3ayza* (f), *3ayzin* (nós, vocês, eles).
+
+| Árabe | Franco | Português |
+|--:|:--|:--|
+| <span dir="rtl">عايزين ولد كمان.</span> | 3ayzin walad kaman. | queremos mais um menino. |
+| <span dir="rtl">عايزين بنتين.</span> | 3ayzin bentein. | queremos duas meninas. |
+
+**11. Conversando sobre os filhos.** A Sra. Ramzi pergunta pelos filhos do Sr. Jones.
 
 | Quem | Árabe | Franco | Português |
 |:--|--:|:--|:--|

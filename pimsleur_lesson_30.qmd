@@ -2,17 +2,22 @@
 
 ## Comandos da aula
 
-O narrador repete estes comandos em todas as aulas.
+O que o narrador manda o aluno fazer, em árabe, nesta lição.
 
 | Árabe | Franco | Português |
 |--:|:--|:--|
-| <span dir="rtl">اسمع المحادثة التليفونية دي</span> | esma3 elmo7adsa ettelefoneyya di | Ouve esta conversa telefônica. |
-| <span dir="rtl">اسمع وعيد</span> | esma3 w 3id | Ouve e repete. |
+| <span dir="rtl">اسمع المحادثة دي</span> | esma3 elmo7adsa di | Ouve esta conversa. |
+| <span dir="rtl">دلوقتي اسمع المحادثة دي</span> | delwa2ti esma3 elmo7adsa di | Agora ouve esta conversa. |
 | <span dir="rtl">اسمع مرة تانية</span> | esma3 marra tanya | Ouve mais uma vez. |
-| <span dir="rtl">اسمع دلوقتي</span> | esma3 delwa2ti | Ouve agora. |
-| <span dir="rtl">قوليلي</span> | 2olili | Diz-me (a uma mulher). |
+| <span dir="rtl">اسمع وعيد</span> | esma3 w 3id | Ouve e repete. |
+| <span dir="rtl">قول</span> | 2ul | Diz. |
+| <span dir="rtl">قول بالعربي</span> | 2ul bel 3arabi | Diz em árabe. |
+| <span dir="rtl">دلوقتي قول</span> | delwa2ti 2ul | Agora diz. |
+| <span dir="rtl">دلوقتي قول بالعربي</span> | delwa2ti 2ul bel 3arabi | Agora diz em árabe. |
+| <span dir="rtl">رد</span> | rodd | Responde. |
+| <span dir="rtl">اسأل</span> | es2al | Pergunta. |
 
-*3id* (عيد) = «repete, faz de novo»; o *3* é o ع. Em *2olili*, o *2* é a hamza que no Cairo substitui o ق.
+Em *2ul* (<span dir="rtl">قول</span>), o *2* é a hamza que no Cairo substitui o <span dir="rtl">ق</span>. Os comandos vêm no masculino; a uma mulher seriam *esma3i*, *3idi*, *2uli*, *roddi* e *es2ali*.
 
 ## Diálogo
 
@@ -20,7 +25,7 @@ Uma pergunta sobre há quanto tempo alguém está na cidade.
 
 | Quem | Árabe | Franco | Português |
 |:--|--:|:--|:--|
-| A | <span dir="rtl">إنتي هنا من إمتى؟</span> | enti hena men emta? | Desde quando tu estás aqui? |
+| A | <span dir="rtl">إنتَ هنا من إمتى؟</span> | enta hena men emta? | Desde quando tu estás aqui? |
 | B | <span dir="rtl">من يومين.</span> | men yomein. | Há dois dias. |
 | A | <span dir="rtl">وهتقضي كام يوم هنا؟</span> | w hate2addi kam yom hena? | E quantos dias vais passar aqui? |
 | B | <span dir="rtl">معرفش. جايز أسبوع.</span> | ma3rafsh. gayez esbou3. | Não sei. Talvez uma semana. |
@@ -35,7 +40,7 @@ Falar de tempo: há quanto tempo e por quanto tempo. Depois, uma família conta 
 |--:|:--|:--|
 | <span dir="rtl">من إمتى؟</span> | men emta? | desde quando? |
 | <span dir="rtl">يوم / يومين</span> | yom / yomein | dia / dois dias |
-| <span dir="rtl">هتقضي</span> | hate2addi | tu (f) vais passar |
+| <span dir="rtl">هتقضي</span> | hate2addi | tu vais passar |
 | <span dir="rtl">أسبوع</span> | esbou3 | semana |
 | <span dir="rtl">الصبح</span> | essob7 | de manhã / a manhã |
 | <span dir="rtl">امبارح الصبح</span> | embare7 essob7 | ontem de manhã |
@@ -52,6 +57,7 @@ Falar de tempo: há quanto tempo e por quanto tempo. Depois, uma família conta 
 
 | Árabe | Franco | Português |
 |--:|:--|:--|
+| <span dir="rtl">إنتَ هنا من إمتى؟</span> | enta hena men emta? | desde quando tu estás aqui? (m) |
 | <span dir="rtl">إنتي هنا من إمتى؟</span> | enti hena men emta? | desde quando tu estás aqui? (f) |
 | <span dir="rtl">من يومين.</span> | men yomein. | há dois dias. |
 | <span dir="rtl">من أسبوع.</span> | men esbou3. | há uma semana. |
@@ -104,22 +110,32 @@ Falar de tempo: há quanto tempo e por quanto tempo. Depois, uma família conta 
 | <span dir="rtl">أكلنا في مطعم كويس.</span> | akalna fi mat3am kwayyes. | comemos num bom restaurante. |
 | <span dir="rtl">مارحتش إسكندرية.</span> | maro7tesh eskendereyya. | não fui a Alexandria. |
 
-**7. A chegada.** Uma família conta quando chegou e aonde foi.
+**7. Cheguei com… — wselt ma3a.** *Ma3a* + pessoa, como em *ma3aya*.
+
+| Árabe | Franco | Português |
+|--:|:--|:--|
+| <span dir="rtl">وصلت مع عيلتي.</span> | wselt ma3a 3elti. | cheguei com a minha família. |
+| <span dir="rtl">وصلت مع الأطفال.</span> | wselt ma3a el atfal. | cheguei com as crianças. |
+| <span dir="rtl">وصلت مع بنتي.</span> | wselt ma3a benti. | cheguei com a minha filha. |
+| <span dir="rtl">وصلت مع ابني وجوزي.</span> | wselt ma3a ebni w gozi. | cheguei com o meu filho e o meu marido. |
+
+**8. Cento e tantos.** *Miyya* + *w* + o resto do número.
+
+| Árabe | Franco | Português |
+|--:|:--|:--|
+| <span dir="rtl">مية وخمسة</span> | miyya w 5amsa | 105 |
+| <span dir="rtl">مية وخمسة وستين</span> | miyya w 5amsa w settin | 165 |
+| <span dir="rtl">مية وخمسة وتسعين</span> | miyya w 5amsa w tes3in | 195 |
+
+**9. O relato da viagem.** É a conversa que encerra o curso: uma família conta quando chegou, aonde foi e onde comeu.
 
 | Quem | Árabe | Franco | Português |
 |:--|--:|:--|:--|
 | A | <span dir="rtl">وصلتوا إمتى؟</span> | wselto emta? | Quando vocês chegaram? |
 | B | <span dir="rtl">وصلنا امبارح الصبح الساعة تمانية مع الأطفال.</span> | wselna embare7 essob7 essa3a tamanya ma3a el atfal. | Chegamos ontem de manhã, às oito, com as crianças. |
-| A | <span dir="rtl">رحتوا بورسعيد إمتى؟</span> | ro7to bor sa3id emta? | Quando vocês foram a Porto Said? |
-| B | <span dir="rtl">رحنا بورسعيد ورحنا إسكندرية امبارح.</span> | ro7na bor sa3id w ro7na eskendereyya embare7. | Fomos a Porto Said e fomos a Alexandria ontem. |
-
-**8. No restaurante Al-Haram.** Ela conta as compras e o jantar, e diz o que acha do Cairo.
-
-| Quem | Árabe | Franco | Português |
-|:--|--:|:--|:--|
-| B | <span dir="rtl">اشترينا حاجات كتير امبارح، وأكلنا في مطعم كويس. أكلنا في مطعم الهرم، في شارع أبو عباس.</span> | eshtareina 7agat ketir embare7, w akalna fi mat3am kwayyes. akalna fi mat3am el haram, fi share3 abu 3abbas. | Compramos muitas coisas ontem e comemos num bom restaurante. Comemos no restaurante Al-Haram, na rua Abu Abbas. |
-| A | <span dir="rtl">بتحبي القاهرة؟</span> | bet7ebbi el2ahera? | Tu gostas do Cairo? |
-| B | <span dir="rtl">أيوه، بحب مصر وبحب القاهرة أوي.</span> | aywa, ba7ebb masr w ba7ebb el2ahera awi. | Sim, gosto do Egito e gosto muito do Cairo. |
+| A | <span dir="rtl">رحتوا بورسعيد؟</span> | ro7to bor sa3id? | Vocês foram a Porto Said? |
+| B | <span dir="rtl">أيوه، رحنا بورسعيد الصبح ورحنا إسكندرية امبارح. اشترينا حاجات كتير وأكلنا في مطعم الهرم في شارع أبو عباس. ده مطعم كويس أوي.</span> | aywa, ro7na bor sa3id essob7 w ro7na eskendereyya embare7. eshtareina 7agat ketir w akalna fi mat3am el haram fi share3 abu 3abbas. da mat3am kwayyes awi. | Sim, fomos a Porto Said de manhã e fomos a Alexandria ontem. Compramos muitas coisas e comemos no restaurante Al-Haram, na rua Abu Abbas. É um restaurante muito bom. |
+| A | <span dir="rtl">مع السلامة.</span> | ma3a salama. | Até logo. |
 
 ## Versão informal
 

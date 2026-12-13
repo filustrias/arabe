@@ -2,27 +2,30 @@
 
 ## Comandos da aula
 
-O narrador repete estes comandos em todas as aulas.
+O que o narrador manda o aluno fazer, em árabe, nesta lição.
 
 | Árabe | Franco | Português |
 |--:|:--|:--|
-| <span dir="rtl">اسمع المحادثة التليفونية دي</span> | esma3 elmo7adsa ettelefoneyya di | Ouve esta conversa telefônica. |
-| <span dir="rtl">اسمع وعيد</span> | esma3 w 3id | Ouve e repete. |
-| <span dir="rtl">اسمع مرة تانية</span> | esma3 marra tanya | Ouve mais uma vez. |
-| <span dir="rtl">اسمع دلوقتي</span> | esma3 delwa2ti | Ouve agora. |
-| <span dir="rtl">قوليلي</span> | 2olili | Diz-me (a uma mulher). |
+| <span dir="rtl">اسمع</span> | esma3 | Ouve. |
+| <span dir="rtl">عيد</span> | 3id | Repete. |
+| <span dir="rtl">قول</span> | 2ul | Diz. |
+| <span dir="rtl">دلوقتي قول</span> | delwa2ti 2ul | Agora diz. |
+| <span dir="rtl">رد</span> | rodd | Responde. |
+| <span dir="rtl">اسأل</span> | es2al | Pergunta. |
 
-*3id* (عيد) = «repete, faz de novo»; o *3* é o ع. Em *2olili*, o *2* é a hamza que no Cairo substitui o ق.
+Em *2ul* (<span dir="rtl">قول</span>), o *2* é a hamza que no Cairo substitui o <span dir="rtl">ق</span>. Os comandos vêm no masculino; a uma mulher seriam *esma3i*, *3idi*, *2uli*, *roddi* e *es2ali*.
 
 ## Diálogo
 
-Um diálogo bem curto: ele traz um livro para Mona.
+Ele traz um livro para Mona e explica a palavra.
 
 | Quem | Árabe | Franco | Português |
 |:--|--:|:--|:--|
 | Homem | <span dir="rtl">صباح الخير يا منى. إزيك؟</span> | saba7 el5eir ya mona. ezzayyek? | Bom dia, Mona. Como estás? |
 | Mona | <span dir="rtl">كويسة. وإنتَ؟</span> | kwayyesa. w enta? | Bem. E tu? |
 | Homem | <span dir="rtl">كويس، شكرًا. عندي كتاب ليكي.</span> | kwayyes, shokran. 3andi ketab leeki. | Bem, obrigado. Tenho um livro para ti. |
+| Mona | <span dir="rtl">يعني إيه ده؟</span> | ya3ni eih da? | O que quer dizer isso? |
+| Homem | <span dir="rtl">كتاب. الكلمة «كتاب»، يعني «a book». دي كلمة عربي.</span> | ketab. elkelma «ketab», ya3ni «a book». di kelma 3arabi. | Livro. A palavra é «ketab», quer dizer «um livro». É uma palavra árabe. |
 
 ## Do que trata
 
@@ -74,6 +77,8 @@ Oferecer algo a alguém e perguntar o que uma palavra quer dizer. A grande novid
 | <span dir="rtl">امبارح</span> | embare7 | ontem |
 | <span dir="rtl">من أسبوع</span> | men esbou3 | há uma semana |
 | <span dir="rtl">اشتريت الكتاب ده من أسبوع.</span> | eshtareit elketab da men esbou3. | comprei este livro há uma semana. |
+| <span dir="rtl">كام أسبوع؟</span> | kam esbou3? | quantas semanas? |
+| <span dir="rtl">إحنا هنا من امبارح.</span> | e7na hena men embare7. | estamos aqui desde ontem. |
 
 **4. O passado — comprar e comer.** Terminações: *-t* para «eu» e «tu (m)», *-ti* para «tu (f)». «Eu» e «tu (m)» soam iguais; o contexto (ou *ana / enta*) separa.
 
@@ -105,22 +110,16 @@ Oferecer algo a alguém e perguntar o que uma palavra quer dizer. A grande novid
 | <span dir="rtl">ماكلتش أي حاجة.</span> | makaltesh ay 7aga. | não comi nada. |
 | <span dir="rtl">ما اشتريتش حاجة.</span> | mashtareitsh 7aga. | não comprei nada. |
 
-**7. O livro.** A conversa da aula, com a pergunta sobre a palavra.
+**7. O que tu compraste ontem?** Ela conta há quanto tempo está no Egito, o que comprou e que não comeu nada.
 
 | Quem | Árabe | Franco | Português |
 |:--|--:|:--|:--|
-| Homem | <span dir="rtl">صباح الخير يا منى، عندي كتاب ليكي.</span> | saba7 el5eir ya mona, 3andi ketab leeki. | Bom dia, Mona, tenho um livro para ti. |
-| Mona | <span dir="rtl">يعني إيه ده؟</span> | ya3ni eih da? | O que quer dizer isso? |
-| Homem | <span dir="rtl">كتاب. الكلمة «كتاب»، دي كلمة عربي.</span> | ketab. elkelma «ketab», di kelma 3arabi. | Livro. A palavra é «ketab», é uma palavra árabe. |
-
-**8. O que tu compraste ontem?** Ela conta as compras e diz que não comeu nada.
-
-| Quem | Árabe | Franco | Português |
-|:--|--:|:--|:--|
+| Homem | <span dir="rtl">إنتو هنا من إمتى؟</span> | ento hena men emta? | Há quanto tempo vocês estão aqui? |
+| Mulher | <span dir="rtl">إحنا هنا من أسبوع.</span> | e7na hena men esbou3. | Estamos aqui há uma semana. |
 | Homem | <span dir="rtl">اشتريتي إيه امبارح؟</span> | eshtareiti eih embare7? | O que tu compraste ontem? |
-| Mulher | <span dir="rtl">اشتريت شوية شاي، واشتريت كتاب كمان. اشتريت حاجات كتير.</span> | eshtareit shwayyet shay, w eshtareit ketab kaman. eshtareit 7agat ketir. | Comprei um pouco de chá e comprei um livro também. Comprei muitas coisas. |
+| Mulher | <span dir="rtl">اشتريت شوية شاي، واشتريت كتاب جميل كمان. اشتريت حاجات كتير.</span> | eshtareit shwayyet shay, w eshtareit ketab gamil kaman. eshtareit 7agat ketir. | Comprei um pouco de chá e comprei um livro bonito também. Comprei muitas coisas. |
 | Homem | <span dir="rtl">أكلتي حاجة امبارح؟</span> | akalti 7aga embare7? | Tu comeste alguma coisa ontem? |
-| Mulher | <span dir="rtl">لأ، ماكلتش امبارح. ماكلتش أي حاجة!</span> | la2, makaltesh embare7. makaltesh ay 7aga! | Não, não comi ontem. Não comi nada! |
+| Mulher | <span dir="rtl">لأ، ماكلتش امبارح. ماكلتش أي حاجة، لأني مش عايزة آكل.</span> | la2, makaltesh embare7. makaltesh ay 7aga, la2enni mesh 3ayza akol. | Não, não comi ontem. Não comi nada, porque não quero comer. |
 
 ## Versão informal
 

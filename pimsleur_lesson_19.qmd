@@ -2,17 +2,14 @@
 
 ## Comandos da aula
 
-O narrador repete estes comandos em todas as aulas.
+O que o narrador manda o aluno fazer, em árabe, nesta lição.
 
 | Árabe | Franco | Português |
 |--:|:--|:--|
-| <span dir="rtl">اسمع المحادثة التليفونية دي</span> | esma3 elmo7adsa ettelefoneyya di | Ouve esta conversa telefônica. |
-| <span dir="rtl">اسمع وعيد</span> | esma3 w 3id | Ouve e repete. |
 | <span dir="rtl">اسمع مرة تانية</span> | esma3 marra tanya | Ouve mais uma vez. |
-| <span dir="rtl">اسمع دلوقتي</span> | esma3 delwa2ti | Ouve agora. |
-| <span dir="rtl">قوليلي</span> | 2olili | Diz-me (a uma mulher). |
+| <span dir="rtl">اسمع وعيد</span> | esma3 w 3id | Ouve e repete. |
 
-*3id* (عيد) = «repete, faz de novo»; o *3* é o ع. Em *2olili*, o *2* é a hamza que no Cairo substitui o ق.
+*3id* (<span dir="rtl">عيد</span>) = «repete, faz de novo»; o *3* é o <span dir="rtl">ع</span>.
 
 ## Diálogo
 
@@ -30,7 +27,7 @@ Uma americana e o marido, Jack, num restaurante no Cairo.
 | Mulher | <span dir="rtl">جوزي يحب يشرب شاي.</span> | gozi ye7ebb yeshrab shay. | Meu marido quer beber chá. |
 | Garçom | <span dir="rtl">طيب، واحد شاي. وإنتي يا مدام؟</span> | tayyeb, wa7ed shay. w enti ya madam? | Está bem, um chá. E a senhora? |
 | Mulher | <span dir="rtl">أنا هشرب قهوة.</span> | ana hashrab 2ahwa. | Eu vou beber café. |
-| Garçom | <span dir="rtl">يبقى واحد شاي وواحد قهوة.</span> | yeb2a wa7ed shay w wa7ed 2ahwa. | Então um chá e um café. |
+| Garçom | <span dir="rtl">إذن واحد شاي وواحد قهوة.</span> | ezan wa7ed shay w wa7ed 2ahwa. | Então um chá e um café. |
 
 ## Do que trata
 
@@ -72,6 +69,7 @@ Pedir bebidas para duas pessoas num restaurante e, depois, apresentar-se e dizer
 | <span dir="rtl">تحبوا تشربوا حاجة؟</span> | te7ebbu teshrabu 7aga? | querem beber alguma coisa? |
 | <span dir="rtl">جاك، تحب تشرب شوية قهوة؟</span> | jack, te7ebb teshrab shwayyet 2ahwa? | Jack, queres beber um pouco de café? |
 | <span dir="rtl">إحنا نحب نشرب شاي.</span> | e7na ne7ebb neshrab shay. | nós queremos beber chá. |
+| <span dir="rtl">أنا وجوزي نحب نشرب شاي.</span> | ana w gozi ne7ebb neshrab shay. | eu e meu marido queremos beber chá. |
 
 **2. Meu marido quer…** *Gozi* + verbo com *ye-*, porque o marido é «ele».
 
@@ -92,7 +90,7 @@ Pedir bebidas para duas pessoas num restaurante e, depois, apresentar-se e dizer
 | Árabe | Franco | Português |
 |--:|:--|:--|
 | <span dir="rtl">واحد شاي</span> | wa7ed shay | um chá |
-| <span dir="rtl">يبقى واحد شاي وواحد قهوة.</span> | yeb2a wa7ed shay w wa7ed 2ahwa. | então um chá e um café. |
+| <span dir="rtl">إذن واحد شاي وواحد قهوة.</span> | ezan wa7ed shay w wa7ed 2ahwa. | então um chá e um café. |
 
 **5. Futuro com ha-.** *Ha-* + verbo = «vou…».
 
@@ -122,6 +120,7 @@ Pedir bebidas para duas pessoas num restaurante e, depois, apresentar-se e dizer
 | <span dir="rtl">إنتَ ساكن فين؟</span> | enta saken fein? | onde tu moras? (m) |
 | <span dir="rtl">إنتي ساكنة فين؟</span> | enti sakna fein? | onde tu moras? (f) |
 | <span dir="rtl">إحنا ساكنين في القاهرة.</span> | e7na sakneen fel 2ahera. | nós moramos no Cairo. |
+| <span dir="rtl">إحنا مش ساكنين هنا.</span> | e7na mesh sakneen hena. | nós não moramos aqui. |
 
 No dia a dia, o Cairo também é chamado simplesmente *masr* (مصر), o mesmo nome do Egito.
 
@@ -134,6 +133,16 @@ No dia a dia, o Cairo também é chamado simplesmente *masr* (مصر), o mesmo n
 | Sra. Jones | <span dir="rtl">اتشرفت يا أستاذ.</span> | etsharraft ya ostaz. | Muito prazer, senhor. |
 | Sr. Ramzi | <span dir="rtl">ساكنة فين يا مدام؟</span> | sakna fein ya madam? | Onde a senhora mora? |
 | Sra. Jones | <span dir="rtl">ساكنة هنا في شارع أبو عباس. إحنا ساكنين في القاهرة.</span> | sakna hena fi share3 abu 3abbas. e7na sakneen fel 2ahera. | Moro aqui na rua Abu Abbas. Nós moramos no Cairo. |
+
+**9. Preços da lição.** Da unidade para a dezena, com *w* no meio; *geneih* fica no singular.
+
+| Árabe | Franco | Português |
+|--:|:--|:--|
+| <span dir="rtl">خمسة وأربعين جنيه</span> | 5amsa w arbe3in geneih | 45 libras |
+| <span dir="rtl">تلاتة وخمسين جنيه</span> | talata w 5amsin geneih | 53 libras |
+| <span dir="rtl">ستة وخمسين جنيه</span> | setta w 5amsin geneih | 56 libras |
+| <span dir="rtl">واحد وستين جنيه</span> | wa7ed w settin geneih | 61 libras |
+| <span dir="rtl">تمانية وستين جنيه</span> | tamanya w settin geneih | 68 libras |
 
 ## Versão informal
 

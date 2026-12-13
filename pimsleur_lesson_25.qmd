@@ -2,17 +2,20 @@
 
 ## Comandos da aula
 
-O narrador repete estes comandos em todas as aulas.
+O que o narrador manda o aluno fazer, em árabe, nesta lição.
 
 | Árabe | Franco | Português |
 |--:|:--|:--|
-| <span dir="rtl">اسمع المحادثة التليفونية دي</span> | esma3 elmo7adsa ettelefoneyya di | Ouve esta conversa telefônica. |
-| <span dir="rtl">اسمع وعيد</span> | esma3 w 3id | Ouve e repete. |
+| <span dir="rtl">اسمع المحادثة دي</span> | esma3 elmo7adsa di | Ouve esta conversa. |
 | <span dir="rtl">اسمع مرة تانية</span> | esma3 marra tanya | Ouve mais uma vez. |
-| <span dir="rtl">اسمع دلوقتي</span> | esma3 delwa2ti | Ouve agora. |
-| <span dir="rtl">قوليلي</span> | 2olili | Diz-me (a uma mulher). |
+| <span dir="rtl">قول</span> | 2ul | Diz. |
+| <span dir="rtl">قول بالعربي</span> | 2ul bel 3arabi | Diz em árabe. |
+| <span dir="rtl">دلوقتي قول</span> | delwa2ti 2ul | Agora diz. |
+| <span dir="rtl">رد</span> | rodd | Responde. |
+| <span dir="rtl">اسأل</span> | es2al | Pergunta. |
+| <span dir="rtl">اسأل بالعربي</span> | es2al bel 3arabi | Pergunta em árabe. |
 
-*3id* (عيد) = «repete, faz de novo»; o *3* é o ع. Em *2olili*, o *2* é a hamza que no Cairo substitui o ق.
+Em *2ul* (<span dir="rtl">قول</span>), o *2* é a hamza que no Cairo substitui o <span dir="rtl">ق</span>. Os comandos vêm no masculino; a uma mulher seriam *esma3i*, *2uli*, *roddi* e *es2ali*.
 
 ## Diálogo
 
@@ -24,7 +27,7 @@ Uma mulher pede o caminho para o Cairo.
 | Mulher | <span dir="rtl">رايحة القاهرة. طريق القاهرة فين؟</span> | ray7a el2ahera. tari2 el2ahera fein? | Vou para o Cairo. Onde é a estrada do Cairo? |
 | Homem | <span dir="rtl">الطريق المظبوط هناك.</span> | ettari2 elmazbout hnak. | A estrada certa é ali. |
 | Mulher | <span dir="rtl">فين؟</span> | fein? | Onde? |
-| Homem | <span dir="rtl">خدي شمال، وبعدين خدي يمين.</span> | 5odi shmal, w ba3dein 5odi yemin. | Vira à esquerda, e depois vira à direita. |
+| Homem | <span dir="rtl">خدي شمال، وبعدين خدي يمين. هو هناك.</span> | 5odi shmal, w ba3dein 5odi yemin. howwa hnak. | Vira à esquerda, e depois vira à direita. É ali. |
 | Mulher | <span dir="rtl">شكرًا يا أستاذ.</span> | shokran ya ostaz. | Obrigada, senhor. |
 
 ## Do que trata
@@ -57,7 +60,7 @@ Pedir o caminho e fazer compras na cidade. Novidades: direções simples, lojas 
 
 | Árabe | Franco | Português |
 |--:|:--|:--|
-| <span dir="rtl">رايحة فين يا مدام؟</span> | ray7a fein ya madam? | aonde vai, senhora? |
+| <span dir="rtl">رايحة فين يا مدام؟</span> | ray7a fein ya madam? | aonde vais, senhora? |
 | <span dir="rtl">رايحة القاهرة.</span> | ray7a el2ahera. | vou para o Cairo. (mulher) |
 | <span dir="rtl">رايح فين يا أستاذ؟</span> | raye7 fein ya ostaz? | aonde vais, senhor? |
 
@@ -102,8 +105,9 @@ Pedir o caminho e fazer compras na cidade. Novidades: direções simples, lojas 
 
 | Árabe | Franco | Português |
 |--:|:--|:--|
-| <span dir="rtl">تمانين</span> | tamanin | 80 |
-| <span dir="rtl">خمسة وتمانين</span> | 5amsa w tamanin | 85 |
+| <span dir="rtl">تمانين كيلو متر</span> | tamanin kilometr | 80 quilômetros |
+| <span dir="rtl">خمسة وتمانين كيلو متر</span> | 5amsa w tamanin kilometr | 85 quilômetros |
+| <span dir="rtl">سبعة جنيه اللتر.</span> | sab3a geneih elletr. | sete libras o litro. |
 | <span dir="rtl">تمانية جنيه اللتر.</span> | tamanya geneih elletr. | oito libras o litro. |
 
 **8. Compras à noite.** Um homem quer comprar algo no Cairo.
@@ -111,11 +115,11 @@ Pedir o caminho e fazer compras na cidade. Novidades: direções simples, lojas 
 | Quem | Árabe | Franco | Português |
 |:--|--:|:--|:--|
 | Comprador | <span dir="rtl">ممكن أشتري حاجة في القاهرة؟</span> | momken ashteri 7aga fel 2ahera? | Posso comprar uma coisa no Cairo? |
-| Amigo | <span dir="rtl">لأ، مش ممكن.</span> | la2, mesh momken. | Não, não é possível. |
+| Amigo | <span dir="rtl">لأ، مش ممكن، لأن المحلات مقفولة.</span> | la2, mesh momken, la2en elma7allat ma2fula. | Não, não é possível, porque as lojas estão fechadas. |
 | Comprador | <span dir="rtl">ليه؟</span> | leih? | Por quê? |
-| Amigo | <span dir="rtl">لأن المحلات مقفولة، لأنه متأخر. الساعة تمانية.</span> | la2en elma7allat ma2fula, la2enno met2a5ar. essa3a tamanya. | Porque as lojas estão fechadas, porque é tarde. São oito horas. |
+| Amigo | <span dir="rtl">لأنه متأخر. الساعة تمانية.</span> | la2enno met2a5ar. essa3a tamanya. | Porque é tarde. São oito horas. |
 | Comprador | <span dir="rtl">مش متأخر! المحلات مفتوحة بالليل.</span> | mesh met2a5ar! elma7allat maftu7a bel leil. | Não é tarde! As lojas ficam abertas à noite. |
-| Amigo | <span dir="rtl">المحلات مفتوحة دلوقتي، لكن بكره المحلات مقفولة. تحب تشتري إيه؟</span> | elma7allat maftu7a delwa2ti, lakin bokra elma7allat ma2fula. te7ebb teshteri eih? | As lojas estão abertas agora, mas amanhã estarão fechadas. O que tu queres comprar? |
+| Amigo | <span dir="rtl">أيوه، المحلات مفتوحة دلوقتي، لكن بكره المحلات مقفولة. تحب تشتري إيه؟</span> | aywa, elma7allat maftu7a delwa2ti, lakin bokra elma7allat ma2fula. te7ebb teshteri eih? | Sim, as lojas estão abertas agora, mas amanhã estarão fechadas. O que tu queres comprar? |
 | Comprador | <span dir="rtl">حاجة لمراتي.</span> | 7aga le merati. | Uma coisa para a minha esposa. |
 
 ## Versão informal

@@ -2,17 +2,21 @@
 
 ## Comandos da aula
 
-O narrador repete estes comandos em todas as aulas.
+O que o narrador manda o aluno fazer, em árabe, nesta lição.
 
 | Árabe | Franco | Português |
 |--:|:--|:--|
-| <span dir="rtl">اسمع المحادثة التليفونية دي</span> | esma3 elmo7adsa ettelefoneyya di | Ouve esta conversa telefônica. |
-| <span dir="rtl">اسمع وعيد</span> | esma3 w 3id | Ouve e repete. |
+| <span dir="rtl">اسمع المحادثة دي</span> | esma3 elmo7adsa di | Ouve esta conversa. |
 | <span dir="rtl">اسمع مرة تانية</span> | esma3 marra tanya | Ouve mais uma vez. |
-| <span dir="rtl">اسمع دلوقتي</span> | esma3 delwa2ti | Ouve agora. |
-| <span dir="rtl">قوليلي</span> | 2olili | Diz-me (a uma mulher). |
+| <span dir="rtl">اسمع وعيد</span> | esma3 w 3id | Ouve e repete. |
+| <span dir="rtl">اسمع</span> | esma3 | Ouve. |
+| <span dir="rtl">قول</span> | 2ul | Diz. |
+| <span dir="rtl">قول بالعربي</span> | 2ul bel 3arabi | Diz em árabe. |
+| <span dir="rtl">رد</span> | rodd | Responde. |
+| <span dir="rtl">اسأل</span> | es2al | Pergunta. |
+| <span dir="rtl">اسأل بالعربي</span> | es2al bel 3arabi | Pergunta em árabe. |
 
-*3id* (عيد) = «repete, faz de novo»; o *3* é o ع. Em *2olili*, o *2* é a hamza que no Cairo substitui o ق.
+Em *2ul* (<span dir="rtl">قول</span>), o *2* é a hamza que no Cairo substitui o <span dir="rtl">ق</span>. Os comandos vêm no masculino; a uma mulher seriam *esma3i*, *3idi*, *2uli*, *roddi* e *es2ali*.
 
 ## Diálogo
 
@@ -22,12 +26,12 @@ Uma conversa curta sobre filhos.
 |:--|--:|:--|:--|
 | A | <span dir="rtl">عندكم كام طفل؟</span> | 3andoko kam tefl? | Quantos filhos vocês têm? |
 | B | <span dir="rtl">عندنا تلات أطفال: ولد وبنتين.</span> | 3andena talat atfal: walad w bentein. | Temos três filhos: um menino e duas meninas. |
-| A | <span dir="rtl">ابنك هناك؟</span> | ebnek hnak? | O teu filho está ali? |
+| A | <span dir="rtl">ابنك هناك؟</span> | ebnak hnak? | O teu filho está ali? |
 | B | <span dir="rtl">أيوه، ده ابني.</span> | aywa, da ebni. | Sim, aquele é o meu filho. |
 
 ## Do que trata
 
-Família e carro. Contar os filhos e as pessoas da família, dizer que «há» alguma coisa com *fi*, falar do carro e pedir gasolina em litros no posto. A partir desta lição, algumas instruções do curso passam a vir em árabe, como *rodd* (رد, responde).
+Família e carro. Contar os filhos e as pessoas da família, dizer que «há» alguma coisa com *fi*, falar do carro e pedir gasolina em litros no posto. A partir desta lição, o narrador passa a dar quase todas as instruções em árabe.
 
 ### Vocabulário
 
@@ -37,7 +41,7 @@ Família e carro. Contar os filhos e as pessoas da família, dizer que «há» a
 | <span dir="rtl">ولد</span> | walad | menino / filho |
 | <span dir="rtl">بنت / بنتين</span> | bent / bentein | menina / duas meninas |
 | <span dir="rtl">ابن</span> | ebn | filho |
-| <span dir="rtl">ابني / ابنك</span> | ebni / ebnek | meu filho / teu (f) filho |
+| <span dir="rtl">ابني / ابنك</span> | ebni / ebnak | meu filho / teu filho |
 | <span dir="rtl">عيلة</span> | 3ela | família |
 | <span dir="rtl">عيلتي / عيلتنا</span> | 3elti / 3eletna | minha família / nossa família |
 | <span dir="rtl">شخص / أشخاص</span> | sha5s / ash5as | pessoa / pessoas |
@@ -47,7 +51,6 @@ Família e carro. Contar os filhos e as pessoas da família, dizer que «há» a
 | <span dir="rtl">لتر</span> | letr | litro |
 | <span dir="rtl">كيلو متر</span> | kilometr | quilômetro |
 | <span dir="rtl">اديلي</span> | eddili | me dá |
-| <span dir="rtl">رد</span> | rodd | responde |
 
 ### Conceitos
 
@@ -59,6 +62,7 @@ Família e carro. Contar os filhos e as pessoas da família, dizer que «há» a
 | <span dir="rtl">عندنا تلات أطفال.</span> | 3andena talat atfal. | temos três filhos. |
 | <span dir="rtl">في كام شخص في عيلتك؟</span> | fi kam sha5s fi 3eltak? | quantas pessoas há na tua família? (m) |
 | <span dir="rtl">في تلات أشخاص في عيلتي.</span> | fi talat ash5as fi 3elti. | há três pessoas na minha família. |
+| <span dir="rtl">في أربع أشخاص في عيلتنا.</span> | fi arba3 ash5as fi 3eletna. | há quatro pessoas na nossa família. |
 
 **2. Dual com -ein.** «Dois / duas» vai no próprio substantivo, sem o número. Se a palavra termina em *-a*, ela vira *-et* antes do *-ein*.
 
@@ -95,6 +99,7 @@ Família e carro. Contar os filhos e as pessoas da família, dizer que «há» a
 | <span dir="rtl">في تلات أشخاص.</span> | fi talat ash5as. | há três pessoas. |
 | <span dir="rtl">في عربيات كتير في مصر.</span> | fi 3arabeyyat ketir fi masr. | há muitos carros no Egito. |
 | <span dir="rtl">في بنزين؟</span> | fi benzin? | tem gasolina? |
+| <span dir="rtl">في بنزين في العربية.</span> | fi benzin fel 3arabeyya. | há gasolina no carro. |
 
 **6. O carro — 3arabeyya.** É feminino: o adjetivo e o pronome também vão no feminino (*heyya kbira*).
 
@@ -103,6 +108,7 @@ Família e carro. Contar os filhos e as pessoas da família, dizer que «há» a
 | <span dir="rtl">عندكم عربية؟</span> | 3andoko 3arabeyya? | vocês têm carro? |
 | <span dir="rtl">أيوه، عندنا عربية.</span> | aywa, 3andena 3arabeyya. | sim, temos um carro. |
 | <span dir="rtl">هي كبيرة لعيلتنا.</span> | heyya kbira le3eletna. | ele é grande para a nossa família. |
+| <span dir="rtl">عربيتي</span> | 3arabeyyeti | meu carro |
 
 **7. No posto — litros e quilômetros.** *Eddili* = «me dá». De 11 em diante, o substantivo volta ao singular: *5amsa w 3eshrin letr*, *5amsin kilometr*.
 
@@ -111,6 +117,8 @@ Família e carro. Contar os filhos e as pessoas da família, dizer que «há» a
 | <span dir="rtl">اديلي خمسة وعشرين لتر بنزين من فضلك.</span> | eddili 5amsa w 3eshrin letr benzin men fadlak. | me dá 25 litros de gasolina, por favor. (a um homem) |
 | <span dir="rtl">ده كفاية؟</span> | da kefaya? | isso basta? |
 | <span dir="rtl">ده كفاية لخمسين كيلو متر.</span> | da kefaya le5amsin kilometr. | isso dá para 50 quilômetros. |
+| <span dir="rtl">كام كيلو متر؟</span> | kam kilometr? | quantos quilômetros? |
+| <span dir="rtl">ستين كيلو متر.</span> | settin kilometr. | 60 quilômetros. |
 
 **8. A família.** Duas pessoas falam das suas famílias.
 
@@ -126,14 +134,16 @@ Família e carro. Contar os filhos e as pessoas da família, dizer que «há» a
 | Quem | Árabe | Franco | Português |
 |:--|--:|:--|:--|
 | Motorista | <span dir="rtl">اديلي خمسة وعشرين لتر بنزين من فضلك.</span> | eddili 5amsa w 3eshrin letr benzin men fadlak. | Me dá 25 litros de gasolina, por favor. |
-| Frentista | <span dir="rtl">ده كفاية؟</span> | da kefaya? | Isso basta? |
-| Motorista | <span dir="rtl">أيوه، ده كفاية لخمسين كيلو متر.</span> | aywa, da kefaya le5amsin kilometr. | Sim, isso dá para 50 quilômetros. |
+| Motorista | <span dir="rtl">ده كفاية؟</span> | da kefaya? | Isso basta? |
+| Frentista | <span dir="rtl">كام كيلو متر؟</span> | kam kilometr? | Para quantos quilômetros? |
+| Motorista | <span dir="rtl">خمسين كيلو متر.</span> | 5amsin kilometr. | Cinquenta quilômetros. |
+| Frentista | <span dir="rtl">أيوه، ده كفاية لخمسين كيلو متر.</span> | aywa, da kefaya le5amsin kilometr. | Sim, isso dá para 50 quilômetros. |
 
 ## Versão informal
 
 | Quem | Árabe | Franco | Português |
 |:--|--:|:--|:--|
-| A | <span dir="rtl">عندك ولاد؟</span> | 3andek wlad? | Tens filhos? |
+| A | <span dir="rtl">عندك ولاد؟</span> | 3andak wlad? | Tens filhos? |
 | B | <span dir="rtl">تلاتة: ولد وبنتين.</span> | talata: walad w bentein. | Três: um menino e duas meninas. |
-| A | <span dir="rtl">ده ابنك؟</span> | da ebnek? | Esse é o teu filho? |
+| A | <span dir="rtl">ده ابنك؟</span> | da ebnak? | Esse é o teu filho? |
 | B | <span dir="rtl">أيوه.</span> | aywa. | Sim. |

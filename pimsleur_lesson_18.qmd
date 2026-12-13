@@ -2,17 +2,15 @@
 
 ## Comandos da aula
 
-O narrador repete estes comandos em todas as aulas.
+O que o narrador manda o aluno fazer, em árabe, nesta lição.
 
 | Árabe | Franco | Português |
 |--:|:--|:--|
-| <span dir="rtl">اسمع المحادثة التليفونية دي</span> | esma3 elmo7adsa ettelefoneyya di | Ouve esta conversa telefônica. |
-| <span dir="rtl">اسمع وعيد</span> | esma3 w 3id | Ouve e repete. |
+| <span dir="rtl">اسمع المحادثة دي</span> | esma3 elmo7adsa di | Ouve esta conversa. |
 | <span dir="rtl">اسمع مرة تانية</span> | esma3 marra tanya | Ouve mais uma vez. |
-| <span dir="rtl">اسمع دلوقتي</span> | esma3 delwa2ti | Ouve agora. |
-| <span dir="rtl">قوليلي</span> | 2olili | Diz-me (a uma mulher). |
+| <span dir="rtl">اسمع وعيد</span> | esma3 w 3id | Ouve e repete. |
 
-*3id* (عيد) = «repete, faz de novo»; o *3* é o ع. Em *2olili*, o *2* é a hamza que no Cairo substitui o ق.
+*3id* (<span dir="rtl">عيد</span>) = «repete, faz de novo»; o *3* é o <span dir="rtl">ع</span>. Da lição 18 à 21, os comandos em árabe são só de ouvir e repetir; a partir da 22, o narrador também manda dizer, responder e perguntar.
 
 ## Diálogo
 
@@ -24,17 +22,17 @@ Charles e Anne estão no Egito. Ela quer comprar um livro.
 | Charles | <span dir="rtl">أيوه، عايزة إيه؟</span> | aywa, 3ayza eih? | Sim, o que tu queres? |
 | Anne | <span dir="rtl">عايزة أشتري حاجة يا شارل.</span> | 3ayza ashteri 7aga ya sharl. | Quero comprar uma coisa, Charles. |
 | Charles | <span dir="rtl">آه، عايزة تشتري إيه؟</span> | ah, 3ayza teshteri eih? | Ah, queres comprar o quê? |
-| Anne | <span dir="rtl">كتاب. كتاب جميل أوي.</span> | ketab. ketab gamil awi. | Um livro. Um livro muito bonito. |
+| Anne | <span dir="rtl">كتاب جميل أوي.</span> | ketab gamil awi. | Um livro muito bonito. |
 | Charles | <span dir="rtl">أيوه. وبكام الكتاب ده؟</span> | aywa. w bekam elketab da? | Sim. E quanto custa esse livro? |
 | Anne | <span dir="rtl">مش غالي أوي. خمسين جنيه.</span> | mesh 8ali awi. 5amsin geneih. | Não é muito caro. Cinquenta libras. |
-| Charles | <span dir="rtl">خمسين جنيه؟ ده عشرين دولار!</span> | 5amsin geneih? da 3eshrin dolar! | Cinquenta libras? Isso são vinte dólares! |
-| Anne | <span dir="rtl">لأ، ده مش غالي أوي. يبقى اديلي شوية فلوس من فضلك.</span> | la2, da mesh 8ali awi. yeb2a eddili shwayyet felus men fadlak. | Não, não é muito caro. Então me dá um pouco de dinheiro, por favor. |
+| Charles | <span dir="rtl">خمسين جنيه، ده عشرين دولار. لأ، ده مش غالي أوي.</span> | 5amsin geneih, da 3eshrin dolar. la2, da mesh 8ali awi. | Cinquenta libras, isso são vinte dólares. Não, não é muito caro. |
+| Anne | <span dir="rtl">إذن اديلي شوية فلوس من فضلك.</span> | ezan eddili shwayyet felus men fadlak. | Então me dá um pouco de dinheiro, por favor. |
 | Charles | <span dir="rtl">طيب، اتفضلي تلاتين جنيه. ده كفاية؟</span> | tayyeb, etfaddali talatin geneih. da kefaya? | Está bem, toma trinta libras. Chega? |
 | Anne | <span dir="rtl">أيوه، ده كفاية. أنا كمان عندي شوية فلوس. شكرًا يا شارل.</span> | aywa, da kefaya. ana kaman 3andi shwayyet felus. shokran ya sharl. | Sim, chega. Eu também tenho um pouco de dinheiro. Obrigada, Charles. |
 
 ## Do que trata
 
-Anne quer comprar um livro, discute o preço com Charles e pede dinheiro a ele. Novidades: *3ayez / 3ayza* + verbo (quero), *ketab gamil* (livro bonito), *8ali* (caro), *eddili* (me dá), *yeb2a* (então), «meu marido / minha esposa», o «ele» e o «ela» no verbo e *mayya* (água).
+Anne quer comprar um livro, discute o preço com Charles e pede dinheiro a ele. Novidades: *3ayez / 3ayza* + verbo (quero), *ketab gamil* (livro bonito), *8ali* (caro), *eddili* (me dá), *ezan* (então), «meu marido / minha esposa», o «ele» e o «ela» no verbo e *mayya* (água).
 
 ### Vocabulário
 
@@ -46,9 +44,9 @@ Anne quer comprar um livro, discute o preço com Charles e pede dinheiro a ele. 
 | <span dir="rtl">غالي</span> | 8ali | caro |
 | <span dir="rtl">خمسين</span> | 5amsin | cinquenta |
 | <span dir="rtl">اديلي</span> | eddili | me dá |
-| <span dir="rtl">يبقى</span> | yeb2a | então |
-| <span dir="rtl">جوزي / جوزك</span> | gozi / gozek | meu marido / teu marido (a uma mulher) |
-| <span dir="rtl">مراتي / مراتك</span> | merati / meratak | minha esposa / tua esposa (a um homem) |
+| <span dir="rtl">إذن</span> | ezan | então |
+| <span dir="rtl">جوزي / جوزك</span> | gozi / gozek | meu marido / teu marido |
+| <span dir="rtl">مراتي / مراتك</span> | merati / meratak | minha esposa / tua esposa |
 | <span dir="rtl">هو / هي</span> | howwa / heyya | ele / ela |
 | <span dir="rtl">هناك</span> | henak | lá |
 | <span dir="rtl">مية</span> | mayya | água |
@@ -79,7 +77,7 @@ Anne quer comprar um livro, discute o preço com Charles e pede dinheiro a ele. 
 |--:|:--|:--|
 | <span dir="rtl">ده غالي أوي!</span> | da 8ali awi! | isto é muito caro! |
 | <span dir="rtl">ده مش غالي أوي.</span> | da mesh 8ali awi. | isto não é muito caro. |
-| <span dir="rtl">خمسين جنيه؟ ده عشرين دولار!</span> | 5amsin geneih? da 3eshrin dolar! | cinquenta libras? isso são vinte dólares! |
+| <span dir="rtl">خمسين جنيه، ده عشرين دولار.</span> | 5amsin geneih, da 3eshrin dolar. | cinquenta libras, isso são vinte dólares. |
 
 **4. Me dá, te dou — eddili / adilak.** *Eddi* (dá) + *-li* (a mim) = *eddili*. Com o futuro *ha-*: *hadilek* = «vou te dar» (a uma mulher); a um homem, *hadilak*.
 
@@ -89,11 +87,11 @@ Anne quer comprar um livro, discute o preço com Charles e pede dinheiro a ele. 
 | <span dir="rtl">هديلك خمسين جنيه.</span> | hadilek 5amsin geneih. | vou te dar cinquenta libras. (a uma mulher) |
 | <span dir="rtl">هديلك تلاتين جنيه.</span> | hadilak talatin geneih. | vou te dar trinta libras. (a um homem) |
 
-**5. Então e basta — yeb2a, da kefaya?** *Yeb2a* no começo da frase tira a conclusão: «então…». *Da kefaya?* = «isto chega?».
+**5. Então e basta — ezan, da kefaya?** *Ezan* no começo da frase tira a conclusão: «então…». *Da kefaya?* = «isto chega?».
 
 | Árabe | Franco | Português |
 |--:|:--|:--|
-| <span dir="rtl">يبقى اديلي شوية فلوس.</span> | yeb2a eddili shwayyet felus. | então me dá um pouco de dinheiro. |
+| <span dir="rtl">إذن اديلي شوية فلوس.</span> | ezan eddili shwayyet felus. | então me dá um pouco de dinheiro. |
 | <span dir="rtl">اتفضلي تلاتين جنيه. ده كفاية؟</span> | etfaddali talatin geneih. da kefaya? | toma trinta libras. chega? (a uma mulher) |
 | <span dir="rtl">أيوه، ده كفاية.</span> | aywa, da kefaya. | sim, chega. |
 
@@ -127,6 +125,8 @@ Anne quer comprar um livro, discute o preço com Charles e pede dinheiro a ele. 
 |--:|:--|:--|
 | <span dir="rtl">هو يحب يشرب شاي.</span> | howwa ye7ebb yeshrab shay. | ele quer beber chá. |
 | <span dir="rtl">هي تحب تشرب قهوة.</span> | heyya te7ebb teshrab 2ahwa. | ela quer beber café. |
+| <span dir="rtl">جوزي يحب يشرب شاي.</span> | gozi ye7ebb yeshrab shay. | meu marido quer beber chá. |
+| <span dir="rtl">مراتي تحب تشرب شوية مية.</span> | merati te7ebb teshrab shwayyet mayya. | minha esposa quer beber um pouco de água. |
 | <span dir="rtl">تحب تشرب شوية مية؟</span> | te7ebb teshrab shwayyet mayya? | queres beber um pouco de água? (a um homem) |
 
 **9. Marido e água.** Um homem pergunta pelo marido de uma conhecida; ela oferece água a ele.
@@ -137,6 +137,26 @@ Anne quer comprar um livro, discute o preço com Charles e pede dinheiro a ele. 
 | Mulher | <span dir="rtl">جوزي هناك. هو يحب يشرب شاي.</span> | gozi henak. howwa ye7ebb yeshrab shay. | Meu marido está lá. Ele quer beber chá. |
 | Mulher | <span dir="rtl">وإنتَ، تحب تشرب شوية مية؟</span> | w enta, te7ebb teshrab shwayyet mayya? | E tu, queres beber um pouco de água? |
 | Homem | <span dir="rtl">أيوه، شوية مية من فضلك.</span> | aywa, shwayyet mayya men fadlek. | Sim, um pouco de água, por favor. |
+
+**10. Tu falas rápido demais.** Para quando não deu para entender.
+
+| Árabe | Franco | Português |
+|--:|:--|:--|
+| <span dir="rtl">بتتكلم بسرعة أوي!</span> | betetkallem besor3a awi! | tu falas rápido demais! (a um homem) |
+| <span dir="rtl">بتتكلمي بسرعة أوي!</span> | betetkallemi besor3a awi! | tu falas rápido demais! (a uma mulher) |
+
+**11. Números da lição.** Primeiro a unidade, depois *w* e a dezena. São os preços em libras que a aula revisa.
+
+| Árabe | Franco | Português |
+|--:|:--|:--|
+| <span dir="rtl">واحد وعشرين</span> | wa7ed w 3eshrin | 21 |
+| <span dir="rtl">تلاتين</span> | talatin | 30 |
+| <span dir="rtl">واحد وتلاتين</span> | wa7ed w talatin | 31 |
+| <span dir="rtl">واحد وأربعين</span> | wa7ed w arbe3in | 41 |
+| <span dir="rtl">أربعة وأربعين</span> | arba3a w arbe3in | 44 |
+| <span dir="rtl">خمسين</span> | 5amsin | 50 |
+| <span dir="rtl">ستين</span> | settin | 60 |
+| <span dir="rtl">واحد وستين جنيه</span> | wa7ed w settin geneih | 61 libras |
 
 ## Versão informal
 

@@ -2,17 +2,17 @@
 
 ## Comandos da aula
 
-O narrador repete estes comandos em todas as aulas.
+O que o narrador manda o aluno fazer, em árabe, nesta lição.
 
 | Árabe | Franco | Português |
 |--:|:--|:--|
-| <span dir="rtl">اسمع المحادثة التليفونية دي</span> | esma3 elmo7adsa ettelefoneyya di | Ouve esta conversa telefônica. |
 | <span dir="rtl">اسمع وعيد</span> | esma3 w 3id | Ouve e repete. |
-| <span dir="rtl">اسمع مرة تانية</span> | esma3 marra tanya | Ouve mais uma vez. |
-| <span dir="rtl">اسمع دلوقتي</span> | esma3 delwa2ti | Ouve agora. |
-| <span dir="rtl">قوليلي</span> | 2olili | Diz-me (a uma mulher). |
+| <span dir="rtl">قول</span> | 2ul | Diz. |
+| <span dir="rtl">قول بالعربي</span> | 2ul bel 3arabi | Diz em árabe. |
+| <span dir="rtl">رد</span> | rodd | Responde. |
+| <span dir="rtl">اسأل</span> | es2al | Pergunta. |
 
-*3id* (عيد) = «repete, faz de novo»; o *3* é o ع. Em *2olili*, o *2* é a hamza que no Cairo substitui o ق.
+Em *2ul* (<span dir="rtl">قول</span>), o *2* é a hamza que no Cairo substitui o <span dir="rtl">ق</span>. Os comandos vêm no masculino; a uma mulher seriam *esma3i*, *3idi*, *2uli*, *roddi* e *es2ali*.
 
 ## Diálogo
 
@@ -82,6 +82,7 @@ Falar de uma viagem e do que se vai fazer lá. Novidades: dar uma opinião com c
 |--:|:--|:--|
 | <span dir="rtl">بيتهيألي هشتغل شوية.</span> | beyethayya2li hashta8al shwayya. | acho que vou trabalhar um pouco. |
 | <span dir="rtl">بيتهيألي متأخر.</span> | beyethayya2li met2a5ar. | acho que é tarde. |
+| <span dir="rtl">بيتهيألي المحلات مفتوحة هناك.</span> | beyethayya2li elma7allat maftu7a hnak. | acho que as lojas estão abertas lá. |
 
 **5. Nada — wala 7aga.** Sozinho responde «nada». Dentro da frase com *mesh*, diz-se *ay 7aga* (coisa nenhuma).
 
@@ -90,6 +91,7 @@ Falar de uma viagem e do que se vai fazer lá. Novidades: dar uma opinião com c
 | <span dir="rtl">ولا حاجة.</span> | wala 7aga. | nada. |
 | <span dir="rtl">مش عايز أي حاجة.</span> | mesh 3ayez ay 7aga. | não quero nada. (homem) |
 | <span dir="rtl">مش عايزة أي حاجة.</span> | mesh 3ayza ay 7aga. | não quero nada. (mulher) |
+| <span dir="rtl">معنديش أي حاجة.</span> | ma3andish ay 7aga. | não tenho nada. |
 
 **6. Ir embora — amshi.** Depois de *3ayez / 3ayza*, o verbo vai sem *b-*; no futuro, *hamshi*.
 
@@ -104,11 +106,17 @@ Falar de uma viagem e do que se vai fazer lá. Novidades: dar uma opinião com c
 
 | Árabe | Franco | Português |
 |--:|:--|:--|
+| <span dir="rtl">تسعة وتمانين</span> | tes3a w tamanin | 89 |
 | <span dir="rtl">تسعين</span> | tes3in | 90 |
+| <span dir="rtl">واحد وتسعين</span> | wa7ed w tes3in | 91 |
 | <span dir="rtl">مية</span> | miyya | 100 |
 | <span dir="rtl">مية جنيه</span> | mit geneih | cem libras |
+| <span dir="rtl">اتفضل مية جنيه.</span> | etfaddal mit geneih. | toma cem libras. (a um homem) |
 | <span dir="rtl">مية وخمسين</span> | miyya w 5amsin | 150 |
+| <span dir="rtl">مية وستين</span> | miyya w settin | 160 |
 | <span dir="rtl">مية وسبعين</span> | miyya w sab3in | 170 |
+| <span dir="rtl">مية وتمانين</span> | miyya w tamanin | 180 |
+| <span dir="rtl">مية وتسعين</span> | miyya w tes3in | 190 |
 
 **8. Planos em Alexandria.** Outra versão da conversa, com *beyethayya2li*.
 
@@ -122,7 +130,9 @@ Falar de uma viagem e do que se vai fazer lá. Novidades: dar uma opinião com c
 | Quem | Árabe | Franco | Português |
 |:--|--:|:--|:--|
 | A | <span dir="rtl">تحب تعمل إيه؟</span> | te7ebb te3mel eih? | O que tu gostarias de fazer? |
-| B | <span dir="rtl">ولا حاجة، لأني مش عايز أي حاجة. عايز أمشي.</span> | wala 7aga, la2enni mesh 3ayez ay 7aga. 3ayez amshi. | Nada, porque não quero nada. Quero ir embora. |
+| B | <span dir="rtl">ولا حاجة.</span> | wala 7aga. | Nada. |
+| A | <span dir="rtl">ليه؟</span> | leih? | Por quê? |
+| B | <span dir="rtl">لأني مش عايز أي حاجة، ومعنديش أي حاجة. عايز أمشي.</span> | la2enni mesh 3ayez ay 7aga, w ma3andish ay 7aga. 3ayez amshi. | Porque não quero nada e não tenho nada. Quero ir embora. |
 
 ## Versão informal
 
