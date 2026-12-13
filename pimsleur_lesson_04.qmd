@@ -1,5 +1,7 @@
 # Pimsleur — Lição 04 {.unnumbered}
 
+{{< include _comandos_pimsleur.qmd >}}
+
 ## Diálogo
 
 Agora a americana é uma mulher e o egípcio é um homem.

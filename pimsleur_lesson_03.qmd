@@ -1,5 +1,7 @@
 # Pimsleur — Lição 03 {.unnumbered}
 
+{{< include _comandos_pimsleur.qmd >}}
+
 ## Diálogo
 
 Uma senhora egípcia cumprimenta o americano pela manhã.

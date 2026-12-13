@@ -1,5 +1,7 @@
 # Pimsleur — Lição 05 {.unnumbered}
 
+{{< include _comandos_pimsleur.qmd >}}
+
 ## Diálogo
 
 O americano pede informação a uma moça na rua.

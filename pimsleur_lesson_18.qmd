@@ -1,16 +1,6 @@
 # Pimsleur — Lição 18 {.unnumbered}
 
-## Comandos da aula
-
-O que o narrador manda o aluno fazer, em árabe, nesta lição.
-
-| Árabe | Franco | Português |
-|--:|:--|:--|
-| <span dir="rtl">اسمع المحادثة دي</span> | esma3 elmo7adsa di | Ouve esta conversa. |
-| <span dir="rtl">اسمع مرة تانية</span> | esma3 marra tanya | Ouve mais uma vez. |
-| <span dir="rtl">اسمع وعيد</span> | esma3 w 3id | Ouve e repete. |
-
-*3id* (<span dir="rtl">عيد</span>) = «repete, faz de novo»; o *3* é o <span dir="rtl">ع</span>. Da lição 18 à 21, os comandos em árabe são só de ouvir e repetir; a partir da 22, o narrador também manda dizer, responder e perguntar.
+{{< include _comandos_pimsleur.qmd >}}
 
 ## Diálogo
 

@@ -1,19 +1,6 @@
 # Pimsleur — Lição 28 {.unnumbered}
 
-## Comandos da aula
-
-O que o narrador manda o aluno fazer, em árabe, nesta lição.
-
-| Árabe | Franco | Português |
-|--:|:--|:--|
-| <span dir="rtl">عيد</span> | 3id | Repete. |
-| <span dir="rtl">قول</span> | 2ul | Diz. |
-| <span dir="rtl">قول بالعربي</span> | 2ul bel 3arabi | Diz em árabe. |
-| <span dir="rtl">دلوقتي قول</span> | delwa2ti 2ul | Agora diz. |
-| <span dir="rtl">رد</span> | rodd | Responde. |
-| <span dir="rtl">اسأل</span> | es2al | Pergunta. |
-
-Em *2ul* (<span dir="rtl">قول</span>), o *2* é a hamza que no Cairo substitui o <span dir="rtl">ق</span>. Os comandos vêm no masculino; a uma mulher seriam *3idi*, *2uli*, *roddi* e *es2ali*.
+{{< include _comandos_pimsleur.qmd >}}
 
 ## Diálogo
 

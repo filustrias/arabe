@@ -1,5 +1,7 @@
 # Pimsleur — Lição 08 {.unnumbered}
 
+{{< include _comandos_pimsleur.qmd >}}
+
 ## Diálogo
 
 Sami e Dina num restaurante. Sami chama a garçonete de *ya 2anesa*.

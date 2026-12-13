@@ -1,5 +1,7 @@
 # Pimsleur — Lição 06 {.unnumbered}
 
+{{< include _comandos_pimsleur.qmd >}}
+
 ## Diálogo
 
 Sami e Dina se encontram de manhã.

@@ -1,5 +1,7 @@
 # Pimsleur — Lição 01 {.unnumbered}
 
+{{< include _comandos_pimsleur.qmd >}}
+
 ## Diálogo
 
 Um americano aborda uma egípcia na rua.

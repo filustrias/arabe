@@ -1,5 +1,7 @@
 # Pimsleur — Lição 07 {.unnumbered}
 
+{{< include _comandos_pimsleur.qmd >}}
+
 ## Diálogo
 
 Um homem pergunta a uma moça quando ela quer comer.

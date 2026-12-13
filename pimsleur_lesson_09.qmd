@@ -1,5 +1,7 @@
 # Pimsleur — Lição 09 {.unnumbered}
 
+{{< include _comandos_pimsleur.qmd >}}
+
 ## Diálogo
 
 Hani e Mona combinam onde comer.

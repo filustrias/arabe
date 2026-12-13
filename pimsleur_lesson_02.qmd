@@ -1,5 +1,7 @@
 # Pimsleur — Lição 02 {.unnumbered}
 
+{{< include _comandos_pimsleur.qmd >}}
+
 ## Diálogo
 
 Agora é a egípcia quem aborda o americano.
