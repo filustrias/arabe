@@ -120,7 +120,8 @@ export const licoes: Pagina[] = temas.map((tema, i) => {
 export const aulas: Pagina[] = [
   p('aula_20261104', '4 de novembro de 2026', '٤', 'Apresentar alguém, profissões, ده e دي, com exercícios'),
   p('aula_3mmar_2026-11-06', '6 de novembro de 2026', '٦', 'O koshari, a semana, querer, saber e compreender, ter e posse'),
-  p('aula_3mmar_2026-11-18', '18 de novembro de 2026', '١٨', 'No restaurante, comida e preços, «vamos…», nunca, ter e posse')
+  p('aula_3mmar_2026-11-18', '18 de novembro de 2026', '١٨', 'No restaurante, comida e preços, «vamos…», nunca, ter e posse'),
+  p('aula_3mmar_2026-12-10', '10 de dezembro de 2026', '١٠', 'A família, contar pães, estar doente e se recuperar, «eu tinha dormido»')
 ]
 
 export type Secao = 'resumos' | 'verbos' | 'pimsleur' | 'aulas'
