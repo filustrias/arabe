@@ -282,6 +282,7 @@ html[data-tamanho='g'] { --tamanho-texto: 21px; }
 .sorteio-acoes { display: flex; flex-wrap: wrap; gap: 10px; }
 .dicas li { line-height: 1.65; margin-bottom: 12px; }
 .dicas a { color: var(--vp-c-brand-1); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+.sem-internet { display: block; color: var(--c-verde); font-weight: 600; margin-top: 4px; }
 .caligrafia { margin-top: 22px; border-radius: 4px; }
 @media (max-width: 800px) {
   .capa-dentro, .entradas, .duas { grid-template-columns: minmax(0, 1fr); }

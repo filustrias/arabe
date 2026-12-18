@@ -4,6 +4,7 @@ import { withBase } from 'vitepress'
 import { aulas, licoes, localizar, resumos, verbos } from './paginas'
 import { carregar, estudadas, ultima } from './progresso'
 import motor from './verbos.js'
+import SemInternet from './SemInternet.vue'
 
 const link = (arquivo: string) => withBase(`/${arquivo}.html`)
 const retomar = computed(() => (ultima.value ? localizar(ultima.value) : null))
@@ -85,6 +86,7 @@ onMounted(() => {
           <li><strong>Lê o árabe primeiro.</strong> O franco (árabe em letras latinas) serve para conferir. Nas lições e nas aulas ele começa coberto: clica nas listras para ver.</li>
           <li><strong>No franco, alguns números são letras:</strong> <em>2</em> = <span dir="rtl">ء</span> ou <span dir="rtl">ق</span>, <em>3</em> = <span dir="rtl">ع</span>, <em>5</em> = <span dir="rtl">خ</span>, <em>7</em> = <span dir="rtl">ح</span>, <em>8</em> = <span dir="rtl">غ</span>. Os sons estão em <a :href="link('intro')">O alfabeto</a>.</li>
           <li><strong>Quase todo resumo termina com «Pratique».</strong> Diz as frases em voz alta antes de abrir as respostas.</li>
+          <li><strong>No celular, como app:</strong> abre o site no Chrome (Android) ou no Safari (iPhone) e escolhe «Instalar app» ou «Adicionar à tela de início». Na primeira visita com internet, o site inteiro fica guardado no aparelho, menos os áudios do Pimsleur, que vêm do Google Drive. <SemInternet /></li>
           <li><strong>O botão «Aa»</strong>, no alto, muda as letras latinas, as árabes e o tamanho.</li>
         </ul>
         <img class="caligrafia" :src="withBase('/caligraphy.jpeg')" width="224" height="224" alt="Caligrafia árabe num círculo, com moldura de flores">

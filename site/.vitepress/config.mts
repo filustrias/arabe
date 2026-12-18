@@ -2,6 +2,7 @@ import { defineConfig } from 'vitepress'
 import { tabelas } from './theme/tabelas-markdown'
 import { aulas, licoes, resumos, verbos, type Pagina } from './theme/paginas'
 import motor from './theme/verbos.js'
+import { escreverServiceWorker } from './sw'
 
 const item = (x: Pagina) => ({ text: x.titulo, link: `/${x.arquivo}` })
 
@@ -26,9 +27,19 @@ export default defineConfig({
 
   head: [
     ['link', { rel: 'icon', type: 'image/svg+xml', href: '/arabe/icone.svg' }],
+    // App no celular (PWA): nome, ícone e cor da barra.
+    ['link', { rel: 'manifest', href: '/arabe/manifest.webmanifest' }],
+    ['link', { rel: 'apple-touch-icon', href: '/arabe/apple-touch-icon.png' }],
+    ['meta', { name: 'theme-color', content: '#111111' }],
+    ['meta', { name: 'apple-mobile-web-app-title', content: 'Árabe' }],
     // Aplica as fontes e o tamanho salvos antes de a página aparecer, para não piscar.
     ['script', {}, `try{var d=document.documentElement;['fonte','arabe','tamanho'].forEach(function(c){var v=localStorage.getItem('leitura-'+c);if(v)d.dataset[c]=v})}catch(e){}`]
   ],
+
+  buildEnd(site) {
+    const { versao, total } = escreverServiceWorker(site.outDir)
+    console.log(`sw.js: versão ${versao}, ${total} arquivos para usar sem internet`)
+  },
 
   markdown: { config: (md) => void md.use(tabelas) },
 

@@ -18,6 +18,10 @@ export default {
   extends: DefaultTheme,
   Layout: () => h(DefaultTheme.Layout, null, { 'nav-bar-content-after': () => h(Leitura) }),
   enhanceApp({ app }) {
+    // Guarda o site no aparelho para abrir sem internet (só no site publicado, não no «npm run dev»).
+    if (!import.meta.env.SSR && import.meta.env.PROD && 'serviceWorker' in navigator) {
+      navigator.serviceWorker.register(`${import.meta.env.BASE_URL}sw.js`).catch(() => {})
+    }
     for (const [nome, c] of Object.entries({ BarraPagina, Cabecalho, Coberto, GradeAulas, GradeLicoes, GradeResumos, Inicio, Verbos })) {
       app.component(nome, c)
     }
